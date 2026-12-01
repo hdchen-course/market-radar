@@ -1,0 +1,361 @@
+{
+  "meta": {
+    "date": "2026-12-01",
+    "type": "pm",
+    "version": "V4.5",
+    "theme": "週二台北晚上（美股 cash 盤中·美東 10:00）——全面 risk-on 反彈 × ISM 製造業 PMI 55.4% 強擴張：半導體/大型科技/加密齊漲(NVDA+4.24%/AMD+4.74%/AVGO+3.72%/SOXX+3.11%/PLTR+5.55%/MSTR cash+8.72%)、BTC 永續重上 $60k(60,890)/ETH+3.81%。但 radar 五標的仍判偏空高信心(CVD 派發)、F&G 12 極端恐懼並存→relief bounce 非結構翻多。宏觀：10Y 逼近 5%(4.996·+7.3bp)/30Y 5.373 + 日本 30Y JGB 創新高=全球 bond rout 續演(Trump 關稅威脅加速)，但今日 ISM 強+VIX 退潮(20.46)使 risk-on 壓過債市逆風。QCOM-0.84%/MSFT-1.23%/AMZN-0.85% 逆勢=板塊內分化。貴金屬近平盤(金-0.23%/銀+1.22%)。信用 HYG 持平=無系統性壓力(局部)。主線=12/04 NFP+12/09-10 FOMC 升息落地。",
+    "regime": {
+      "label": "AI Capex 題材 risk-on × 全球 bond rout（升息+財政/關稅）背景",
+      "color": "yellow"
+    },
+    "generated_tpe": "2026-12-01 23:05 (台北)",
+    "us_session": "美股週二 12/01 cash 盤中（美東 10:00·開盤後首小時·ISM 10:00 剛出 55.4%）"
+  },
+  "s0_backtest": {
+    "prev": "2026-12-01-am（週二台北上午·美股週一 cash 收盤後·問 NVDA 止跌跟漲/分化收斂、BTC 守 VAL 57.4k、金守 3,400）",
+    "hit_summary": "方向命中（質性）約 4/5 ✅。上期核心問『半導體廣度能否續 + QCOM 獨跌催化 + BTC 守 VAL + 金守 3,400』——週二 cash 盤中答【是】：半導體廣度今日續強且擴散(NVDA 自昨 +1.37% 加碼到 +4.24%、AMD+4.74%/AVGO+3.72%/SOXX+3.11%/PLTR+5.55%)，昨日墊後的 QCOM 今日收斂到僅 -0.84%(獨跌緩解)；BTC 不僅守 57.4k 更『重上 $60k』(60,890 永續)，驗證『守 VAL 則區間』偏多端；金守 3,400（3,651·近平盤）。唯一未如上期偏空劇本者＝加密/MSTR 大幅反彈強過『升息壓加密』的預期，radar 仍偏空但 cash beta 反彈兌現。",
+    "rows": [
+      {"sym": "半導體廣度", "pred_range": "廣度能否續(GOOGL/MU 題材)", "pred_dir": "分化收斂觀察", "actual": "廣度續強且擴散：NVDA+4.24%/AMD+4.74%/AVGO+3.72%/SOXX+3.11%/MU+2.52%/TSM+2.04%/INTC+2.22%·NVDA 由昨 +1.37% 加碼領漲", "result": "廣度續✅·NVDA 轉領漲✅"},
+      {"sym": "QCOM 獨跌", "pred_range": "催化追蹤(行業 or 個股)", "pred_dir": "墊後觀察", "actual": "今日收斂到 -0.84%(昨 -4.76%)·未再獨跌·仍為板塊內最弱", "result": "獨跌緩解✅·個股性傾向"},
+      {"sym": "BTC", "pred_range": "守 VAL 57.4k 則區間", "pred_dir": "偏空(radar 高信心)", "actual": "60,890(+3.08% 永續)·重上 $60k·站上 POC 59,800", "result": "守 VAL✅·反彈強過偏空劇本"},
+      {"sym": "XAU", "pred_range": "守 3,400", "pred_dir": "升息封頂偏空", "actual": "3,651(-0.23%)·近平盤·守 3,400/3,500", "result": "守✅·未再殺"},
+      {"sym": "MSTR", "pred_range": "守 VAL 74.4 則區間", "pred_dir": "偏弱", "actual": "cash 86.49(+8.72%)·站回 POC 下沿·跟 BTC beta 大彈", "result": "守 VAL✅·beta 反彈"}
+    ],
+    "lesson": "連兩期 radar 判 BTC/ETH/MSTR 偏空高信心(CVD 派發)，但 cash 端出現強 beta 反彈——radar 是規則化結構層、抓不到『今日 ISM 強+VIX 退潮+風險胃納回歸』的情境催化，衝突時兩者並陳不強行統一。教訓重申：relief bounce(F&G 12 極端恐懼下的反彈)≠結構翻多；守住別追，等 CVD 轉流入+站穩 POC 才改判。"
+  },
+  "s1_quotes": {
+    "assets": [
+      {"sym": "BTC", "name": "Bitcoin 永續", "price": "60,890", "chg": "+3.08%", "dir": "up"},
+      {"sym": "ETH", "name": "Ethereum 永續", "price": "1,701", "chg": "+3.81%", "dir": "up"},
+      {"sym": "MSTR", "name": "MicroStrategy(cash)", "price": "86.49", "chg": "+8.72%", "dir": "up"},
+      {"sym": "NVDA", "name": "Nvidia(cash)", "price": "159.01", "chg": "+4.24%", "dir": "up"},
+      {"sym": "AMD", "name": "AMD(cash)", "price": "448.07", "chg": "+4.74%", "dir": "up"},
+      {"sym": "AVGO", "name": "Broadcom(cash)", "price": "336.37", "chg": "+3.72%", "dir": "up"},
+      {"sym": "PLTR", "name": "Palantir(cash)", "price": "177.74", "chg": "+5.55%", "dir": "up"},
+      {"sym": "SOXX", "name": "費半 ETF(cash)", "price": "142.20", "chg": "+3.11%", "dir": "up"},
+      {"sym": "MU", "name": "Micron(cash)", "price": "707.87", "chg": "+2.52%", "dir": "up"},
+      {"sym": "TSM", "name": "台積 ADR(cash)", "price": "372.81", "chg": "+2.04%", "dir": "up"},
+      {"sym": "INTC", "name": "Intel(cash)", "price": "60.52", "chg": "+2.22%", "dir": "up"},
+      {"sym": "META", "name": "Meta(cash)", "price": "646.55", "chg": "+2.06%", "dir": "up"},
+      {"sym": "GOOGL", "name": "Alphabet(cash)", "price": "299.43", "chg": "+1.45%", "dir": "up"},
+      {"sym": "EWY", "name": "南韓 ETF(cash)", "price": "147.45", "chg": "+1.87%", "dir": "up"},
+      {"sym": "TSLA", "name": "Tesla(cash)", "price": "417.38", "chg": "+0.88%", "dir": "up"},
+      {"sym": "SPY", "name": "S&P500 ETF(cash)", "price": "737.28", "chg": "+0.59%", "dir": "up"},
+      {"sym": "QQQ", "name": "Nasdaq100 ETF(cash)", "price": "664.87", "chg": "+1.02%", "dir": "up"},
+      {"sym": "QCOM", "name": "Qualcomm(cash)", "price": "169.30", "chg": "-0.84%", "dir": "down"},
+      {"sym": "AMZN", "name": "Amazon(cash)", "price": "256.55", "chg": "-0.85%", "dir": "down"},
+      {"sym": "MSFT", "name": "Microsoft(cash)", "price": "481.23", "chg": "-1.23%", "dir": "down"},
+      {"sym": "XAU", "name": "黃金 永續", "price": "3,651", "chg": "-0.23%", "dir": "flat"},
+      {"sym": "XAG", "name": "白銀 永續", "price": "43.83", "chg": "+1.22%", "dir": "up"},
+      {"sym": "COPPER", "name": "銅 永續", "price": "5.633", "chg": "+1.42%", "dir": "up"},
+      {"sym": "XPT", "name": "鉑 永續", "price": "1,326", "chg": "-0.58%", "dir": "flat"},
+      {"sym": "XPD", "name": "鈀 永續", "price": "903", "chg": "+0.60%", "dir": "up"},
+      {"sym": "CRWV", "name": "CoreWeave(AI 基建信用)", "price": "50.20", "chg": "+4.66%", "dir": "up"},
+      {"sym": "SPCX", "name": "SpaceX 永續代理", "price": "139.87", "chg": "+2.73%", "dir": "up"}
+    ],
+    "macro": [
+      {"name": "DXY 美元", "val": "104.44", "chg": "+0.05%", "note": "持平·月線仍強"},
+      {"name": "VIX", "val": "20.46", "chg": "-6.8%", "note": "退潮(自 21.96)·但 F&G 12 極端恐懼並存"},
+      {"name": "美 10Y", "val": "4.996%", "chg": "+7.3bp", "note": "逼近 5%·近一年新高"},
+      {"name": "美 30Y", "val": "5.373%", "chg": "+7.2bp", "note": "財政/供給/期限溢價"},
+      {"name": "日本 30Y JGB", "val": "創新高", "chg": "↑", "note": "CNBC：日 30Y 殖利率創紀錄·carry 尾部風險"},
+      {"name": "德國 Bund", "val": "走闊(bond rout)", "chg": "↑", "note": "全球債市拋售·Trump 關稅威脅加速"},
+      {"name": "HY OAS", "val": "3.77%", "chg": "stale(11/25)", "note": "T+1 落後·HYG 即時 -0.03% 持平"},
+      {"name": "IG OAS", "val": "0.99%", "chg": "stale(11/25)", "note": "投資級穩·未外溢"},
+      {"name": "ISM 製造業 PMI", "val": "55.4%", "chg": "強擴張", "note": "11 月·今日 10:00 剛出·growth 樂觀→支撐 risk-on+利率升"},
+      {"name": "TWII 台股", "val": "41,540", "chg": "+1.02%", "note": "跟半導體續彈"},
+      {"name": "USD-JPY", "val": "159.97", "chg": "+0.26%", "note": "carry 未發動(逼 160)"},
+      {"name": "F&G 加密", "val": "12", "chg": "極端恐懼", "note": "與價格反彈背離"},
+      {"name": "WTI 原油", "val": "86.39", "chg": "+4.84%", "note": "荷莫茲海峽航運中斷(伊朗佈雷/攻擊油輪·WSJ)·OPEC+ 過剩敘事對沖"},
+      {"name": "Brent", "val": "91.93", "chg": "+4.51%", "note": "同步跳升·地緣供給端·波動大"}
+    ]
+  },
+  "s2_regime": {
+    "rows": [
+      {"dim": "核心變數", "read": "AI 題材 risk-on 胃納 vs 全球 bond rout（10Y 逼近 5%/日 30Y JGB 創新高）+ Fed 12 月升息路徑"},
+      {"dim": "短期（日內）", "read": "risk-on 風險胃納回歸主導、利率上行為並存背景(非升息恐慌性拋售·VIX 反降)：ISM 55.4% 強+VIX 退潮(20.46)→半導體/加密/股指齊漲·BTC 重上 $60k。但長久期 MSFT-1.23%/AMZN-0.85% 逆勢=利率上行壓敏感腿真實存在。F&G 12 極端恐懼+radar 五標的偏空=反彈非翻多"},
+      {"dim": "中期（數週）", "read": "12/04 NFP + 12/09-10 FOMC 升息落地為主軸；升息+bond rout 壓無息貴金屬與高估值 AI/加密，但 ISM 強削弱『衰退』敘事"},
+      {"dim": "長期（數月）", "read": "去美元化/央行購金(貴金屬結構長多) vs 財政赤字+發債供給+關稅(長端殖利率結構逆風)；AI capex 可持續性(CRWV 信用為風向鏢，今日 +4.66% 無壓力)"},
+      {"dim": "Regime 判定", "read": "AI Capex 題材 risk-on × 全球 bond rout（升息+財政/關稅）背景——成長未衰(ISM 強)但利率結構逆風，題材輪動主導、方向待 NFP/FOMC"}
+    ]
+  },
+  "s3_consensus": {
+    "rows": [
+      {"topic": "半導體/AI", "expect": "NVDA 連跌後見頂、AI 泡沫破", "actual": "cash 廣度強彈 NVDA+4.24%/AMD+4.74%/SOXX+3.11%·AI complex 連鎖買盤", "mispricing": "washout 後 relief bounce·題材未死但 F&G 12 顯示情緒仍脆弱"},
+      {"topic": "加密", "expect": "升息壓 BTC 跌破 $60k 續弱", "actual": "BTC 重上 $60k(+3.08%)·MSTR cash+8.72%·ETH+3.81%", "mispricing": "radar 仍偏空高信心(CVD 派發)·反彈為 beta 胃納非結構翻多"},
+      {"topic": "債市", "expect": "Fed 控利率、10Y 回落", "actual": "10Y 逼近 5%(+7.3bp)/日 30Y JGB 創新高·bond rout(Trump 關稅)", "mispricing": "長端是財政/供給/關稅定價非 Fed 可控·升息只控短端"},
+      {"topic": "貴金屬", "expect": "避險買盤推金創高", "actual": "金近平盤 -0.23%·被升息+實質利率封頂", "mispricing": "risk-on 日避險需求低·結構長多未變但週期逆風"}
+    ],
+    "alert": "最大 Mispricing＝『債市問題被誤當 Fed 政策』：10Y 逼近 5% + 日本 30Y JGB 創新高是全球 bond rout（財政赤字+發債供給+Trump 關稅威脅+期限溢價），Fed 升息只控短端(2Y)、控不住長端。今日 ISM 55.4% 強擴張使市場把 yields up 解讀為『成長樂觀』而非『升息恐慌』，故股/加密能同漲——但這層 risk-on 建立在『成長續強』假設上，一旦 12/04 NFP 走弱或 bond rout 加速到 IG 外溢，relief bounce 會快速逆轉。"
+  },
+  "s4_matrix": {
+    "rows": [
+      {"rank": "1", "asset": "MSTR(cash)", "chg": "+8.72%", "st": "中性", "driver": "BTC beta 放大·風險胃納回歸(永續/cash 背離收斂)"},
+      {"rank": "2", "asset": "PLTR(cash)", "chg": "+5.55%", "st": "多", "driver": "AI 軟體題材·risk-on 高 beta"},
+      {"rank": "3", "asset": "AMD(cash)", "chg": "+4.74%", "st": "多", "driver": "半導體廣度買盤·AI complex 連鎖(Bloomberg)"},
+      {"rank": "4", "asset": "CRWV(cash)", "chg": "+4.66%", "st": "多", "driver": "AI 基建信用個股隨 risk-on 回補·信用壓力未升"},
+      {"rank": "5", "asset": "NVDA(cash)", "chg": "+4.24%", "st": "多", "driver": "Jensen Huang 聽證會前+AI complex 領漲(IBD/Bloomberg)·自昨 +1.37% 加碼"},
+      {"rank": "6", "asset": "ETH(永續)", "chg": "+3.81%", "st": "中性", "driver": "加密胃納回歸 beta·radar 仍偏空(CVD 派發)"},
+      {"rank": "7", "asset": "AVGO(cash)", "chg": "+3.72%", "st": "多", "driver": "半導體廣度·客製 ASIC 題材"},
+      {"rank": "8", "asset": "SOXX(cash)", "chg": "+3.11%", "st": "中性(區間)", "driver": "費半 ETF 隨廣度彈·仍深在 VA 下"},
+      {"rank": "9", "asset": "BTC(永續)", "chg": "+3.08%", "st": "中性", "driver": "重上 $60k 站 POC·胃納回歸 beta·radar 偏空"},
+      {"rank": "10", "asset": "SPCX(永續)", "chg": "+2.73%", "st": "多", "driver": "SpaceX 代理·risk-on"},
+      {"rank": "11", "asset": "MU(cash)", "chg": "+2.52%", "st": "多", "driver": "記憶體供不應求題材續·廣度"},
+      {"rank": "12", "asset": "INTC(cash)", "chg": "+2.22%", "st": "多", "driver": "半導體廣度買盤"},
+      {"rank": "13", "asset": "META(cash)", "chg": "+2.06%", "st": "多", "driver": "大型科技 risk-on"},
+      {"rank": "14", "asset": "TSM(cash)", "chg": "+2.04%", "st": "多", "driver": "晶圓代工龍頭·廣度"},
+      {"rank": "15", "asset": "EWY(cash)", "chg": "+1.87%", "st": "多", "driver": "南韓半導體 beta(記憶體)"},
+      {"rank": "16", "asset": "GOOGL(cash)", "chg": "+1.45%", "st": "多", "driver": "昨 +7.35% 題材噴出後今日續漲放緩·漲多整理"},
+      {"rank": "17", "asset": "COPPER(永續)", "chg": "+1.42%", "st": "中性", "driver": "工業金屬·ISM 強擴張支撐 ｜工業腿"},
+      {"rank": "18", "asset": "XAG 白銀(永續)", "chg": "+1.22%", "st": "偏空(radar)", "driver": "小彈·銅同向→工業腿為主、非避險貨幣腿 ｜工業"},
+      {"rank": "19", "asset": "QQQ(cash)", "chg": "+1.02%", "st": "多", "driver": "科技權值撐·大盤 risk-on"},
+      {"rank": "20", "asset": "TSLA(cash)", "chg": "+0.88%", "st": "多", "driver": "大型科技跟漲·力道較弱"},
+      {"rank": "21", "asset": "XPD 鈀(永續)", "chg": "+0.60%", "st": "中性", "driver": "工業金屬小彈 ｜工業"},
+      {"rank": "22", "asset": "SPY(cash)", "chg": "+0.59%", "st": "多", "driver": "大盤小紅·廣度轉強但權值分化(MSFT/AMZN 拖)"},
+      {"rank": "23", "asset": "XAU 黃金(永續)", "chg": "-0.23%", "st": "偏空(radar)", "driver": "near 平盤·升息+實質利率封頂·risk-on 日避險需求低 ｜貨幣腿逆風"},
+      {"rank": "24", "asset": "XPT 鉑(永續)", "chg": "-0.58%", "st": "中性", "driver": "小跌 ｜工業"},
+      {"rank": "25", "asset": "QCOM(cash)", "chg": "-0.84%", "st": "偏空", "driver": "板塊內最弱·昨 -4.76% 後收斂·個股性(Wall St『just not Nvidia/QCOM』)"},
+      {"rank": "26", "asset": "AMZN(cash)", "chg": "-0.85%", "st": "中性", "driver": "長久期科技逆勢·共享久期/輪動因子(利率上行壓)·非大盤轉弱"},
+      {"rank": "27", "asset": "MSFT(cash)", "chg": "-1.23%", "st": "中性", "driver": "長久期科技最弱·利率上行壓敏感腿+資金輪出至半導體·分化/輪動非 tape 轉弱"}
+    ]
+  },
+  "s5_risk": {
+    "risks": [
+      {"risk": "全球 bond rout 加速（10Y 破 5%/日 30Y JGB 創新高/Trump 關稅威脅）", "prob": "高", "impact": "實質利率升→壓無息貴金屬+高估值 AI/加密·若外溢 IG 則 risk-off 升級", "assets": "XAU/XAG/BTC/高本益比科技", "severity": 4},
+      {"risk": "12/04 NFP 走弱 or 強，牽動升息終點重定價", "prob": "高", "impact": "弱→降息預期(利多風險資產)·強→升息續集(壓無息)·ISM 強已偏鷹", "assets": "全資產", "severity": 4},
+      {"risk": "relief bounce 逆轉（F&G 12 極端恐懼+radar 五標的偏空並存）", "prob": "中", "impact": "胃納回歸若曇花一現·CVD 續派發→回測 VAL(BTC 57.4k)", "assets": "BTC/ETH/MSTR/半導體", "severity": 3},
+      {"risk": "carry trade 平倉（USDJPY 逼 160+日 30Y JGB 創高）", "prob": "中", "impact": "日資回流→跨資產去槓桿踩踏·跨資產同步暴動隱形觸發", "assets": "全球風險資產", "severity": 3},
+      {"risk": "油價 +4.8% 荷莫茲海峽航運中斷（伊朗佈雷/攻擊油輪·WSJ）地緣供給升級", "prob": "中", "impact": "通膨預期升→強化升息+壓估值·OPEC+ 過剩敘事對沖故波動大", "assets": "通膨敏感/貴金屬/能源", "severity": 3}
+    ],
+    "setups": [
+      {"asset": "XAU 金", "price": "3,651", "pattern": "紡錘線/母子(radar·動能衰竭)·深在 VA 下", "basis": "升息封頂·守 3,400 HSBC/3,500 支撐"},
+      {"asset": "XAG 銀", "price": "43.83", "pattern": "無明顯型態·深在 VA 下", "basis": "工具偏多低信心(+3)·工業腿·支撐 VAL 40.9/20 日低 40.05"},
+      {"asset": "SOXX", "price": "142.20", "pattern": "紡錘線(bull·動能衰竭)·VA 下卡 LVN 143.8", "basis": "日線 ST 中性·站 LVN 143.8 才續彈"},
+      {"asset": "BTC", "price": "60,890", "pattern": "健康下跌後短彈·站 POC 59,800", "basis": "守 VAL 57,351·站穩 POC 轉強"},
+      {"asset": "MSTR", "price": "86.49(cash)", "pattern": "永續/cash 背離收斂·BTC beta", "basis": "守 VAL 74.4·站回 POC 96 才轉強"},
+      {"asset": "NVDA", "price": "159.01", "pattern": "廣度領漲·聽證會前", "basis": "站 155 則續多·破則回補結束"},
+      {"asset": "XPD 鈀", "price": "903", "pattern": "工業金屬小彈", "basis": "跟銅/ISM·區間"},
+      {"asset": "XPT 鉑", "price": "1,326", "pattern": "小跌中性", "basis": "工業腿·區間"},
+      {"asset": "ETH", "price": "1,701", "pattern": "beta 反彈·funding 偏熱(分位 92%)", "basis": "守 VAL 1,605·funding 熱易殺多"},
+      {"asset": "QCOM", "price": "169.30", "pattern": "板塊內最弱·收斂", "basis": "個股性·催化嚴守待查"},
+      {"asset": "COPPER 銅", "price": "5.633", "pattern": "ISM 強支撐工業腿", "basis": "工業需求代理·區間偏多"},
+      {"asset": "CRWV", "price": "50.20", "pattern": "AI 信用個股回補 +4.66%", "basis": "信用壓力風向鏢·未升=局部可控"}
+    ]
+  },
+  "s6": {
+    "xau": {
+      "st": "SuperTrend(300,3)：1d 中性(c3651/ATR 1d≈94) ｜ 4h 中性 ｜ 1h 中性——三框全中性=盤整偏弱；深在 VA 下方=空頭結構未改",
+      "scorecard": [
+        {"factor": "DXY", "read": "104.44 今日持平(+0.05%)·月線仍強", "score": "-1 利空(月線)"},
+        {"factor": "實質利率 DFII10", "read": "10Y 逼近 5%·實質利率升(升息押注)", "score": "-1 利空"},
+        {"factor": "央行購金", "read": "結構長多未變", "score": "+1 利多(結構)"},
+        {"factor": "SuperTrend", "read": "三框中性·深在 VA 下", "score": "-1 利空"},
+        {"factor": "地緣(油價+4.5%)", "read": "油跳升但今日催化待查·金未跟漲=市場未定價地緣避險", "score": "0 中性"}
+      ],
+      "bias_24h": "24h 預估 ATR(1d)≈94 → 3,557–3,745（現價 3,651±ATR）；risk-on 日避險需求低、偏下緣受升息封頂",
+      "ops": [
+        {"scenario": "區間偏空", "entry": "反彈近 3,745 試空", "stop": "3,780", "target": "3,500/3,400", "rr": "1:2.5"},
+        {"scenario": "守 3,400 做多", "entry": "3,400 HSBC 支撐止穩", "stop": "3,360", "target": "3,550", "rr": "1:3.5"}
+      ],
+      "scenarios_5d": [
+        {"name": "升息封頂續弱", "prob": "45%", "desc": "12/04 NFP 強→實質利率升·測 3,500/3,400"},
+        {"name": "區間震盪", "prob": "40%", "desc": "3,500–3,700 盤整·等 FOMC"},
+        {"name": "避險反彈", "prob": "15%", "desc": "bond rout 外溢 risk-off→金重獲避險買盤"}
+      ],
+      "extra": "黃金→白銀傳導：金近平盤、銀 +1.22% 且銅同向(+1.42%)→白銀今日為『工業腿』主導、非跟金的貨幣腿；金銀比 83.4(5日 -1.23)=略收斂偏工業。<!--3.8:XAU-->"
+    },
+    "xag": {
+      "st": "SuperTrend(300,3)：1d/4h/1h 全中性=盤整；radar 判偏空高信心(CVD 派發)·深在 VA 下",
+      "scorecard": [
+        {"factor": "DXY", "read": "104.44 持平", "score": "0 中性"},
+        {"factor": "黃金方向", "read": "金近平盤·未領漲", "score": "0 中性"},
+        {"factor": "金銀比", "read": "83.4(5日 -1.23)·略收斂=工業腿", "score": "+1 偏工業多"},
+        {"factor": "SuperTrend", "read": "三框中性·深在 VA 下", "score": "-1 利空"},
+        {"factor": "COT 投機空單", "read": "19,220 口(26週 100%/52週 88.2%/5年 24.7%·全距 10556)", "score": "0 帶寬假象"},
+        {"factor": "現貨溢價/實體", "read": "無即時逼倉證據", "score": "0 中性"},
+        {"factor": "風險事件", "read": "ISM 強+risk-on 支撐工業腿", "score": "+1 偏多"}
+      ],
+      "bias_24h": "24h 預估 → 42.5–45.1（現價 43.83±ATR）；工業腿+ISM 強偏上·但深在 VA 下方結構偏弱",
+      "ops": [
+        {"scenario": "工業腿偏多", "entry": "站回 44.5 試多", "stop": "42.8", "target": "47(LVN)", "rr": "1:1.8"},
+        {"scenario": "區間偏空", "entry": "反彈 45 試空", "stop": "46.5", "target": "41/40", "rr": "1:2"}
+      ],
+      "scenarios_5d": [
+        {"name": "工業腿撐區間", "prob": "45%", "desc": "ISM 強+銅穩→40–47 盤整"},
+        {"name": "跟金受升息壓", "prob": "35%", "desc": "實質利率升→測 40.05(20 日低)"},
+        {"name": "搶貨/軋空彈", "prob": "20%", "desc": "COT 空單高位若觸發軋空→彈向 47"}
+      ],
+      "chips": "COT 投機空單 19,220 口（26週 pct 100.0% / 52週 pct 88.2% / 5年 pct 24.7%，26週全距僅 10,556 口、空單/OI 16.5%）→空頭在近半年區間相對高、放 5 年仍偏低=『有累積、尚不算大』。COT 落後約 10 天(2026-11-24 持倉)，原始口數跨 5 年受 OI 時代漂移不可比，為週級結構查證數據非進出場訊號。",
+      "attr": "屬性判定：今日銀+1.22% 且銅+1.42% 同向、金近平盤→『工業腿』主導。金銀比 83.4 略收斂支持工業。貨幣腿(跟金避險)今日未啟動。",
+      "riskctrl": "風控：支撐 VAL 40.9/20 日低 40.05；極端 $55 需 XAU<$3K+DXY>105(未達)；爆倉<$50 情境未觸發。",
+      "tool": "🔧 signals 工具參考欄（STEP 3.6 實跑·實驗性參考非進場依據）：綜合傾向【偏多(低信心)·分數 +3】；觸發進場訊號=無(誠實不硬找方向)；背景燈=OIL_WEAK_GREEN、GSR_CHEAP_GREEN。COT 三尺度同上(26週100%/52週88.2%/5年24.7%·全距10556)。工具偏多側較可靠、偏空側結構性失效；與我主觀(區間偏弱)略有分歧→並陳不強行統一。樣本外驗證未完成。<!--3.8:XAG-->"
+    },
+    "btc": {
+      "st": "SuperTrend(300,3)：1d/4h/1h 全中性(c60,790/ATR 1d≈2,473)=盤整；站上 POC 59,800 偏多端",
+      "scorecard": [
+        {"factor": "DXY", "read": "104.44 持平", "score": "0 中性"},
+        {"factor": "F&G", "read": "12 極端恐懼(與反彈背離)", "score": "+1 反向偏多(極端恐懼)"},
+        {"factor": "Funding", "read": "0.0100%(近120期分位 77%)·偏熱", "score": "-1 偏空(擁擠)"},
+        {"factor": "OI", "read": "103,239·未爆增", "score": "0 中性"},
+        {"factor": "美股", "read": "risk-on 齊漲·胃納回歸", "score": "+1 利多"},
+        {"factor": "鏈上/CVD", "read": "結構 1d CVD 淨流出 -100,843=派發·短線轉流入", "score": "-1 偏空(派發)"}
+      ],
+      "bias_24h": "24h 預估 ATR(1d)≈2,473 → 58,417–63,363（現價 60,890±ATR）；站 POC 59,800 偏多·funding 偏熱留意殺多",
+      "ops": [
+        {"scenario": "守 POC 做多", "entry": "回測 59,800(POC)止穩", "stop": "57,351(VAL)", "target": "62k/65.4k(HVN)", "rr": "1:2"},
+        {"scenario": "破 VAL 追空", "entry": "跌破 57,351+CVD 續派發", "stop": "59,800", "target": "54,744(LVN)", "rr": "1:1.8"}
+      ],
+      "scenarios_5d": [
+        {"name": "區間偏多", "prob": "45%", "desc": "守 VAL 57.4k·胃納回歸測 VAH 76k 遠·實際卡 65.4k HVN"},
+        {"name": "relief 逆轉", "prob": "35%", "desc": "CVD 續派發+F&G 恐懼→回測 VAL/54.7k"},
+        {"name": "升息衝擊", "prob": "20%", "desc": "NFP 強/bond rout 加速→破 VAL 測成本簇上緣"}
+      ],
+      "extra": "衍生品：funding 0.0100%(分位 77%)偏熱·OI 103,239·結構 CVD 淨流出 -100,843 派發·短線 CVD 後半轉流入(短彈)。CME Gap 無新增。ETF 流出近期待 T+1。radar 主劇本偏空高信心(0 vs 7.5)、但今日 cash 重上 $60k 為情境催化(ISM/VIX)→並陳不統一。<!--3.8:BTC-->",
+      "radar_html": "<div class=\"radar-draft\"><div class=\"radar-head\">🛰️ radar 客觀底稿（BTCUSDT·永續·2026-12-01 23:01）｜主劇本：偏空（高信心 0.0 vs 7.5）</div><table class=\"radar-panel\"><tr><td>報價</td><td>60,790　24h +2.92%</td></tr><tr><td>Volume Profile</td><td>POC 59,800｜VA 57,657–76,229</td></tr><tr><td>SuperTrend</td><td>1d 中/4h 中/1h 中</td></tr><tr><td>funding/OI</td><td>0.0100%（分位77%）｜OI 103,239</td></tr><tr><td>宏觀</td><td>10Y 4.994/DXY 104.44/VIX 20.44/HY 3.68</td></tr><tr><td>K線形態(日)</td><td>長線(bull)</td></tr><tr><td>CVD</td><td>健康下跌：價跌且資金流出·短線賣出·長短同向偏空注意超賣</td></tr></table><div class=\"radar-bear\"><b>偏空：</b>結構 1d CVD 淨流出 -100,843=派發(3/3)·短線 CVD 流出(1/3)·宏觀逆風 VIX≥20(2/3)</div><div class=\"radar-bull\"><b>偏多：</b>K線長線 bull(弱化 0/3)</div><div class=\"radar-note\">※ radar 規則化客觀層·情境催化(ISM/VIX/新聞)不在此欄·與情境判讀衝突並陳。今日 cash risk-on 反彈為情境層、radar 抓不到。</div></div>",
+      "urpd_html": "<div class=\"urpd-box\">🪙 BTC 成本分布代理（URPD proxy）<br>⚠ 交易所成交量(USD)成本代理(視窗 2023-02-06→2026-11-30)·非鏈上真 URPD(真鏈上請用 Glassnode/CoinGlass)<br>最大成本簇 POC 22,748.61 ｜ VA 19,549–87,805(70%)<br>壓力區(上)：65,409(HVN)、80,340(HVN)、87,805(VAH)、93,138(HVN)<br>支撐區(下)：29,148(HVN)、22,749(POC)、19,549(VAL)<br>真空帶 LVN：33,414/46,212/54,744/76,074<br>現價 60,825 在最大成本簇之上(成本簇為支撐·偏多結構)·視窗內約 35% 成交量在下方/65% 在上方 ⚠此為成交量-時間加權非真實持幣成本·不可當『供給在獲利%』。<!--3.8:BTC:urpd--></div>"
+    },
+    "eth": {
+      "st": "SuperTrend(300,3)：1d/4h/1h 全中性=盤整；radar 偏空高信心(0 vs 9.5)·funding 分位 92% 偏熱",
+      "scorecard": [
+        {"factor": "BTC 方向", "read": "BTC 重上 $60k 偏多端", "score": "+1 利多"},
+        {"factor": "ETH/BTC ratio", "read": "弱勢(ETH 1,701/BTC 60,890≈0.0279)·低檔", "score": "-1 偏空"},
+        {"factor": "Funding", "read": "0.0100%(分位 92%)=多頭偏熱易殺多", "score": "-1 偏空(擁擠)"},
+        {"factor": "OI", "read": "2,560,482·高", "score": "0 中性"},
+        {"factor": "催化劑", "read": "胃納回歸 beta·無 ETH 專屬新催化", "score": "+1 利多(beta)"}
+      ],
+      "bias_24h": "24h 預估 → 1,632–1,770（現價 1,701±ATR）；跟 BTC·funding 熱偏上緣有殺多風險",
+      "ops": [
+        {"scenario": "跟 BTC 做多", "entry": "守 1,605(VAL)回測多", "stop": "1,580", "target": "1,770/1,819(POC)", "rr": "1:1.8"},
+        {"scenario": "funding 熱殺多", "entry": "衝 1,770 遇阻", "stop": "1,800", "target": "1,650/1,605", "rr": "1:2"}
+      ],
+      "scenarios_5d": [
+        {"name": "跟 BTC 區間偏多", "prob": "45%", "desc": "守 VAL 1,605·測 POC 1,819"},
+        {"name": "funding 熱回吐", "prob": "35%", "desc": "多頭過熱→回測 VAL"},
+        {"name": "升息衝擊", "prob": "20%", "desc": "跟 BTC 破 VAL"}
+      ],
+      "extra": "ETH/BTC 分析：ratio 仍低檔弱勢、ETH 靠 BTC beta 非自身催化。衍生品：funding 分位 92% 顯著偏熱(較 BTC 77% 更擁擠)·結構 CVD 淨流出 -3,030,802 派發·radar 偏空高信心。今日反彈為胃納 beta·並陳不統一。",
+      "radar_html": "<div class=\"radar-draft\"><div class=\"radar-head\">🛰️ radar 客觀底稿（ETHUSDT·永續·2026-12-01 23:01）｜主劇本：偏空（高信心 0.0 vs 9.5）</div><table class=\"radar-panel\"><tr><td>報價</td><td>1,700　24h +3.75%</td></tr><tr><td>Volume Profile</td><td>POC 1,819｜VA 1,605–2,255</td></tr><tr><td>SuperTrend</td><td>1d 中/4h 中/1h 中</td></tr><tr><td>funding/OI</td><td>0.0100%（分位92%·偏熱）｜OI 2,560,482</td></tr><tr><td>宏觀</td><td>10Y 4.994/DXY 104.44/VIX 20.41/HY 3.68</td></tr><tr><td>K線形態(日)</td><td>無明顯形態</td></tr><tr><td>CVD</td><td>健康下跌：價跌資金流出·短線賣出·長短同向偏空</td></tr></table><div class=\"radar-bear\"><b>偏空：</b>結構 1d CVD 淨流出 -3,030,802=派發(3/3)·短線流出(1/3)·funding 分位92%偏熱易殺多(2/3)·宏觀逆風 VIX≥20(2/3)</div><div class=\"radar-bull\"><b>偏多：</b>（無）</div><div class=\"radar-note\">※ 情境催化不在此欄·今日 cash risk-on 反彈 radar 抓不到·並陳。</div></div>"
+    },
+    "stocks": {
+      "gainers": [
+        {"sym": "MSTR", "chg": "+8.72%(cash)", "analysis": "驅動：BTC 重上 $60k 的 beta 放大(MSTR=機構情緒代理)+風險胃納回歸·永續/cash 背離收斂。ST：中性(永續 86.6/cash 86.49)·站回 POC 96 下。方向：BTC beta 反彈偏多但 radar 偏空高信心、追高陷阱。入場/止損/目標：守 VAL 74.4 回測多·止損 73·目標 96(POC)。5日：跟 BTC·守 VAL 則區間。被選中＝漲幅第一+加密情緒代理。"},
+        {"sym": "PLTR", "chg": "+5.55%(cash)", "analysis": "驅動(待查一手)：AI 軟體題材+risk-on 高 beta·無個股專屬一手催化查到(暫未查到·非『查無』)。ST：多。方向：風險胃納 beta 偏多·漲多波動大。入場/止損/目標：站 175 續多·止損 170·目標 185。5日：題材 vs 回吐。被選中＝漲幅前段+AI 軟體龍頭。"},
+        {"sym": "NVDA", "chg": "+4.24%(cash)", "analysis": "驅動(RSS 多源·盤前主催化)：Trump 政府認真考慮『入股 Nvidia』傳聞(Barron's『Trump Gets Serious on Government Stake』/Semafor/Yahoo)為第一驅動+Jensen Huang 國會聽證會前卡位(IBD)+AI complex 連鎖買盤(Bloomberg)·自昨 +1.37% 加碼轉領漲。記憶體 11/30 已先噴(SK Hynix/Micron)廣度真實。ST：多(站 155)。方向：政府入股傳聞+washout relief bounce 偏多·聽證會為事件風險(日期/院別來源不一致·勿寫死)。入場/止損/目標：站 155 續多·止損 150·目標 165。5日：入股傳聞證實與否+聽證會+NFP。被選中＝半導體領漲+AI complex 核心。"}
+      ],
+      "losers": [
+        {"sym": "MSFT", "chg": "-1.23%(cash)", "analysis": "驅動(框架·非個股利空)：長久期成長股受今日利率上行(10Y 逼近 5%)壓敏感腿+資金輪出至半導體/GOOGL·與 AMZN 同向共享久期/輪動因子·無個股一手利空查到(暫未查到)。ST：中性。方向：分化/輪動非大盤轉弱·跌幅溫和。入場/止損/目標：守 475 則區間·破則補跌。5日：利率回落則回補。被選中＝大盤逆勢最弱權值。"},
+        {"sym": "AMZN", "chg": "-0.85%(cash)", "analysis": "驅動(框架)：長久期科技逆勢·與 MSFT 同向=利率上行共享因子·Cyber Monday 零售股獲利了結為次·無明確一手(暫未查到)。ST：中性。方向：分化/輪動·跌幅小。入場/止損/目標：守 254 區間。5日：跟大盤。被選中＝逆勢收黑之一。"},
+        {"sym": "QCOM", "chg": "-0.84%(cash)", "analysis": "驅動(嚴守待查)：板塊內最弱·昨 -4.76% 後今日收斂·RSS『What Triggered The Rise In Qualcomm』與 cash 實跌相反疑為舊/他日標題·『Wall St shopping chip stocks just not Nvidia/QCOM』顯示資金選擇性避開。催化嚴守『待查』不編反向故事。ST：偏空。方向：個股性落後·守 168 則止穩。入場/止損/目標：守 168 區間·破則續弱。5日：催化追蹤。被選中＝唯一半導體收黑。"}
+      ],
+      "quick": [
+        {"sym": "AMD", "price": "448.07", "chg": "+4.74%", "dir": "多", "levels": "站 440 續多", "note": "半導體廣度 AI complex 連鎖"},
+        {"sym": "AVGO", "price": "336.37", "chg": "+3.72%", "dir": "多", "levels": "站 330 續多", "note": "客製 ASIC 題材"},
+        {"sym": "MU", "price": "707.87", "chg": "+2.52%", "dir": "多", "levels": "守 700", "note": "記憶體供不應求"},
+        {"sym": "TSM", "price": "372.81", "chg": "+2.04%", "dir": "多", "levels": "守 365", "note": "代工龍頭廣度"},
+        {"sym": "INTC", "price": "60.52", "chg": "+2.22%", "dir": "多", "levels": "守 59", "note": "半導體廣度"},
+        {"sym": "META", "price": "646.55", "chg": "+2.06%", "dir": "多", "levels": "守 640", "note": "大型科技 risk-on"},
+        {"sym": "GOOGL", "price": "299.43", "chg": "+1.45%", "dir": "多", "levels": "守 295", "note": "昨 +7.35% 題材後整理"},
+        {"sym": "EWY", "price": "147.45", "chg": "+1.87%", "dir": "多", "levels": "守 145", "note": "南韓記憶體 beta"},
+        {"sym": "TSLA", "price": "417.38", "chg": "+0.88%", "dir": "多", "levels": "守 410", "note": "大型科技跟漲弱"},
+        {"sym": "SPY", "price": "737.28", "chg": "+0.59%", "dir": "多", "levels": "守 730", "note": "大盤小紅·廣度轉強"},
+        {"sym": "QQQ", "price": "664.87", "chg": "+1.02%", "dir": "多", "levels": "守 658", "note": "科技權值撐"},
+        {"sym": "CRWV", "price": "50.20", "chg": "+4.66%", "dir": "多", "levels": "AI 信用風向鏢", "note": "信用壓力未升=局部可控"}
+      ]
+    }
+  },
+  "s7_banks": {
+    "rows": [
+      {"src": "Barron's/Semafor", "view": "Trump 政府認真考慮入股 Nvidia(盤前主催化)", "impact": "NVDA 跳漲第一驅動·政策題材"},
+      {"src": "Bloomberg", "view": "US Futures Rally as Nvidia's Surge Ripples Across the AI Complex", "impact": "AI 連鎖買盤·半導體廣度"},
+      {"src": "IBD", "view": "Nvidia Jumps Ahead Of Jensen Huang Hearing(聽證會前)", "impact": "事件驅動·領漲"},
+      {"src": "Yahoo Finance", "view": "Wall Street goes Cyber Monday shopping for chip stocks — just not Nvidia(選擇性避開)", "impact": "輪動至其他晶片·QCOM/NVDA 分化"},
+      {"src": "CNBC", "view": "10Y Treasury 觸一年高·日本 30Y 創紀錄·bond sell-off 隨 Trump 關稅加速", "impact": "全球 bond rout·壓無息/高估值"},
+      {"src": "ISM(官方)", "view": "11 月製造業 PMI 55.4% 強擴張", "impact": "growth 樂觀支撐 risk-on·但偏鷹利率"}
+    ],
+    "options_structure": "VIX 20.46(-6.8% 退潮)·VXN(納指恐慌)仍偏高·BTC DVOL 中性。VIX 退潮=急性避險降溫但 F&G 12 極端恐懼並存→退潮≠築底。GEX/Call Skew：半導體題材噴出(NVDA/AMD)下 call 需求升。MSTR 選擇權籌碼本次 CBOE 延遲鏈 403 報錯(見 6-F)。散戶 vs 機構：F&G 12 極端恐懼+BTC 反彈=散戶恐慌中機構承接 or 短軋空·需 CVD 轉流入確認。"
+  },
+  "s8_calendar": {
+    "events": [
+      {"date": "12/01(週二·今日)", "event": "美股 cash 盤中·ISM 製造業 PMI 55.4%(已出·強)·Jensen Huang 國會聽證會"},
+      {"date": "12/03(週三)", "event": "ISM 服務業 PMI·ADP 民間就業(台北 21:15)"},
+      {"date": "12/04(週四)", "event": "★11 月非農 NFP(台北 21:30 冬令)——決定 Fed 升息路徑是否還有續集"},
+      {"date": "12/05(週五)", "event": "密大消費者信心·通膨預期"},
+      {"date": "12/09-10(週二-三)", "event": "★★FOMC 利率決議+記者會(台北 12/11 03:00 冬令)·升息落地+路徑終點"},
+      {"date": "持續", "event": "全球 bond rout(10Y 逼近 5%/日 30Y JGB 創高)+Trump 關稅威脅追蹤"}
+    ],
+    "ranking": "關鍵排名：① 12/09-10 FOMC 升息落地+路徑終點 ② 12/04 NFP(決定升息續集) ③ 全球 bond rout 會否外溢 IG(carry 平倉) ④ ISM 服務業(12/03) ⑤ 半導體廣度/NVDA 聽證會結果 ⑥ 油價 +4.5% 催化追蹤。"
+  },
+  "s9_scenarios": {
+    "prediction_market": [
+      {"item": "Fed 12 月升息", "prob": "99-100%", "note": "ISM 強+bond rout 偏鷹·緘默期前"},
+      {"item": "升息還有續集(2027 再升)", "prob": "市場押升息終點上修", "note": "bond traders·12/04 NFP 擺動"},
+      {"item": "BTC 守 $60k 收週", "prob": "~50%", "note": "胃納回歸 vs radar 偏空"}
+    ],
+    "base": {"prob": "50%", "desc": "risk-on 輪動續演但不翻多：半導體/AI 題材(NVDA/AMD)撐廣度·BTC 守 VAL 57.4k 於 60k 區間·金守 3,500-3,700。ISM 強+VIX 退潮壓過 bond rout·等 12/04 NFP 定升息路徑。F&G 12 顯示情緒仍脆弱。"},
+    "bull": {"prob": "22%", "desc": "NFP 適中(不過熱)+bond rout 止穩(10Y 回落 5% 下)→risk-on 延續·半導體領 SPY 續創高·BTC 站穩 POC 59,800 測 65.4k·VIX 破 18。"},
+    "bear": {"prob": "20%", "desc": "relief bounce 逆轉：CVD 續派發+F&G 恐懼未解→半導體回吐·BTC 跌破 VAL 57,351 測 54.7k·金受實質利率壓測 3,400。觸發＝NFP 過強(升息續集坐實)或 bond rout 加速。"},
+    "tail": {"prob": "8%", "desc": "bond rout 外溢系統性：10Y 破 5% 持續+日 30Y JGB 失控→carry 平倉(USDJPY 破 160)+IG OAS 走闊·跨資產去槓桿踩踏·金/加密從承接變被拖下水·VIX 破 30。觸發線＝HY+IG 齊飆。"}
+  },
+  "targets_38": {
+    "XAU": {
+      "patterns": "紡錘線(bull·小實體長上下影=動能衰竭)、母子(bull·動能衰竭)(radar 日線)·深在 VA 下方=空頭結構",
+      "supertrend": "1d/4h/1h 全中性(c3,651/ATR 1d≈94)=盤整偏弱",
+      "sr": "VPVR(波段 1d×180)：POC 4,144｜VA 3,971-4,470。現價 3,646 位於 VA 之下(偏空·支撐在 VAL 3,971 遠)；LVN 快穿 3,799/3,952；下方 HVN 支撐 3,607。整數關卡 3,500/3,400(HSBC)",
+      "bias": "跌破 3,500 且 DXY 續強才加碼偏空；站回 3,745(ATR 上緣)才中性·守 3,400 做多"
+    },
+    "XAG": {
+      "patterns": "無明顯單一型態(radar 日線)·radar 偏空高信心(CVD 派發)·深在 VA 下",
+      "supertrend": "1d/4h/1h 全中性=盤整",
+      "sr": "VPVR(1d×180)：POC 59.16｜VA 52.55-69.85。現價 43.71 位於 VA 之下(偏空)；LVN 快穿 45.9/47.97；下方 HVN 支撐 41.86·20 日低 40.05",
+      "bias": "站回 44.5(工業腿)才偏多·跌破 41.86/40.05 才加碼偏空"
+    },
+    "SOXX": {
+      "patterns": "紡錘線(bull·動能衰竭)(Yahoo 日線餵 patterns.detect_last)·方向 bias：bull 但動能衰竭=反彈需續量確認",
+      "supertrend": "日線 ST(300,3) 中性(c141.9/U155.8/L127.0/ATR≈4.81)=區間；(50,3) 亦中性。無幣安永續→4h/1h 框略(Yahoo 日線自算)",
+      "sr": "VPVR(Yahoo 1y 日線)：POC 112.87｜VA 99.97-177.37。現價 142.2 位於 VA 內偏下；真空帶 LVN 128.35/143.83/154.15(現價卡 143.8 LVN 下沿)；上方 HVN 壓力 169.63/VAH 177.37",
+      "bias": "站上 LVN 143.83 且半導體廣度續強才續彈·跌回 128.35(LVN)才轉弱；深在 VA 下為超賣反彈格局<!--3.8:SOXX-->"
+    },
+    "BTC": {
+      "patterns": "健康下跌(價跌量縮)後短線賣壓衰竭/買盤回歸·radar 日線 K 線『長線(bull)』·今日 cash 重上 $60k",
+      "supertrend": "1d/4h/1h 全中性(c60,790/ATR 1d≈2,473)=盤整·站上 POC 59,800 偏多端",
+      "sr": "VPVR(波段 90-180日)：POC 59,800｜VA 57,657-76,229。現價 60,890 位於 VA 內(POC 上沿)·VAL 57,351 為生死線；LVN 快穿下方 54,744、上方磁吸 65.4k HVN",
+      "bias": "守 POC 59,800 則偏多(測 65.4k HVN)·跌破 VAL 57,351+CVD 續派發才追空測 54.7k",
+      "urpd_html": "<div class=\"urpd-box\">🪙 BTC 成本分布代理（URPD proxy）<br>⚠ 交易所成交量(USD)成本代理(視窗 2023-02-06→2026-11-30)·非鏈上真 URPD(真鏈上請用 Glassnode/CoinGlass)<br>最大成本簇 POC 22,748.61 ｜ VA 19,549–87,805(70%)<br>壓力區(上)：65,409(HVN)、80,340(HVN)、87,805(VAH)<br>支撐區(下)：29,148(HVN)、22,749(POC)、19,549(VAL)<br>真空帶 LVN：33,414/46,212/54,744/76,074<br>現價 60,825 在最大成本簇之上(偏多結構)·視窗內約 35% 在下方/65% 在上方 ⚠成交量-時間加權非真實持幣成本。<!--3.8:BTC:urpd--></div>"
+    },
+    "MSTR": {
+      "patterns": "cash +8.72% 大彈·radar 日線無明顯單一型態(永續 86.6/cash 86.49 收斂)·BTC beta",
+      "supertrend": "1d/4h/1h 全中性(永續 c86.6)=盤整",
+      "sr": "VPVR(1d×180)：POC 96.15｜VA 74.45-137.57。現價(永續 86.6/cash 86.49)位於 VA 內(POC 下·偏弱)·VAL 74.45 為支撐；HVN 84.31；LVN 111.93",
+      "bias": "守 VAL 74.4 則區間·站回 POC 96 才轉強·跌破 74.4+BTC 破 VAL 則加速下行<!--3.8:MSTR-->",
+      "options_html": "<div class=\"opt-box\">⚠ MSTR 選擇權籌碼本次工具報錯（CBOE 延遲鏈 HTTP 403 Forbidden）→ 無 Max Pain/OI 牆/PCR/Gamma。延遲鏈反爬(非資料不存在)·下期重試。<!--3.8:MSTR:opt:na--></div>"
+    }
+  },
+  "adversarial": {
+    "gate_a": true,
+    "gate_b": true,
+    "gate_c": false,
+    "subagent_opened": true,
+    "verdicts": [
+      {"claim": "C1 全面 risk-on = VIX 退潮+胃納回歸 relief bounce，非結構翻多", "verdict": "CONFIRMED", "note": "反指三項(radar 五標的 CVD 派發偏空·信用利差 stale 未確認·僅單日)與『翻多』矛盾、與『relief bounce』一致。守住『非結構』限定詞不脫落。"},
+      {"claim": "C2 NVDA 領漲催化=聽證會前+AI complex 連鎖", "verdict": "CONFIRMED(已補主催化)", "note": "已補『Trump 政府認真考慮入股 Nvidia』為盤前第一驅動(Barron's/Semafor/Yahoo 證實)。記憶體 11/30 先噴→廣度真實非單點。『just not Nvidia』為 11/30 Cyber Monday 舊敘事、今日 NVDA 反轉領漲勿套用。聽證日期/院別來源不一致已加 caveat。"},
+      {"claim": "C3 BTC 重上 $60k/MSTR+8.72% = beta 反彈非結構翻多", "verdict": "CONFIRMED", "note": "MSTR 高 beta 放大(+8.72% vs BTC +3.08%)=胃納回歸特徵。結構翻多需現貨+ETF 轉淨流入(仍流出)+CVD 吸籌(仍派發)。BTC +3.08% 為永續滾動窗已標明、現貨另核。"},
+      {"claim": "C4 油價 +4.8% 催化待查、不歸因地緣", "verdict": "REFUTED→已改寫", "note": "推翻：12/01 一手來源明確歸因荷莫茲海峽航運中斷(伊朗佈雷/攻擊油輪·WSJ/Reuters/IRGC Navy 聲明)。已改為『地緣供給中斷驅動、OPEC+ 過剩敘事對沖故波動大』。WTI 86.39/+4.84% 經 Yahoo 即時重核無誤。"},
+      {"claim": "C5 10Y 逼近 5%+股同漲 = 成長樂觀非升息恐慌", "verdict": "PLAUSIBLE→已收斂", "note": "『成長樂觀』講太滿：DXY 持平+金近平盤非典型 risk-on 久期拋售；MSFT-1.23%/AMZN-0.85% 逆勢佐證利率上行壓長久期真實存在。已收斂為『risk-on 胃納回歸主導、利率上行並存背景、非升息恐慌性拋售』。"},
+      {"claim": "C6 QCOM/MSFT/AMZN 逆勢=個股性板塊內分化", "verdict": "CONFIRMED(措辭已精確化)", "note": "大盤廣度偏多(SPY+0.59%/QQQ+1.02%)、三檔收黑=分化非 tape 轉弱成立。措辭由『個股性』改為『分化/輪動(MSFT/AMZN 長久期受利率壓共享因子 + QCOM 自身弱勢)』。QCOM 催化嚴守待查勿套舊標題。"}
+    ]
+  },
+  "dashboard": {
+    "summary": "Risk-On 盤中反彈 × bond rout 背景｜廣度轉強(半導體/加密齊漲)｜但 F&G 12 極端恐懼+radar 五標的偏空=relief bounce 非翻多",
+    "generated": "2026-12-01 23:05 (台北)",
+    "riskoff": {"score": "48", "label": "🟡 中性偏 Risk-On（盤中反彈·但結構未翻多）", "stress": false, "data_bad": false},
+    "intraday": {"single": "62", "chop": "38", "label": "📈 全面上漲（多頭 ETF 普漲·半導體領）"},
+    "breadth": "全面上漲·半導體/AI 廣度轉強(QCOM/MSFT/AMZN 逆勢分化)",
+    "risk_rows": [
+      {"k": "主線", "v": "12/04 NFP + 12/09-10 FOMC 升息落地"},
+      {"k": "結構警報", "v": "radar 五標的偏空高信心(CVD 派發)·F&G 12·10Y 逼近 5%/日 30Y JGB 創高·carry(USDJPY 逼 160)"},
+      {"k": "今日驅動", "v": "ISM 55.4% 強+VIX 退潮→risk-on 壓過 bond rout"},
+      {"k": "信用", "v": "HYG 持平·IG 穩=無系統性壓力(局部)·CRWV +4.66% 回補"}
+    ]
+  },
+  "footer": "本報告僅供研究參考，非投資建議；交易有風險，決策請自負盈虧。數據源：Binance Futures(加密/金銀永續)、Yahoo Finance(美股 cash session vs 前收·宏觀·SOXX OHLC)、FRED(信用利差 T+1)、Google News RSS(多管道新聞查證)、Alternative.me(F&G)。工具：lenses.py/silver_daily.py/radar.py(BTC+ETH)/patterns/vpvr/urpd 均實跑(Gate E 工件 radar/silver/urpd 今日新鮮)；MSTR options_maxpain CBOE 延遲鏈 403 報錯已揭露(:opt:na)。★對抗式驗證：閘門 (a)【是】(MSTR+8.72%/PLTR+5.55%/NVDA 等 |24h%|≥5)、(b)【是】(今日 ISM PMI 數據+Fed 升息背景+油價地緣突發)、(c)【否】(本 session 無持倉動作詞)——(a)(b) 任一為是故已開獨立 Task subagent 跑對抗驗證。裁決：CONFIRMED×3(C1/C3/C6)、CONFIRMED-已補主催化×1(C2 補 Trump 入股 Nvidia 傳聞)、REFUTED-已改寫×1(C4 油價改歸因荷莫茲地緣供給中斷)、PLAUSIBLE-已收斂×1(C5 收斂為 risk-on 主導+利率上行並存)。relief bounce 與 radar 五標的偏空(CVD 派發)並存=反彈張力已明述。"
+}
