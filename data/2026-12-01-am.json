@@ -1,0 +1,2331 @@
+{
+ "meta": {
+  "date": "2026-12-01",
+  "type": "am",
+  "version": "V4.5",
+  "theme": "週二台北上午（美股週一 11/30 cash 完整收盤·現為盤後）——板塊內分化但廣度轉強：GOOGL +7.35% 領大型科技(Gemini/Search agent 題材)、記憶體/半導體真實強彈(MU+6.73%/EWY+6.54%/AVGO+3.83%/TSM+3.40%/NVDA+1.37%跟漲)、QCOM-4.76% 獨跌(催化待查)；大盤收紅 SPY+0.63%/QQQ+1.1%/SOXX+2.86%。但加密/MSTR/貴金屬收黑：BTC-0.89%/MSTR cash-2.54%/金-2.18%/銀-3.39%/鉑-3.76%。VIX-7.77% 退潮至 21.96。主線＝Fed 12月升息 all but guaranteed(FOMC 12/09-10·NFP 12/04)壓無息貴金屬+加密。",
+  "regime": {
+   "label": "AI Capex 題材輪動 × Fed 緊縮（升息壓無息/高估值）",
+   "color": "yellow"
+  },
+  "generated_tpe": "2026-12-01 10:05 (台北)",
+  "us_session": "美股週一 11/30 cash 完整收盤（美東 11/30 16:00 收，現 21:00 盤後）"
+ },
+ "s0_backtest": {
+  "prev": "2026-11-30-pm（週一台北晚上·美股 cash 開盤中·問 NVDA 能否止跌跟漲收斂分化、BTC 守 VAL、金守 3,400）",
+  "hit_summary": "方向命中（質性）約 4/5 ✅。上期核心問『NVDA 能否止跌跟漲、分化是否收斂』——cash 完整收盤答【部分是】：NVDA 由盤中 -1.25% 翻為收盤 +1.37%（止跌跟漲兌現、不再獨弱），分化改由 QCOM -4.76% 承接；大型科技領漲棒子交給 GOOGL +7.35%。上期『BTC 守 VAL 57.4k』獲驗（收 59,372 仍 VAL 上方）；『金守 3,400』仍守（3,598）但續遭升息封頂、銀 -3.39% 高 beta 回吐兌現。",
+  "rows": [
+   {
+    "sym": "NVDA/半導體",
+    "pred_range": "NVDA 能否止跌跟漲成分化收斂",
+    "pred_dir": "墊後觀察",
+    "actual": "NVDA 收 +1.37%(自盤中-1.25%翻紅)·MU+6.73%/EWY+6.54%/AVGO+3.83%/TSM+3.40%/INTC+3.14% 廣度強彈·QCOM-4.76% 改為獨弱",
+    "result": "NVDA 止跌✅跟漲✅·分化未消(換 QCOM 墊後)"
+   },
+   {
+    "sym": "BTC",
+    "pred_range": "守 VAL 57.4k 則區間",
+    "pred_dir": "偏空(radar 高信心)",
+    "actual": "59,372(-0.89% 永續)·仍 VAL 57,351 上方",
+    "result": "方向✅·VAL 上方"
+   },
+   {
+    "sym": "ETH",
+    "pred_range": "守 VAL 1,605",
+    "pred_dir": "偏空",
+    "actual": "1,658(+0.30%)·VAL 1,605 上方",
+    "result": "方向✅"
+   },
+   {
+    "sym": "XAU/XAG",
+    "pred_range": "金守 3,400·被升息封頂",
+    "pred_dir": "beta·非避險",
+    "actual": "金 3,598(-2.18%)/銀 42.74(-3.39%)·第三個月下跌",
+    "result": "方向✅·升息封頂兌現(銀領跌)"
+   },
+   {
+    "sym": "VIX",
+    "pred_range": "自 23.0 續退潮",
+    "pred_dir": "<24",
+    "actual": "21.96(-7.77%)·急性避險降溫",
+    "result": "✅ 退潮續 <24"
+   }
+  ],
+  "lesson": "上期問號『NVDA 能否收斂分化』答案是『NVDA 本身收斂了(翻紅)、但分化沒消——只是換了墊後標的(QCOM)』。教訓：『分化收斂』不等於『某一檔翻紅』；廣度轉強(多數半導體綠)下仍有個股獨弱時，別急著宣告『分化結束』，要問『誰接棒墊後、為什麼』。QCOM-4.76% 的催化本期新聞矛盾(RSS 舊標題寫 rallying) → 標『驅動待查』不臆測。"
+ },
+ "s1_quotes": {
+  "assets": [
+   {
+    "sym": "GOOGL",
+    "name": "Alphabet",
+    "price": "295.16",
+    "chg": "+7.35%",
+    "dir": "up"
+   },
+   {
+    "sym": "MU",
+    "name": "美光",
+    "price": "690.46",
+    "chg": "+6.73%",
+    "dir": "up"
+   },
+   {
+    "sym": "EWY",
+    "name": "南韓 ETF",
+    "price": "144.75",
+    "chg": "+6.54%",
+    "dir": "up"
+   },
+   {
+    "sym": "AVGO",
+    "name": "博通",
+    "price": "324.30",
+    "chg": "+3.83%",
+    "dir": "up"
+   },
+   {
+    "sym": "TSLA",
+    "name": "特斯拉",
+    "price": "413.73",
+    "chg": "+3.43%",
+    "dir": "up"
+   },
+   {
+    "sym": "TSM",
+    "name": "台積電 ADR",
+    "price": "365.37",
+    "chg": "+3.40%",
+    "dir": "up"
+   },
+   {
+    "sym": "INTC",
+    "name": "英特爾",
+    "price": "59.20",
+    "chg": "+3.14%",
+    "dir": "up"
+   },
+   {
+    "sym": "SOXX",
+    "name": "費城半導體 ETF",
+    "price": "137.91",
+    "chg": "+2.86%",
+    "dir": "up"
+   },
+   {
+    "sym": "AMZN",
+    "name": "亞馬遜",
+    "price": "258.74",
+    "chg": "+1.82%",
+    "dir": "up"
+   },
+   {
+    "sym": "NVDA",
+    "name": "輝達",
+    "price": "152.55",
+    "chg": "+1.37%",
+    "dir": "up"
+   },
+   {
+    "sym": "QQQ",
+    "name": "那斯達克100 ETF",
+    "price": "658.15",
+    "chg": "+1.10%",
+    "dir": "up"
+   },
+   {
+    "sym": "AMD",
+    "name": "超微",
+    "price": "427.78",
+    "chg": "+0.76%",
+    "dir": "up"
+   },
+   {
+    "sym": "META",
+    "name": "Meta",
+    "price": "633.47",
+    "chg": "+0.72%",
+    "dir": "up"
+   },
+   {
+    "sym": "SPY",
+    "name": "標普500 ETF",
+    "price": "732.92",
+    "chg": "+0.63%",
+    "dir": "up"
+   },
+   {
+    "sym": "ETH",
+    "name": "以太坊(永續)",
+    "price": "1,658",
+    "chg": "+0.30%",
+    "dir": "flat"
+   },
+   {
+    "sym": "BTC",
+    "name": "比特幣(永續)",
+    "price": "59,372",
+    "chg": "-0.89%",
+    "dir": "down"
+   },
+   {
+    "sym": "MSFT",
+    "name": "微軟",
+    "price": "487.20",
+    "chg": "-1.15%",
+    "dir": "down"
+   },
+   {
+    "sym": "COPPER",
+    "name": "銅(永續)",
+    "price": "5.529",
+    "chg": "-1.57%",
+    "dir": "down"
+   },
+   {
+    "sym": "XAU",
+    "name": "黃金(永續)",
+    "price": "3,598",
+    "chg": "-2.18%",
+    "dir": "down"
+   },
+   {
+    "sym": "PLTR",
+    "name": "Palantir",
+    "price": "168.39",
+    "chg": "-2.20%",
+    "dir": "down"
+   },
+   {
+    "sym": "XPD",
+    "name": "鈀(永續)",
+    "price": "884.3",
+    "chg": "-2.40%",
+    "dir": "down"
+   },
+   {
+    "sym": "MSTR",
+    "name": "MicroStrategy(cash)",
+    "price": "79.55",
+    "chg": "-2.54%",
+    "dir": "down"
+   },
+   {
+    "sym": "XAG",
+    "name": "白銀(永續)",
+    "price": "42.74",
+    "chg": "-3.39%",
+    "dir": "down"
+   },
+   {
+    "sym": "XPT",
+    "name": "鉑(永續)",
+    "price": "1,302",
+    "chg": "-3.76%",
+    "dir": "down"
+   },
+   {
+    "sym": "QCOM",
+    "name": "高通",
+    "price": "170.73",
+    "chg": "-4.76%",
+    "dir": "down"
+   }
+  ],
+  "macro": {
+   "dxy": "104.38（-0.01% 今日持平·月線走強）",
+   "vix": "21.96（-7.77%·退潮）",
+   "us10y": "4.923%（-1.3bp）",
+   "us30y": "5.301%（-0.45%）",
+   "hy_oas": "3.68%（11/27·自 3.77 收窄）",
+   "ig_oas": "0.97%（11/27·穩）",
+   "taiex": "41,730（+1.48%·週二 LIVE）",
+   "usdjpy": "159.63（carry 未發動）",
+   "fng": "12 極端恐懼",
+   "move": "暫缺",
+   "jp10y": "3.00%（30年新高·carry 尾部）",
+   "de10y": "暫缺"
+  }
+ },
+ "s2_regime": {
+  "rows": [
+   {
+    "dim": "核心變數",
+    "content": "Fed 12月升息押注 all but guaranteed（FOMC 12/09-10）×實質利率 DFII10 2.79% ×AI capex 題材輪動（GOOGL/記憶體領）"
+   },
+   {
+    "dim": "短期（日）",
+    "content": "板塊內分化但廣度轉強：大型科技/半導體收紅(GOOGL+7.35%/MU+6.73%)、QCOM 獨弱；加密/MSTR/貴金屬收黑。VIX 21.96 退潮=risk-on 但偏窄"
+   },
+   {
+    "dim": "中期（週）",
+    "content": "Fed 緊縮主導：升息壓無息貴金屬(第三個月下跌)+高估值；但 AI 題材(Gemini/記憶體 HBM 供不應求)撐半導體廣度"
+   },
+   {
+    "dim": "長期（月+）",
+    "content": "AI Capex Boom 結構未破（capex 可持續性+信用利差為尾部風險·HY 3.68 收窄暫穩）；去美元化長多 vs 升息週期逆風拉鋸"
+   },
+   {
+    "dim": "Regime 判定",
+    "content": "🟡 AI Capex 題材輪動 × Fed 緊縮（升息壓無息/高估值貨幣腿）——半導體廣度與貴金屬/加密分道"
+   }
+  ]
+ },
+ "s3_consensus": {
+  "rows": [
+   {
+    "theme": "Fed 12月",
+    "expect": "升息 all but guaranteed（99-100%）",
+    "actual": "RSS 多源證實·bond traders 押超過 12月還有升息",
+    "mispricing": "升息已充分定價·焦點移向 12/04 NFP 與升息路徑終點"
+   },
+   {
+    "theme": "半導體分化",
+    "expect": "NVDA 獨弱拖累板塊",
+    "actual": "NVDA 翻紅+1.37%、廣度轉強、改 QCOM-4.76% 獨弱",
+    "mispricing": "『NVDA＝半導體』敘事過度簡化·廣度(MU/TSM/AVGO)才是主體"
+   },
+   {
+    "theme": "貴金屬避險",
+    "expect": "地緣(Hormuz)升級→買金",
+    "actual": "金/銀/鉑齊跌·單日觸發＝股市 risk-on 輪動+月底部位(升息/月線強美元為背景)",
+    "mispricing": "避險敘事失效·貴金屬目前是『利率腿』不是『避險腿』；單日大跌是資金輪出無息資產(PLAUSIBLE·非當日新升息消息)"
+   },
+   {
+    "theme": "VIX 退潮",
+    "expect": "VIX 降=築底翻多",
+    "actual": "VIX 21.96 退潮但 F&G 12 極端恐懼·加密/MSTR 續弱",
+    "mispricing": "急性避險降溫≠結構翻多·退潮與極端恐懼並存"
+   }
+  ],
+  "alert": "最大 Mispricing＝『半導體分化』：市場把 NVDA 一檔當成整個半導體的體溫計，但週一 cash 廣度(MU+6.73%/TSM+3.40%/AVGO+3.83%/INTC+3.14%)真實強彈、NVDA 翻紅跟漲，墊後的是 QCOM(-4.76%、催化待查)。『NVDA 弱＝半導體崩』是過度擬合——廣度與個股須分開讀。"
+ },
+ "s4_matrix": {
+  "rows": [
+   {
+    "rank": "1",
+    "asset": "GOOGL",
+    "chg": "+7.35%",
+    "st": "多",
+    "driver": "Gemini Nano 用戶互動創高+Search『個人知識代理』計畫+Musk 稱 Google 要更多 SpaceX 算力（RSS 多源）"
+   },
+   {
+    "rank": "2",
+    "asset": "MU 美光",
+    "chg": "+6.73%",
+    "st": "多",
+    "driver": "記憶體/HBM 供不應求續演·半導體廣度領漲（washout 反彈）"
+   },
+   {
+    "rank": "3",
+    "asset": "EWY 南韓",
+    "chg": "+6.54%",
+    "st": "多",
+    "driver": "記憶體鏈(三星/SK海力士)連動·SKUU +15.88% 印證"
+   },
+   {
+    "rank": "4",
+    "asset": "AVGO 博通",
+    "chg": "+3.83%",
+    "st": "多",
+    "driver": "AI ASIC/網通需求·半導體廣度"
+   },
+   {
+    "rank": "5",
+    "asset": "TSLA",
+    "chg": "+3.43%",
+    "st": "多",
+    "driver": "大型科技 risk-on 跟漲·驅動待查個股催化"
+   },
+   {
+    "rank": "6",
+    "asset": "TSM 台積",
+    "chg": "+3.40%",
+    "st": "多",
+    "driver": "先進製程/AI 代工·半導體廣度"
+   },
+   {
+    "rank": "7",
+    "asset": "INTC",
+    "chg": "+3.14%",
+    "st": "中",
+    "driver": "半導體廣度跟漲"
+   },
+   {
+    "rank": "8",
+    "asset": "SOXX",
+    "chg": "+2.86%",
+    "st": "中",
+    "driver": "費半 ETF·廣度強彈但深在 VA 下"
+   },
+   {
+    "rank": "9",
+    "asset": "NVDA",
+    "chg": "+1.37%",
+    "st": "中",
+    "driver": "自盤中 -1.25% 翻紅·止跌跟漲但未領（不再獨弱）"
+   },
+   {
+    "rank": "10",
+    "asset": "META",
+    "chg": "+0.72%",
+    "st": "中",
+    "driver": "大型科技平盤偏多"
+   },
+   {
+    "rank": "11",
+    "asset": "SPY",
+    "chg": "+0.63%",
+    "st": "中",
+    "driver": "大盤小紅·半導體/大型科技撐"
+   },
+   {
+    "rank": "12",
+    "asset": "ETH",
+    "chg": "+0.30%",
+    "st": "中",
+    "driver": "永續平盤·radar 偏空高信心（CVD 派發）",
+    "leg_tag": "加密"
+   },
+   {
+    "rank": "13",
+    "asset": "BTC",
+    "chg": "-0.89%",
+    "st": "中",
+    "driver": "永續小跌·守 VAL 57.4k·F&G 12·升息背景壓",
+    "leg_tag": "加密"
+   },
+   {
+    "rank": "14",
+    "asset": "MSFT",
+    "chg": "-1.15%",
+    "st": "中",
+    "driver": "大型科技分化·驅動待查"
+   },
+   {
+    "rank": "15",
+    "asset": "COPPER 銅",
+    "chg": "-1.57%",
+    "st": "中",
+    "driver": "工業腿弱·需求憂慮",
+    "leg_tag": "工業"
+   },
+   {
+    "rank": "16",
+    "asset": "XAU 金",
+    "chg": "-2.18%",
+    "st": "中",
+    "driver": "Fed 升息押注+月線強美元·第三個月下跌·非避險",
+    "leg_tag": "貨幣(利率腿)"
+   },
+   {
+    "rank": "17",
+    "asset": "PLTR",
+    "chg": "-2.20%",
+    "st": "中",
+    "driver": "高估值回吐·驅動待查",
+    "leg_tag": "—"
+   },
+   {
+    "rank": "18",
+    "asset": "XPD 鈀",
+    "chg": "-2.40%",
+    "st": "中",
+    "driver": "貴金屬齊跌·工業腿",
+    "leg_tag": "工業"
+   },
+   {
+    "rank": "19",
+    "asset": "MSTR",
+    "chg": "-2.54%",
+    "st": "中",
+    "driver": "cash 收黑·BTC 弱+溢價回吐（永續滾動窗 +0.94% 不可當 cash）",
+    "leg_tag": "加密代理"
+   },
+   {
+    "rank": "20",
+    "asset": "XAG 銀",
+    "chg": "-3.39%",
+    "st": "中",
+    "driver": "高 beta 隨金跌+工業腿(銅)弱·升息封頂",
+    "leg_tag": "貨幣+工業雙殺"
+   },
+   {
+    "rank": "21",
+    "asset": "XPT 鉑",
+    "chg": "-3.76%",
+    "st": "中",
+    "driver": "貴金屬齊跌·工業腿最弱",
+    "leg_tag": "工業"
+   },
+   {
+    "rank": "22",
+    "asset": "QCOM 高通",
+    "chg": "-4.76%",
+    "st": "中",
+    "driver": "半導體唯一獨跌·RSS 標題矛盾(寫 rallying)→催化待查·不臆測",
+    "leg_tag": "—"
+   }
+  ]
+ },
+ "s5_risk": {
+  "risks": [
+   {
+    "risk": "Fed 12月升息路徑『終點』上修（bond traders 押超過 12月還有升息）",
+    "prob": "高",
+    "impact": "實質利率續升→壓無息貴金屬+高估值 AI/加密",
+    "assets": "XAU/XAG/BTC/高本益比科技",
+    "severity": 4
+   },
+   {
+    "risk": "12/04 NFP 意外強→強化升息路徑",
+    "prob": "中高",
+    "impact": "DXY+殖利率跳升→risk-off 回頭",
+    "assets": "全風險資產",
+    "severity": 4
+   },
+   {
+    "risk": "QCOM 獨跌催化擴散為半導體個股風險(財報/指引/訴訟待查)",
+    "prob": "中",
+    "impact": "若為行業訊號可能回頭殺廣度",
+    "assets": "QCOM/半導體",
+    "severity": 3
+   },
+   {
+    "risk": "AI capex 信用利差外溢(HY+IG 齊飆)",
+    "prob": "低(HY 3.68 收窄暫穩)",
+    "impact": "carry 平倉→金/加密由承接變被拖下水",
+    "assets": "CRWV/BTC/金",
+    "severity": 3
+   },
+   {
+    "risk": "日本 JGB 10Y 3.00% carry 平倉尾部",
+    "prob": "低-中",
+    "impact": "日資回流→全球去槓桿踩踏",
+    "assets": "跨資產",
+    "severity": 3
+   }
+  ],
+  "setups": [
+   {
+    "asset": "XAU 金",
+    "price": "3,598",
+    "pattern": "跌破月線·深在 VA 下",
+    "basis": "升息封頂·守 3,400 HSBC 支撐線"
+   },
+   {
+    "asset": "XAG 銀",
+    "price": "42.74",
+    "pattern": "高 beta 回吐·雙腿(貨幣+工業)弱",
+    "basis": "VAL 52.5 遠·守 41.86 HVN/40.05 月低"
+   },
+   {
+    "asset": "SOXX",
+    "price": "137.91",
+    "pattern": "紡錘線+上升窗(bull)·深在 VA 下",
+    "basis": "站上 141.2 HVN 續彈·守 123.8 ST 下軌"
+   },
+   {
+    "asset": "BTC",
+    "price": "59,372",
+    "pattern": "健康下跌(價跌量縮)·VA 內 POC 下",
+    "basis": "守 VAL 57,351 則區間·破則轉空"
+   },
+   {
+    "asset": "ETH",
+    "price": "1,658",
+    "pattern": "VA 內·funding 分位 84% 偏熱",
+    "basis": "守 VAL 1,605·funding 殺多風險"
+   },
+   {
+    "asset": "MSTR",
+    "price": "79.55",
+    "pattern": "cash 收黑·VA 內 POC(96)下",
+    "basis": "守 VAL 74.4·站回 POC 才轉強"
+   },
+   {
+    "asset": "GOOGL",
+    "price": "295.16",
+    "pattern": "題材噴出·+7.35%",
+    "basis": "追高陷阱·回測 274 前高轉支撐觀察"
+   },
+   {
+    "asset": "MU",
+    "price": "690.46",
+    "pattern": "記憶體強彈·+6.73%",
+    "basis": "HBM 供需題材·注意漲多回吐"
+   },
+   {
+    "asset": "NVDA",
+    "price": "152.55",
+    "pattern": "翻紅跟漲·未領",
+    "basis": "站穩 150 則跟半導體·破則重回獨弱"
+   },
+   {
+    "asset": "QCOM",
+    "price": "170.73",
+    "pattern": "獨跌 -4.76%·催化待查",
+    "basis": "守前低觀望·催化未明不接刀"
+   },
+   {
+    "asset": "XPT 鉑",
+    "price": "1,302",
+    "pattern": "工業腿最弱 -3.76%",
+    "basis": "貴金屬齊跌尾端"
+   },
+   {
+    "asset": "XPD 鈀",
+    "price": "884.3",
+    "pattern": "工業腿 -2.40%",
+    "basis": "跟貴金屬+工業雙弱"
+   }
+  ]
+ },
+ "s6": {
+  "xau": {
+   "st": "SuperTrend(300,3)：1d 中性(c3598/U3897/L3331/ATR94.3) ｜ 4h 中性(U3695/L3533/ATR27.1) ｜ 1h 中性(U3649/L3547/ATR17.0)——三框全中性=盤整偏弱",
+   "scorecard": [
+    {
+     "factor": "DXY",
+     "read": "104.38 今日持平(-0.01%)·但月線走強",
+     "score": "-1 利空(月線)"
+    },
+    {
+     "factor": "實質利率 DFII10",
+     "read": "2.79%(11/27)·升息押注推升",
+     "score": "-1 利空"
+    },
+    {
+     "factor": "央行購金",
+     "read": "結構長多未變",
+     "score": "+1 利多(結構)"
+    },
+    {
+     "factor": "SuperTrend",
+     "read": "三框中性·跌破月線",
+     "score": "-1 利空"
+    },
+    {
+     "factor": "地緣(Hormuz)",
+     "read": "有張力但市場未定價升級·金落後",
+     "score": "0 中性"
+    }
+   ],
+   "bias_24h": "24h 預估 ATR(1d)=94.3 → 3,504–3,693（現價 3,598±ATR）；偏下緣機率高(升息封頂)",
+   "ops": [
+    {
+     "scenario": "區間偏空",
+     "entry": "反彈近 3,690(VAL 下方)試空",
+     "stop": "3,720",
+     "target": "3,500/3,400",
+     "rr": "1:2.5"
+    },
+    {
+     "scenario": "守 3,400 做多",
+     "entry": "3,400 HSBC 支撐止穩",
+     "stop": "3,360",
+     "target": "3,550",
+     "rr": "1:3.5"
+    }
+   ],
+   "scenarios_5d": [
+    {
+     "name": "升息封頂續跌",
+     "prob": "45%",
+     "desc": "12/04 NFP 強→實質利率升·測 3,400"
+    },
+    {
+     "name": "區間 3,400-3,700",
+     "prob": "40%",
+     "desc": "升息已定價·區間震盪待 FOMC"
+    },
+    {
+     "name": "避險/弱美元反彈",
+     "prob": "15%",
+     "desc": "地緣升級或 DXY 轉弱→收復 3,700"
+    }
+   ],
+   "extra": "黃金→白銀傳導：金跌 -2.18% 帶動銀 -3.39%(高 beta·約 1.5x)；GSR 84.27(5日 -1.4)。金目前是『利率腿』非『避險腿』——避險敘事(Hormuz)失效。⚠對抗裁決(PLAUSIBLE)：升息/月線強美元是『背景壓力』，但單日大跌的『觸發』是股市 risk-on 輪動(資金流入半導體/VIX 退潮)＋月底部位調整，非當日新升息消息(升息早已 price-in)。<!--3.8:XAU-->"
+  },
+  "xag": {
+   "st": "SuperTrend(300,3)：1d 中性(c42.7/U52.6/L33.7/ATR3.16) ｜ 4h 中性(U45.1/L41.2/ATR0.65) ｜ 1h 中性(U43.9/L41.6/ATR0.38)——三框中性偏弱",
+   "scorecard": [
+    {
+     "factor": "DXY",
+     "read": "持平(今日)·月線強",
+     "score": "-1"
+    },
+    {
+     "factor": "黃金方向",
+     "read": "金 -2.18% 領跌",
+     "score": "-1"
+    },
+    {
+     "factor": "金銀比 GSR",
+     "read": "84.27(5日 -1.4/z+2.49)·略收斂但高",
+     "score": "0"
+    },
+    {
+     "factor": "SuperTrend",
+     "read": "三框中性",
+     "score": "-1"
+    },
+    {
+     "factor": "COT 投機空單",
+     "read": "19,220 口(26週pct100/52週88.2/5年24.7)·燃料池有累積尚不大",
+     "score": "0"
+    },
+    {
+     "factor": "現貨溢價/實體",
+     "read": "無即時逼倉證據",
+     "score": "0"
+    },
+    {
+     "factor": "工業腿(銅)",
+     "read": "銅 -1.57% 弱·工業需求憂慮",
+     "score": "-1"
+    }
+   ],
+   "bias_24h": "24h 預估 ATR(1d)=3.16 → 39.6–45.9（現價 42.74±ATR）；偏下(雙腿皆弱)",
+   "ops": [
+    {
+     "scenario": "區間偏空",
+     "entry": "反彈近 45 試空",
+     "stop": "46.2",
+     "target": "41.0/40.0",
+     "rr": "1:2"
+    },
+    {
+     "scenario": "守 40 月低搶反彈",
+     "entry": "40.0-41.86 止穩",
+     "stop": "39.5",
+     "target": "44",
+     "rr": "1:3"
+    }
+   ],
+   "scenarios_5d": [
+    {
+     "name": "雙腿弱續跌",
+     "prob": "45%",
+     "desc": "金跌+工業弱→測 40 月低"
+    },
+    {
+     "name": "區間 40-45",
+     "prob": "40%",
+     "desc": "跟金區間震盪"
+    },
+    {
+     "name": "beta 反彈",
+     "prob": "15%",
+     "desc": "金反彈則銀 1.5x 彈"
+    }
+   ],
+   "extra": "籌碼面：COT 投機空單 19,220 口·26週pct100%但5年pct僅24.7%(帶寬假象·空單『有累積尚不算大』·COT 落後約10天·非即時軋空訊號)。屬性判定：今日金銀比收斂(銀跌更兇)=工業主導+高 beta 回吐，雙屬性(貨幣+工業)同時走弱。風控：支撐 41.86 HVN/40.05 月低·極端 <40 需 XAU<3,400+DXY 續強。<!--3.8:XAG-->",
+   "signals_box": "🔧 signals 工具參考欄（silver_daily.py·實驗性·非進場依據）：綜合傾向【偏多(高信心)·分數 +5】；觸發進場訊號＝無(誠實不硬找方向)；背景燈 OIL_STRONG_GREEN+GSR_CHEAP_GREEN。COT 投機空單 19,220 口｜26週pct 100.0%／52週pct 88.2%／5年pct 24.7%／26週全距僅 10,556 口(空單/OI 16.5%)。⚠ 三尺度並陳避免帶寬假象(26週高+5年低並存)；COT 落後約10天(2026-11-24 持倉)、只反映報告日結構、非即時軋空頂底；工具偏多側較可靠、偏空側結構性失效；樣本外驗證未完成僅參考。工具傾向【偏多】與我主觀【區間偏空(升息封頂+雙腿弱)】衝突→兩者並陳不強行統一。"
+  },
+  "btc": {
+   "st": "SuperTrend(300,3)：1d 中性(c59,456/U66,860/L52,024/ATR2,473) ｜ 4h 中性(U62,396/L56,488/ATR985) ｜ 1h 中性(U61,090/L57,674/ATR569)——三框全中性=盤整",
+   "scorecard": [
+    {
+     "factor": "DXY",
+     "read": "104.38 持平·月線強",
+     "score": "-1"
+    },
+    {
+     "factor": "加密 F&G",
+     "read": "12 極端恐懼",
+     "score": "-1(情緒)/反指potential"
+    },
+    {
+     "factor": "Funding",
+     "read": "0.0089% 近120期分位71%=中性偏熱",
+     "score": "0"
+    },
+    {
+     "factor": "OI",
+     "read": "105,485·未見極端擠壓",
+     "score": "0"
+    },
+    {
+     "factor": "美股",
+     "read": "大盤小紅但加密未跟·脫鉤",
+     "score": "0"
+    },
+    {
+     "factor": "鏈上/CVD",
+     "read": "結構 1d CVD 淨流出 -101,925=派發",
+     "score": "-1"
+    }
+   ],
+   "bias_24h": "24h 預估 ATR(1d)=2,473 → 56,900–61,845（現價 59,372±ATR）；VA 內區間·守 VAL 57,351 是生死線",
+   "ops": [
+    {
+     "scenario": "區間",
+     "entry": "VAL 57.4k 止穩試多",
+     "stop": "56,800",
+     "target": "59,800 POC/61k",
+     "rr": "1:2"
+    },
+    {
+     "scenario": "破位轉空",
+     "entry": "跌破 VAL 57,351 追空",
+     "stop": "58,500",
+     "target": "54,744 LVN/52k",
+     "rr": "1:2.5"
+    }
+   ],
+   "scenarios_5d": [
+    {
+     "name": "VA 內區間",
+     "prob": "50%",
+     "desc": "57.4k-59.8k POC 下震盪"
+    },
+    {
+     "name": "破 VAL 轉空",
+     "prob": "30%",
+     "desc": "升息+CVD 派發→測 54.7k LVN"
+    },
+    {
+     "name": "極端恐懼反彈",
+     "prob": "20%",
+     "desc": "F&G 12 反指+短線 CVD 回流→站 POC 59.8k"
+    }
+   ],
+   "extra": "衍生品：funding 0.0089%(分位71%)·OI 105,485·結構 CVD 淨流出 -101,925 派發·短線 CVD 後半轉流入(可能短彈)。CME Gap 無新增。ETF 流出近期未止(待 T+1 數據)。<!--3.8:BTC-->",
+   "radar_html": "<div class=\"radar-draft\">\n  <div class=\"radar-head\">🛰️ radar 客觀底稿（BTCUSDT，永續，2026-12-01 10:02）｜主劇本：偏空（高信心，2.0 vs 6.5）</div>\n  <table class=\"radar-panel\">\n    <tr><td>報價</td><td>59363.3000　24h -0.91%</td></tr>\n    <tr><td>Volume Profile</td><td>POC 59800.03｜Value Area 57657.11–76229.06</td></tr>\n    <tr><td>SuperTrend(300,3)</td><td>1d:中 / 4h:中 / 1h:中</td></tr>\n    <tr><td>funding/OI</td><td>0.0089%（近120期分位71%）｜OI 105485.379</td></tr>\n    <tr><td>宏觀背景</td><td>10Y 4.923 / DXY 104.369 / VIX 21.96 / HY 3.68</td></tr>\n    <tr><td>K線形態(日)</td><td>無明顯形態</td></tr>\n    <tr><td>CVD規則判讀</td><td>健康下跌：價跌且資金流出 / 短線賣壓衰竭/買盤回歸（可能短彈或止穩） / 長短同向偏多，順勢但注意過熱</td></tr>\n  </table>\n  <div class=\"radar-bull\"><b>偏多訊號：</b><ul><li>[強度2/3 ×權重1.0] CVD短線：短線CVD 後半轉流入↑</li></ul></div>\n  <div class=\"radar-bear\"><b>偏空訊號：</b><ul><li>[強度3/3 ×權重1.5] CVD結構：結構1d CVD淨流出-101925=派發</li><li>[強度2/3 ×權重1.0] 宏觀：宏觀逆風：VIX 22.0≥20 恐慌</li></ul></div>\n  <div class=\"radar-watch\"><b>待盯數據：</b><ul><li>多方確認：短線CVD持續翻正 + 價站穩 POC 59800.03 / VAH 76229.06 + SuperTrend 轉多</li><li>空方確認：價跌破 VAL 57657.11 + 結構CVD續流出 + funding 轉負 + 宏觀逆風(VIX破20/HY走闊)</li><li>情境層（規則抓不到、需人工/LLM）：財報、指數調整(如MSCI)、政策/地緣催化、當日新聞</li></ul></div>\n  <div class=\"radar-note\">※ radar 為規則化客觀層，權重/門檻為經驗值未回測；情境催化（財報/MSCI 指數調整/地緣/當日新聞）不在此欄，須人工或 LLM 補，與我的情境判讀衝突時兩者並陳。</div>\n</div>\n\n",
+   "urpd_html": "<div class=\"urpd-box\">🪙 BTC 成本分布代理（URPD proxy）<br>⚠ 交易所成交量(USD)成本代理（視窗 2023-02-06→2026-11-30）；非鏈上真 URPD，真鏈上請用 Glassnode/CoinGlass<br>最大成本簇 POC 22,748.61 ｜ 價值區 VA 19,549.09–87,805.44（70%）<br>壓力區（上）：65,408.82(HVN)、80,339.90(HVN)、87,805.44(VAH)、93,137.96(HVN)<br>支撐區（下）：29,147.64(HVN)、22,748.61(POC)、19,549.09(VAL)<br>真空帶 LVN（快穿）：33,413.66、46,211.73、54,743.77、76,073.88、88,871.94、103,803.02<br>現價在最大成本簇之上（成本簇為支撐，偏多結構）<br>現價 59,398.94：本視窗約 35% 成交量在下方、65% 在上方　⚠此為『視窗內成交量-時間加權』非真實持幣成本；近 ATH 時下方%會機械趨近 100%，不可當『供給在獲利%』、不可與鏈上 URPD 類比</div>\n"
+  },
+  "eth": {
+   "st": "SuperTrend(300,3)：1d 中性(c1,661/U1,960/L1,359/ATR100) ｜ 4h 中性(U1,772/L1,547/ATR37.6) ｜ 1h 中性(U1,714/L1,604/ATR18.3)——三框中性",
+   "scorecard": [
+    {
+     "factor": "BTC 方向",
+     "read": "BTC -0.89% 偏弱·ETH 跟",
+     "score": "-0.5"
+    },
+    {
+     "factor": "ETH/BTC ratio",
+     "read": "0.0279(1658/59372)·相對弱勢",
+     "score": "-1"
+    },
+    {
+     "factor": "Funding",
+     "read": "0.0085% 近120期分位84%=偏熱(易殺多)",
+     "score": "-1"
+    },
+    {
+     "factor": "OI",
+     "read": "2,454,845·偏高",
+     "score": "0"
+    },
+    {
+     "factor": "催化劑",
+     "read": "無明確當日催化",
+     "score": "0"
+    }
+   ],
+   "bias_24h": "24h 預估 ATR(1d)=100 → 1,558–1,758（現價 1,658±ATR）；VA 內·守 VAL 1,605",
+   "ops": [
+    {
+     "scenario": "區間",
+     "entry": "VAL 1,605 止穩試多",
+     "stop": "1,585",
+     "target": "1,819 POC",
+     "rr": "1:2.5"
+    },
+    {
+     "scenario": "破位轉空",
+     "entry": "跌破 1,605 追空",
+     "stop": "1,650",
+     "target": "1,503 VAL(週期)",
+     "rr": "1:2"
+    }
+   ],
+   "scenarios_5d": [
+    {
+     "name": "VA 內區間",
+     "prob": "50%",
+     "desc": "1,605-1,819 POC 下震盪"
+    },
+    {
+     "name": "funding 殺多",
+     "prob": "30%",
+     "desc": "分位84%偏熱+CVD 派發→破 1,605"
+    },
+    {
+     "name": "跟 BTC 反彈",
+     "prob": "20%",
+     "desc": "BTC 站 POC 則 ETH 跟"
+    }
+   ],
+   "extra": "ETH/BTC ratio 0.0279 相對弱勢；funding 分位 84% 偏熱(殺多風險高於 BTC)；結構 1d CVD 淨流出 -3,077,205 派發。衍生品偏空訊號多於 BTC。",
+   "radar_html": "<div class=\"radar-draft\">\n  <div class=\"radar-head\">🛰️ radar 客觀底稿（ETHUSDT，永續，2026-12-01 10:02）｜主劇本：偏空（高信心，1.0 vs 7.5）</div>\n  <table class=\"radar-panel\">\n    <tr><td>報價</td><td>1658.4500　24h +0.28%</td></tr>\n    <tr><td>Volume Profile</td><td>POC 1819.07｜Value Area 1605.48–2254.80</td></tr>\n    <tr><td>SuperTrend(300,3)</td><td>1d:中 / 4h:中 / 1h:中</td></tr>\n    <tr><td>funding/OI</td><td>0.0085%（近120期分位84%）｜OI 2454844.931</td></tr>\n    <tr><td>宏觀背景</td><td>10Y 4.923 / DXY 104.37 / VIX 21.96 / HY 3.68</td></tr>\n    <tr><td>K線形態(日)</td><td>無明顯形態</td></tr>\n    <tr><td>CVD規則判讀</td><td>健康下跌：價跌且資金流出 / 短線持續買進 / 長短同向偏多，順勢但注意過熱</td></tr>\n  </table>\n  <div class=\"radar-bull\"><b>偏多訊號：</b><ul><li>[強度1/3 ×權重1.0] CVD短線：短線CVD 持續流入</li></ul></div>\n  <div class=\"radar-bear\"><b>偏空訊號：</b><ul><li>[強度3/3 ×權重1.5] CVD結構：結構1d CVD淨流出-3077205=派發</li><li>[強度1/3 ×權重1.0] funding：funding 0.0085% 近120期分位84%=多頭偏熱（易殺多）</li><li>[強度2/3 ×權重1.0] 宏觀：宏觀逆風：VIX 22.0≥20 恐慌</li></ul></div>\n  <div class=\"radar-watch\"><b>待盯數據：</b><ul><li>多方確認：短線CVD持續翻正 + 價站穩 POC 1819.07 / VAH 2254.80 + SuperTrend 轉多</li><li>空方確認：價跌破 VAL 1605.48 + 結構CVD續流出 + funding 轉負 + 宏觀逆風(VIX破20/HY走闊)</li><li>情境層（規則抓不到、需人工/LLM）：財報、指數調整(如MSCI)、政策/地緣催化、當日新聞</li></ul></div>\n  <div class=\"radar-note\">※ radar 為規則化客觀層，權重/門檻為經驗值未回測；情境催化（財報/MSCI 指數調整/地緣/當日新聞）不在此欄，須人工或 LLM 補，與我的情境判讀衝突時兩者並陳。</div>\n</div>\n\n"
+  },
+  "stocks": {
+   "gainers": [
+    {
+     "sym": "GOOGL",
+     "chg": "+7.35%",
+     "analysis": "驅動(RSS 多源查證)：Gemini Nano 模型用戶互動將創高(Moomoo)+Search 轉『個人知識代理』計畫(Yahoo Finance)+Musk 稱 Google 要更多 SpaceX 算力(Benzinga)。ST：大型科技領漲·站上前高 274。方向：題材噴出偏多但追高陷阱(已 +7%)。入場/止損/目標：回測 274 前高轉支撐試多·止損 270·目標 305。5日：題材延續 vs 漲多回吐。被選中＝漲幅第一+AI 敘事主引擎。"
+    },
+    {
+     "sym": "MU",
+     "chg": "+6.73%",
+     "analysis": "驅動：記憶體/HBM 供不應求續演(washout 反彈·自前段連跌)；SKUU +15.88% 印證記憶體鏈。ST：強彈偏多。方向：HBM 供需題材偏多·注意漲多。入場：回測均線不破續多·止損 650·目標 730。5日：記憶體超級週期 vs 回吐。被選中＝半導體廣度領漲代表。"
+    },
+    {
+     "sym": "EWY",
+     "chg": "+6.54%",
+     "analysis": "驅動：南韓記憶體鏈(三星/SK海力士)連動 MU/記憶體強彈·使用者持倉籃之一。ST：強彈。方向：跟記憶體偏多。入場：回測支撐續多·止損 140·目標 150。5日：記憶體鏈 vs 強美元壓亞幣。被選中＝使用者持倉+漲幅前段。"
+    }
+   ],
+   "losers": [
+    {
+     "sym": "QCOM",
+     "chg": "-4.76%",
+     "analysis": "驅動：半導體唯一獨跌(179.27→170.73)。RSS 標題矛盾(多條寫『rallying today / climbs as tech rebounds』疑為上週五舊標題)→與 cash 實跌方向相反·催化待查不臆測。ST：中性轉弱。方向：守前低觀望·催化未明不接刀。5日：若為行業訊號(指引/訴訟)恐擴散·若個股雜訊則區間。被選中＝跌幅第一+分化墊後接棒。"
+    },
+    {
+     "sym": "MSTR",
+     "chg": "-2.54%",
+     "analysis": "驅動：cash 收黑·BTC 弱(-0.89%)+溢價回吐(★永續滾動窗 +0.94% 是鏡像·不可當 cash 單日)。ST：VA 內 POC(96)下偏弱。方向：守 VAL 74.4 則區間·站回 POC 才轉強。5日：跟 BTC·BTC 破 VAL 則 MSTR 加速。被選中＝加密代理+cash/永續背離須澄清。"
+    },
+    {
+     "sym": "PLTR",
+     "chg": "-2.20%",
+     "analysis": "驅動：高本益比軟體回吐·驅動待查(無明確當日催化)。ST：中性轉弱。方向：高估值在升息背景承壓·區間偏弱。入場：守前低觀望·不追空。5日：AI 軟體敘事 vs 升息殺估值。被選中＝跌幅前段+高估值代表。"
+    }
+   ],
+   "quick": [
+    {
+     "sym": "NVDA",
+     "price": "152.55",
+     "chg": "+1.37%",
+     "dir": "多(翻紅)",
+     "levels": "守 150 跟半導體/破則獨弱",
+     "note": "自盤中 -1.25% 翻紅·止跌跟漲未領"
+    },
+    {
+     "sym": "TSM",
+     "price": "365.37",
+     "chg": "+3.40%",
+     "dir": "多",
+     "levels": "AI 代工·半導體廣度",
+     "note": "先進製程續強"
+    },
+    {
+     "sym": "AVGO",
+     "price": "324.30",
+     "chg": "+3.83%",
+     "dir": "多",
+     "levels": "AI ASIC 需求",
+     "note": "廣度領漲前段"
+    },
+    {
+     "sym": "AMD",
+     "price": "427.78",
+     "chg": "+0.76%",
+     "dir": "中",
+     "levels": "半導體廣度跟漲弱",
+     "note": "漲幅落後同業"
+    },
+    {
+     "sym": "TSLA",
+     "price": "413.73",
+     "chg": "+3.43%",
+     "dir": "多",
+     "levels": "大型科技 risk-on",
+     "note": "驅動待查個股催化"
+    },
+    {
+     "sym": "AMZN",
+     "price": "258.74",
+     "chg": "+1.82%",
+     "dir": "多",
+     "levels": "大型科技跟漲",
+     "note": "—"
+    },
+    {
+     "sym": "META",
+     "price": "633.47",
+     "chg": "+0.72%",
+     "dir": "中",
+     "levels": "平盤偏多",
+     "note": "—"
+    },
+    {
+     "sym": "MSFT",
+     "price": "487.20",
+     "chg": "-1.15%",
+     "dir": "空",
+     "levels": "大型科技分化",
+     "note": "驅動待查·唯一大型科技收黑"
+    },
+    {
+     "sym": "INTC",
+     "price": "59.20",
+     "chg": "+3.14%",
+     "dir": "多",
+     "levels": "半導體廣度",
+     "note": "—"
+    },
+    {
+     "sym": "SPY",
+     "price": "732.92",
+     "chg": "+0.63%",
+     "dir": "多",
+     "levels": "大盤小紅",
+     "note": "半導體/大型科技撐"
+    },
+    {
+     "sym": "QQQ",
+     "price": "658.15",
+     "chg": "+1.10%",
+     "dir": "多",
+     "levels": "科技權值撐",
+     "note": "GOOGL/半導體領"
+    }
+   ]
+  }
+ },
+ "s7_banks": {
+  "rows": [
+   {
+    "src": "Forbes(時間戳 11月底)",
+    "view": "Fed 預期 12/09 升息·通膨居高",
+    "impact": "升息路徑定價·壓無息資產"
+   },
+   {
+    "src": "MarketWatch(11月底)",
+    "view": "bond traders 押超過 12月還有升息",
+    "impact": "實質利率續升壓貴金屬/高估值"
+   },
+   {
+    "src": "HSBC(前期)",
+    "view": "黃金 3,400 為關鍵支撐",
+    "impact": "跌破則打開下行"
+   },
+   {
+    "src": "Reuters/Kitco(11/30)",
+    "view": "金第三個月下跌·升息+強美元壓過 Hormuz 張力",
+    "impact": "避險敘事失效·金為利率腿"
+   }
+  ],
+  "options_structure": "VIX 21.96(-7.77% 退潮)·VXN 33.3(納指恐慌仍高)·BTC DVOL 52.5(-2.7%)。VIX 退潮=急性避險降溫但 F&G 12 極端恐懼並存→退潮≠築底。GEX/Call Skew：半導體題材噴出(GOOGL/MU)下 call 需求升；MSTR 選擇權籌碼本次 CBOE 延遲鏈 403 報錯(見 6-F)。散戶 vs 機構：F&G 12 極端恐懼多為散戶恐慌、題材股(GOOGL)機構 FOMO 追 AI 敘事。"
+ },
+ "s8_calendar": {
+  "events": [
+   {
+    "date": "12/01(週二·今日)",
+    "event": "美股週一 cash 已收(盤後)·無 tier-1 數據·ISM 製造業 PMI(美東 10:00=台北 23:00)"
+   },
+   {
+    "date": "12/03(週三)",
+    "event": "ADP 民間就業·ISM 服務業 PMI"
+   },
+   {
+    "date": "12/04(週五)",
+    "event": "★11月非農就業(NFP·美東 8:30=台北 21:30)——升息路徑關鍵"
+   },
+   {
+    "date": "12/09-10(週二-三)",
+    "event": "★★FOMC 利率決議(台北 12/11 03:00)——升息 all but guaranteed·焦點在路徑終點"
+   },
+   {
+    "date": "12/10(週三)",
+    "event": "11月 CPI(若排程·美東 8:30=台北 21:30)"
+   },
+   {
+    "date": "12/11(週四·台北)",
+    "event": "FOMC 決議+記者會(主席 Warsh·鷹派)台北凌晨"
+   }
+  ],
+  "ranking": "關鍵排名：① 12/09-10 FOMC 升息落地+路徑終點 ② 12/04 NFP(決定升息是否還有續集) ③ 12/03 ISM 服務業 ④ QCOM 獨跌催化追蹤(行業 or 個股) ⑤ 半導體廣度能否持續(GOOGL/MU 題材)。"
+ },
+ "s9_scenarios": {
+  "prediction_market": [
+   {
+    "item": "Fed 12月升息",
+    "prob": "99-100%",
+    "note": "RSS 多源 all but guaranteed·已充分定價"
+   },
+   {
+    "item": "12月後還有升息",
+    "prob": "市場部分押注",
+    "note": "bond traders 押路徑終點更高"
+   }
+  ],
+  "base": {
+   "prob": "50%",
+   "desc": "板塊內輪動續演：半導體/大型科技題材(GOOGL/MU)撐廣度·加密/貴金屬受升息壓區間偏弱。BTC 守 VAL 57.4k、金守 3,400-3,700 區間、VIX <24 退潮。等 12/04 NFP 定升息路徑。"
+  },
+  "bull": {
+   "prob": "22%",
+   "desc": "AI 題材擴散+NFP 溫和(升息但無續集)→半導體廣度延續、NVDA 續跟漲、SPY/QQQ 創區間新高；加密站回 POC(BTC 59.8k/ETH 1,819)、F&G 12 極端恐懼反指反彈。"
+  },
+  "bear": {
+   "prob": "22%",
+   "desc": "12/04 NFP 強→升息路徑上修、實質利率+DXY 跳升→risk-off 回頭：貴金屬破(金<3,400/銀<40)、BTC 破 VAL 57.4k 測 54.7k、QCOM 獨跌擴散為半導體個股風險殺廣度。"
+  },
+  "tail": {
+   "prob": "6%",
+   "desc": "信用利差外溢(HY+IG 齊飆·CRWV AI 基建信用事件)或日本 JGB 3% carry 平倉→跨資產去槓桿踩踏·金/加密由承接變被拖下水·VIX 重燃 >30。"
+  }
+ },
+ "targets_38": {
+  "XAU": {
+   "patterns": "無明顯單一型態(radar 日線)·跌破月線·深在 VA 下方=空頭結構",
+   "supertrend": "1d/4h/1h 全中性(c3598/ATR 1d 94.3)=盤整偏弱",
+   "sr": "VPVR：POC 4,144｜VA 3,971-4,470。現價 3,598 位於 VA 之下(偏空·支撐在 VAL 3,971 遠)；LVN 快穿 3,798/3,952。下方無 VA 支撐→看整數 3,400(HSBC)/3,500",
+   "bias": "跌破 3,500 且 DXY 續強才加碼偏空；站回 3,700(VAL 下沿)才中性偏多"
+  },
+  "XAG": {
+   "patterns": "無明顯單一型態·雙腿(貨幣+工業)弱·高 beta 回吐",
+   "supertrend": "1d/4h/1h 全中性(c42.7/ATR 1d 3.16)=盤整偏弱",
+   "sr": "VPVR：POC 59.16｜VA 52.55-69.85。現價 42.74 位於 VA 之下(深·支撐在 VAL 52.55 遠)；下方 HVN 41.86 為近支撐、LVN 39.83；20日低 40.05",
+   "bias": "跌破 41.86 HVN 偏空測 40 月低；站回 45 才短多(需金先止穩)"
+  },
+  "SOXX": {
+   "patterns": "紡錘線(bull·小實體+長上下影=動能衰竭)+上升窗(bull·向上跳空缺口=支撐續多)——Yahoo 日線 patterns.detect_last",
+   "supertrend": "1d 中性(c137.91/U152.45/L123.80/ATR4.77)=盤整(自算 Yahoo 日線)",
+   "sr": "VPVR(Yahoo 日線 120根)：POC 170.51｜VA 151.67-201.9。現價 137.91 位於 VA 之下(深·壓力在 141.2 HVN/151.67 VAL)；LVN 149.58/162.14。下方 ST 下軌 123.8 為支撐",
+   "bias": "站上 141.2 HVN 續彈(上升窗支撐生效)；跌破 123.8 ST 下軌才轉空·目前廣度強彈但仍深在 VA 下"
+  },
+  "BTC": {
+   "patterns": "健康下跌(價跌量縮)·短線賣壓衰竭/買盤回歸(可能短彈)·radar 日線無明顯單一型態",
+   "supertrend": "1d/4h/1h 全中性(c59,456/ATR 1d 2,473)=盤整",
+   "sr": "VPVR(波段 90-180日)：POC 59,800｜VA 57,657-76,229。現價 59,372 位於 VA 內(POC 下)·VAL 57,351 為生死線；LVN 快穿下方 54,744",
+   "bias": "守 VAL 57,351 則區間(站 POC 59,800 轉強)；跌破 VAL+CVD 續派發才追空測 54.7k",
+   "urpd_html": "<div class=\"urpd-box\">🪙 BTC 成本分布代理（URPD proxy）<br>⚠ 交易所成交量(USD)成本代理（視窗 2023-02-06→2026-11-30）；非鏈上真 URPD，真鏈上請用 Glassnode/CoinGlass<br>最大成本簇 POC 22,748.61 ｜ 價值區 VA 19,549.09–87,805.44（70%）<br>壓力區（上）：65,408.82(HVN)、80,339.90(HVN)、87,805.44(VAH)、93,137.96(HVN)<br>支撐區（下）：29,147.64(HVN)、22,748.61(POC)、19,549.09(VAL)<br>真空帶 LVN（快穿）：33,413.66、46,211.73、54,743.77、76,073.88、88,871.94、103,803.02<br>現價在最大成本簇之上（成本簇為支撐，偏多結構）<br>現價 59,398.94：本視窗約 35% 成交量在下方、65% 在上方　⚠此為『視窗內成交量-時間加權』非真實持幣成本；近 ATH 時下方%會機械趨近 100%，不可當『供給在獲利%』、不可與鏈上 URPD 類比</div>\n"
+  },
+  "MSTR": {
+   "patterns": "cash 收黑 -2.54%·radar 日線無明顯單一型態(永續 82.69/cash 79.55 背離)",
+   "supertrend": "1d/4h/1h 全中性(永續 c82.69)=盤整",
+   "sr": "VPVR：POC 96.15｜VA 74.45-137.57。現價(永續 82.69/cash 79.55)位於 VA 內(POC 下·偏弱)·VAL 74.45 為支撐；LVN 111.93",
+   "bias": "守 VAL 74.4 則區間；站回 POC 96 才轉強·跌破 74.4+BTC 破 VAL 則加速下行",
+   "options_html": "<div class=\"opt-box\">⚠ MSTR 選擇權籌碼本次工具報錯（CBOE 延遲鏈 HTTP 403 Forbidden）→ 無 Max Pain/OI 牆/PCR/Gamma。延遲鏈反爬，非資料不存在；下期重試。<!--3.8:MSTR:opt:na--></div>"
+  }
+ },
+ "adversarial": {
+  "gate_a": true,
+  "gate_b": false,
+  "gate_c": false,
+  "subagent_opened": true,
+  "verdicts": [
+   {
+    "claim": "C1 半導體/大型科技分化但廣度轉強(GOOGL/MU 領·QCOM 獨跌催化待查·NVDA 翻紅跟漲)",
+    "verdict": "CONFIRMED",
+    "note": "GOOGL 四條獨立同向公司催化·半導體廣度全綠 washout 反彈成立。QCOM-4.76% 催化嚴守『待查』——RSS『rallying』疑為上週五舊標題與 cash 實跌相反，不得採信反向編利空故事。"
+   },
+   {
+    "claim": "C2 貴金屬大跌歸因 Fed 升息+月線強美元(非今日 DXY·非避險)",
+    "verdict": "PLAUSIBLE",
+    "note": "降級：升息已 price-in，『持續升息預期』撐不起同日 -3.39% 銀的新殺盤。單日觸發＝股市 risk-on 輪動(資金流入半導體/股·VIX 退潮·Bloomberg 原文 Rate-Hike Bets Offset Equity-Driven Recovery)＋月底部位調整；升息/月線強美元是背景壓力非當日新催化。銀高 beta+工業腿(銅)弱拆解成立。"
+   },
+   {
+    "claim": "C3 加密『不參與反彈』相對弱勢·結構偏空未除(radar 偏空高信心+F&G 12)",
+    "verdict": "CONFIRMED",
+    "note": "措辭收斂：ETH+0.30%/BTC-0.89% 近平盤＝『不參與全市場 risk-on 反彈』非主動下殺。注意升息壓無息/高估值敘事當日並未壓到半導體(同利率半導體大漲)→壓力是選擇性的，勿當全市場通殺。"
+   },
+   {
+    "claim": "C4 VIX 退潮≠築底翻多(退潮與極端恐懼並存)",
+    "verdict": "CONFIRMED",
+    "note": "VIX 21.96 仍高於長期常態+與 F&G 12 背離，退潮只是急性避險降溫。內部一致無需改寫。"
+   },
+   {
+    "claim": "C5 Fed 12月升息 all but guaranteed(政策)",
+    "verdict": "CONFIRMED",
+    "note": "多源(Forbes/Yahoo/MarketWatch)+日期正確。保留『all but guaranteed』非 100%——12/04 NFP 仍是擺動風險，維持條件式表述。"
+   }
+  ]
+ },
+ "dashboard": {
+  "summary": "Risk-Off 67/100（🔴 Risk-Off（手收起來/偏防守））｜日內大單邊 24%（💤 震盪/絞肉盤（槓桿 ETF 耗損地獄））｜📈 全面上漲（多頭 ETF 普漲）",
+  "generated": "2026-12-01 10:05:20",
+  "riskoff": {
+   "score": "67",
+   "label": "🔴 Risk-Off（手收起來/偏防守）",
+   "stress": true,
+   "data_bad": false
+  },
+  "intraday": {
+   "single": "24",
+   "chop": "76",
+   "label": "💤 震盪/絞肉盤（槓桿 ETF 耗損地獄）"
+  },
+  "breadth": {
+   "text": "📈 全面上漲（多頭 ETF 普漲）",
+   "up": 4,
+   "dn": 1,
+   "nn": 5
+  },
+  "risk_rows": [
+   {
+    "lbl": "美元 DXY",
+    "val": "104.38",
+    "chg": "+1.15%"
+   },
+   {
+    "lbl": "10Y 殖利率",
+    "val": "4.92%",
+    "chg": "-1.3bp"
+   },
+   {
+    "lbl": "2Y / 10Y 利差",
+    "val": "4.83%",
+    "chg": "+0.09"
+   },
+   {
+    "lbl": "3M / 30Y",
+    "val": "4.15%",
+    "chg": "5.30%"
+   },
+   {
+    "lbl": "納指恐慌 VXN",
+    "val": "33.3",
+    "chg": "+9.5%"
+   },
+   {
+    "lbl": "標普恐慌 VIX",
+    "val": "22.0",
+    "chg": "-7.8%"
+   },
+   {
+    "lbl": "BTC 隱波 DVOL",
+    "val": "52.4",
+    "chg": "-2.7%"
+   },
+   {
+    "lbl": "加密 F&G",
+    "val": "12",
+    "chg": "Extreme Fear"
+   }
+  ],
+  "trend_rows": [
+   {
+    "lbl": "ES 期貨 vs 昨收（盤前高/低開）",
+    "val": "",
+    "chg": "+0.16%"
+   },
+   {
+    "lbl": "NQ 期貨 vs 昨收（盤前高/低開）",
+    "val": "昨日收盤 +0.0%",
+    "chg": "+0.02%"
+   },
+   {
+    "lbl": "盤前期貨量能 RVOL",
+    "val": "",
+    "chg": "0.7×"
+   },
+   {
+    "lbl": "DVOL ~24h 變動",
+    "val": "",
+    "chg": "-2.7%"
+   },
+   {
+    "lbl": "當日重大事件",
+    "val": "無/未設",
+    "chg": ""
+   },
+   {
+    "lbl": "原油 WTI / Brent",
+    "val": "82.5",
+    "chg": "88.0"
+   }
+  ],
+  "etf": [
+   {
+    "grp": "QQQ",
+    "long": "TQQQ",
+    "mult": "3x",
+    "long_chg": "+3.11%",
+    "short": "SQQQ",
+    "short_chg": "-3.34%",
+    "rvol": "0.8×"
+   },
+   {
+    "grp": "半導體",
+    "long": "SOXL",
+    "mult": "3x",
+    "long_chg": "+8.29%",
+    "short": "SOXS",
+    "short_chg": "-7.57%",
+    "rvol": "0.9×"
+   },
+   {
+    "grp": "MSTR",
+    "long": "MSTU",
+    "mult": "2x",
+    "long_chg": "-4.66%",
+    "short": "MSTZ",
+    "short_chg": "+4.82%",
+    "rvol": "1.4×"
+   },
+   {
+    "grp": "NVDA",
+    "long": "NVDL",
+    "mult": "2x",
+    "long_chg": "+1.96%",
+    "short": "NVD",
+    "short_chg": "-2.17%",
+    "rvol": "0.8×"
+   },
+   {
+    "grp": "SK Hynix",
+    "long": "SKUU",
+    "mult": "2x",
+    "long_chg": "+15.88%",
+    "short": "SKDD",
+    "short_chg": "-15.67%",
+    "rvol": "1.1×"
+   }
+  ],
+  "lights": [
+   {
+    "name": "TQQQ / SQQQ",
+    "signal": "🔴 空手不碰：高波動禁網格",
+    "tok": "danger",
+    "why": "VXN 33≥28，震盪對槓桿 ETF 最貴"
+   },
+   {
+    "name": "SOXL / SOXS",
+    "signal": "🔴 空手不碰：高波動禁網格",
+    "tok": "danger",
+    "why": "VXN 33≥28，震盪對槓桿 ETF 最貴"
+   },
+   {
+    "name": "NVDL / NVD",
+    "signal": "🔴 空手不碰：高波動禁網格",
+    "tok": "danger",
+    "why": "VXN 33≥28，震盪對槓桿 ETF 最貴"
+   },
+   {
+    "name": "SKUU / SKDD",
+    "signal": "🔴 空手不碰：高波動禁網格",
+    "tok": "danger",
+    "why": "VXN 33≥28，震盪對槓桿 ETF 最貴"
+   },
+   {
+    "name": "MSTU / MSTZ",
+    "signal": "🔴 風險極高，空手觀望",
+    "tok": "danger",
+    "why": "Risk-Off 67"
+   }
+  ],
+  "binance": [
+   {
+    "name": "BTC",
+    "price": "59560.20",
+    "chg": "-0.53%"
+   },
+   {
+    "name": "ETH",
+    "price": "1664.22",
+    "chg": "+0.71%"
+   },
+   {
+    "name": "MSTR",
+    "price": "83.14",
+    "chg": "+1.70%"
+   },
+   {
+    "name": "NVDA",
+    "price": "152.78",
+    "chg": "+2.44%"
+   },
+   {
+    "name": "黃金 XAU",
+    "price": "3598.97",
+    "chg": "-2.09%"
+   },
+   {
+    "name": "白銀 XAG",
+    "price": "42.80",
+    "chg": "-3.19%"
+   },
+   {
+    "name": "鉑 XPT",
+    "price": "1302.74",
+    "chg": "-3.72%"
+   },
+   {
+    "name": "鈀 XPD",
+    "price": "884.77",
+    "chg": "-2.34%"
+   },
+   {
+    "name": "TBT 2x空長債",
+    "price": "38.80",
+    "chg": "+0.08%"
+   },
+   {
+    "name": "GDX 金礦股",
+    "price": "77.43",
+    "chg": "-3.43%"
+   },
+   {
+    "name": "BITO 1xBTC期貨",
+    "price": "15.78",
+    "chg": "-0.25%"
+   }
+  ],
+  "movers_up": [
+   {
+    "sym": "KORU",
+    "pct": "+44.7%",
+    "px": "7.635"
+   },
+   {
+    "sym": "SKUU",
+    "pct": "+44.7%",
+    "px": "12.24"
+   },
+   {
+    "sym": "SNXX",
+    "pct": "+42.5%",
+    "px": "2.13"
+   },
+   {
+    "sym": "RAM",
+    "pct": "+39.5%",
+    "px": "5.251"
+   },
+   {
+    "sym": "SHAZ",
+    "pct": "+32.3%",
+    "px": "22.62"
+   },
+   {
+    "sym": "MUU",
+    "pct": "+32.0%",
+    "px": "12.7"
+   },
+   {
+    "sym": "BE",
+    "pct": "+31.0%",
+    "px": "204.24"
+   },
+   {
+    "sym": "ANT",
+    "pct": "+25.6%",
+    "px": "104.59"
+   },
+   {
+    "sym": "MVLL",
+    "pct": "+23.5%",
+    "px": "8.689"
+   },
+   {
+    "sym": "SOXL",
+    "pct": "+22.6%",
+    "px": "40.77"
+   }
+  ],
+  "movers_dn": [
+   {
+    "sym": "SKDD",
+    "pct": "-34.5%",
+    "px": "7.42"
+   },
+   {
+    "sym": "SOXS",
+    "pct": "-20.5%",
+    "px": "47.58"
+   },
+   {
+    "sym": "UVXY",
+    "pct": "-16.9%",
+    "px": "20.68"
+   },
+   {
+    "sym": "SQQQ",
+    "pct": "-10.4%",
+    "px": "43.92"
+   },
+   {
+    "sym": "TZA",
+    "pct": "-6.8%",
+    "px": "47.88"
+   },
+   {
+    "sym": "BSP",
+    "pct": "-4.9%",
+    "px": "43.67"
+   },
+   {
+    "sym": "EBAY",
+    "pct": "-4.7%",
+    "px": "110.09"
+   },
+   {
+    "sym": "TMF",
+    "pct": "-4.5%",
+    "px": "29.14"
+   },
+   {
+    "sym": "GME",
+    "pct": "-4.3%",
+    "px": "25.57"
+   },
+   {
+    "sym": "SONY",
+    "pct": "-3.6%",
+    "px": "27.06"
+   }
+  ],
+  "movers24_up": [
+   {
+    "sym": "BE",
+    "pct": "+22.7%",
+    "px": "204.17"
+   },
+   {
+    "sym": "SKUU",
+    "pct": "+19.3%",
+    "px": "12.24"
+   },
+   {
+    "sym": "KORU",
+    "pct": "+17.8%",
+    "px": "7.634"
+   },
+   {
+    "sym": "RAM",
+    "pct": "+15.3%",
+    "px": "5.251"
+   },
+   {
+    "sym": "SHAZ",
+    "pct": "+14.9%",
+    "px": "22.62"
+   },
+   {
+    "sym": "ANT",
+    "pct": "+12.8%",
+    "px": "104.58"
+   },
+   {
+    "sym": "MUU",
+    "pct": "+11.7%",
+    "px": "12.71"
+   },
+   {
+    "sym": "STXX",
+    "pct": "+10.1%",
+    "px": "570.15"
+   },
+   {
+    "sym": "CYPH",
+    "pct": "+10.0%",
+    "px": "1.824"
+   },
+   {
+    "sym": "WDC",
+    "pct": "+9.8%",
+    "px": "327.03"
+   }
+  ],
+  "movers24_dn": [
+   {
+    "sym": "SKDD",
+    "pct": "-18.3%",
+    "px": "7.42"
+   },
+   {
+    "sym": "UVXY",
+    "pct": "-8.7%",
+    "px": "20.68"
+   },
+   {
+    "sym": "SOXS",
+    "pct": "-7.5%",
+    "px": "47.58"
+   },
+   {
+    "sym": "QCOM",
+    "pct": "-4.9%",
+    "px": "171.85"
+   },
+   {
+    "sym": "PATH",
+    "pct": "-4.8%",
+    "px": "12.13"
+   },
+   {
+    "sym": "SONY",
+    "pct": "-4.1%",
+    "px": "27.06"
+   },
+   {
+    "sym": "SHOP",
+    "pct": "-4.1%",
+    "px": "137.59"
+   },
+   {
+    "sym": "NKE",
+    "pct": "-4.1%",
+    "px": "36"
+   },
+   {
+    "sym": "ADBE",
+    "pct": "-3.8%",
+    "px": "226.91"
+   },
+   {
+    "sym": "GDX",
+    "pct": "-3.4%",
+    "px": "77.43"
+   }
+  ],
+  "fed": {
+   "ok": true,
+   "items": [
+    {
+     "time": "12/01 09:56",
+     "who": "",
+     "tone": "hawk",
+     "title": "After Betting on a Fed Rate Hike, Ackman Turns Dovish; Goldman Data Shows Hedge Funds Return as Net Buyers of US Stocks - BigGo Finance",
+     "src": "新聞"
+    },
+    {
+     "time": "12/01 09:20",
+     "who": "",
+     "tone": "hawk",
+     "title": "Below $3,650: Gold retreats as US Dollar firms and Fed rate-hike bets weigh - www.tmgm.com",
+     "src": "新聞"
+    },
+    {
+     "time": "12/01 09:19",
+     "who": "",
+     "tone": "",
+     "title": "Dollar hovers near 20-month high ahead of US labour data - Sacramento Bee",
+     "src": "新聞"
+    },
+    {
+     "time": "12/01 09:15",
+     "who": "",
+     "tone": "hawk",
+     "title": "Gold Rebound Stalls As Rate-Hike Expectations Pressure Prices - BusinessToday Malaysia",
+     "src": "新聞"
+    },
+    {
+     "time": "12/01 09:00",
+     "who": "",
+     "tone": "hawk",
+     "title": "Global Central Banks Hike Interest Rates Amid High Energy Prices - Crude Oil Prices Today | OilPrice.com",
+     "src": "新聞"
+    },
+    {
+     "time": "12/01 08:57",
+     "who": "",
+     "tone": "hawk",
+     "title": "Global Market Outlook: Tech Recovery Faces Rate Hike Risks - FXEmpire",
+     "src": "新聞"
+    },
+    {
+     "time": "12/01 08:47",
+     "who": "",
+     "tone": "hawk",
+     "title": "Dollar shortage raises pressure for more Fed rate hikes; will bitcoin be shaken too - 디지털투데이",
+     "src": "新聞"
+    },
+    {
+     "time": "12/01 08:21",
+     "who": "",
+     "tone": "",
+     "title": "Gold on track for 6.3% November loss as US dollar climbs - Nation Thailand",
+     "src": "新聞"
+    },
+    {
+     "time": "12/01 08:02",
+     "who": "",
+     "tone": "hawk",
+     "title": "Gold Holds Drop as Rate-Hike Bets Offset Equity-Driven Recovery - Bloomberg.com",
+     "src": "新聞"
+    },
+    {
+     "time": "12/01 07:21",
+     "who": "",
+     "tone": "hawk",
+     "title": "Gold loses ground below $3,650 on stronger US Dollar, Fed rate-hike bets - FXStreet",
+     "src": "新聞"
+    },
+    {
+     "time": "12/01 07:07",
+     "who": "",
+     "tone": "hawk",
+     "title": "Gold notches another monthly loss ahead of expected rate hike - Moneycontrol.com",
+     "src": "新聞"
+    },
+    {
+     "time": "12/01 06:58",
+     "who": "",
+     "tone": "hawk",
+     "title": "Fed Rate Hike Odds Hit 95%: Is GOLD Price Headed for a December Crash? - Cryptonews.net",
+     "src": "新聞"
+    },
+    {
+     "time": "12/01 06:45",
+     "who": "",
+     "tone": "",
+     "title": "US economic growth hits 4.3% in Q3: Wall Street forecasts 2.1-2.4% in 2027 - Beinsure",
+     "src": "新聞"
+    },
+    {
+     "time": "12/01 06:39",
+     "who": "",
+     "tone": "",
+     "title": "US stocks rise as AI shares rebound, but major indexes fall for November - Chosunbiz",
+     "src": "新聞"
+    },
+    {
+     "time": "12/01 06:28",
+     "who": "",
+     "tone": "",
+     "title": "Bank of Japan Could Raise Rates to 2.25% in 2027, Putting Crypto at Risk - Cryptonews.net",
+     "src": "新聞"
+    },
+    {
+     "time": "12/01 06:10",
+     "who": "",
+     "tone": "",
+     "title": "Gold Advances as Risk Appetite Recovers Ahead of US Jobs Data - Bloomberg.com",
+     "src": "新聞"
+    },
+    {
+     "time": "12/01 05:42",
+     "who": "",
+     "tone": "hawk",
+     "title": "Fed Rate Hike Dec. 9: 95.9% Odds of Quarter-Point Increase - News and Statistics - IndexBox",
+     "src": "新聞"
+    },
+    {
+     "time": "12/01 05:18",
+     "who": "",
+     "tone": "hawk",
+     "title": "Odds Fed will hike benchmark rate on Dec. 9 are 100%: Futures traders - CFO Dive",
+     "src": "新聞"
+    },
+    {
+     "time": "12/01 04:03",
+     "who": "",
+     "tone": "hawk",
+     "title": "Bond traders are betting on more Fed rate hikes beyond December - MarketWatch",
+     "src": "新聞"
+    },
+    {
+     "time": "12/01 03:36",
+     "who": "",
+     "tone": "hawk",
+     "title": "Markets price Fed rate hike as Treasury bill yi... - Pluang",
+     "src": "新聞"
+    },
+    {
+     "time": "12/01 03:00",
+     "who": "",
+     "tone": "",
+     "title": "The average US 30-year mortgage rate eases to 7.21%, not far from 2026 high - Hagadone News Network",
+     "src": "新聞"
+    },
+    {
+     "time": "12/01 02:42",
+     "who": "",
+     "tone": "hawk",
+     "title": "Fed Rate Hike Odds Hit 95%: Is GOLD Price Headed for a December Crash? - CoinGape",
+     "src": "新聞"
+    },
+    {
+     "time": "12/01 02:31",
+     "who": "",
+     "tone": "hawk",
+     "title": "Fed Rate Hike Expected December 9 As Inflation Stays High - Forbes",
+     "src": "新聞"
+    },
+    {
+     "time": "12/01 02:31",
+     "who": "",
+     "tone": "hawk",
+     "title": "Fed Rate Hike Expected December 9 As Inflation Stays High - Yahoo Finance Singapore",
+     "src": "新聞"
+    },
+    {
+     "time": "12/01 02:31",
+     "who": "",
+     "tone": "",
+     "title": "Gold retreats from $3,700 as US Dollar hits 20-month high - FXStreet",
+     "src": "新聞"
+    },
+    {
+     "time": "12/01 02:27",
+     "who": "",
+     "tone": "",
+     "title": "104.60: Further Fed tightening expectations drive US Dollar rally - www.tmgm.com",
+     "src": "新聞"
+    },
+    {
+     "time": "12/01 02:26",
+     "who": "",
+     "tone": "hawk",
+     "title": "What a wobbling stock market means for Fed rate hikes - Axios",
+     "src": "新聞"
+    },
+    {
+     "time": "12/01 02:16",
+     "who": "",
+     "tone": "hawk",
+     "title": "Dollar-Yen Struggles Near 160 as Fed Rate Hike Bets and Intervention Jitters Pull in Opposite Directions - BigGo Finance",
+     "src": "新聞"
+    },
+    {
+     "time": "12/01 02:00",
+     "who": "",
+     "tone": "",
+     "title": "104.60: US Dollar climbs further as markets factor in more Fed tightening - www.tmgm.com",
+     "src": "新聞"
+    },
+    {
+     "time": "12/01 01:41",
+     "who": "",
+     "tone": "",
+     "title": "Australian Dollar flirts with 0.6600 as Fed tightening bets mount - FXStreet",
+     "src": "新聞"
+    },
+    {
+     "time": "12/01 01:12",
+     "who": "",
+     "tone": "",
+     "title": "Bitcoin misses tech rally as Anthropic reclaims $100 - TradingView",
+     "src": "新聞"
+    },
+    {
+     "time": "12/01 01:06",
+     "who": "",
+     "tone": "",
+     "title": "104.60: US Dollar extends rally as markets price in further Fed tightening - www.tmgm.com",
+     "src": "新聞"
+    },
+    {
+     "time": "12/01 01:04",
+     "who": "",
+     "tone": "hawk",
+     "title": "Why stock-market jitters may not stop Fed rate hikes - Mezha.net",
+     "src": "新聞"
+    },
+    {
+     "time": "12/01 01:00",
+     "who": "",
+     "tone": "hawk",
+     "title": "How much further can the US Dollar rally as Fed rate hike bets persist? | FXStreet - شبكة تواصل الإخبارية",
+     "src": "新聞"
+    },
+    {
+     "time": "12/01 00:58",
+     "who": "",
+     "tone": "hawk",
+     "title": "How much further can the US Dollar rally as Fed rate hike bets persist? - FXStreet",
+     "src": "新聞"
+    },
+    {
+     "time": "12/01 00:52",
+     "who": "",
+     "tone": "",
+     "title": "U.S. Debt Refinancing Wall Raises Stakes for the Fed's Inflation Fight - StoneX",
+     "src": "新聞"
+    },
+    {
+     "time": "12/01 00:07",
+     "who": "",
+     "tone": "",
+     "title": "Dollar set for strongest month since July 2025 with US data, AI trade in focus - Yahoo Finance",
+     "src": "新聞"
+    },
+    {
+     "time": "12/01 00:02",
+     "who": "",
+     "tone": "hawk",
+     "title": "Today’s mortgage rates: 30-year fixed sits at 7.21% as bond traders eye jobs data and a December Fed hike - AOL.com",
+     "src": "新聞"
+    },
+    {
+     "time": "11/30 23:57",
+     "who": "",
+     "tone": "",
+     "title": "State Street Trims U.S. Equities, Favors Healthcare - ETF Database",
+     "src": "新聞"
+    },
+    {
+     "time": "11/30 23:50",
+     "who": "",
+     "tone": "",
+     "title": "British Pound sinks as USD hits 20-month high ahead of Nonfarm Payrolls - FXStreet",
+     "src": "新聞"
+    },
+    {
+     "time": "11/30 23:48",
+     "who": "",
+     "tone": "",
+     "title": "The Latest Inflation Data all but Seals the Deal: Interest Rates Are Likely Going Up in December - The Globe and Mail",
+     "src": "新聞"
+    },
+    {
+     "time": "11/30 23:48",
+     "who": "",
+     "tone": "",
+     "title": "The Latest Inflation Data all but Seals the Deal: Interest Rates Are Likely Going Up in December - AOL.com",
+     "src": "新聞"
+    },
+    {
+     "time": "11/30 23:41",
+     "who": "",
+     "tone": "hawk",
+     "title": "Three more Federal Reserve rate hikes expected - Deutsche Bank - www.tmgm.com",
+     "src": "新聞"
+    },
+    {
+     "time": "11/30 23:28",
+     "who": "",
+     "tone": "",
+     "title": "The Latest Inflation Data all but Seals the Deal: Interest Rates Are Likely Going Up in December - The Motley Fool",
+     "src": "新聞"
+    },
+    {
+     "time": "11/30 23:20",
+     "who": "",
+     "tone": "",
+     "title": "Will the Bank of Japan Raise its Rate in December? - Disruption Banking",
+     "src": "新聞"
+    },
+    {
+     "time": "11/30 23:13",
+     "who": "",
+     "tone": "hawk",
+     "title": "Gold eyes third consecutive monthly decline as Fed rate hike bets weigh - FXStreet",
+     "src": "新聞"
+    },
+    {
+     "time": "11/30 22:57",
+     "who": "",
+     "tone": "hawk",
+     "title": "David McNamara: Warsh's Fed, rate hikes, and AI market turbulence - Irish Examiner",
+     "src": "新聞"
+    },
+    {
+     "time": "11/30 22:55",
+     "who": "",
+     "tone": "hawk",
+     "title": "German November CPI Slows to 2.6% Year-on-Year, Below Forecasts, Throwing Cold Water on ECB Rate-Hike Expectations - BigGo Finance",
+     "src": "新聞"
+    },
+    {
+     "time": "11/30 22:39",
+     "who": "",
+     "tone": "",
+     "title": "Federal Reserve: December decision complicated by policy divisions - Rabobank - www.tmgm.com",
+     "src": "新聞"
+    },
+    {
+     "time": "11/30 22:36",
+     "who": "",
+     "tone": "hawk",
+     "title": "Year-end US Dollar strength underpinned by Fed rate hike bets - MUFG - www.tmgm.com",
+     "src": "新聞"
+    },
+    {
+     "time": "11/30 22:31",
+     "who": "",
+     "tone": "hawk",
+     "title": "US Dollar vs Swiss Franc edges higher as Swiss economic data weighs on franc and Fed rate hike bets boost USD - Traders Union",
+     "src": "新聞"
+    },
+    {
+     "time": "11/30 22:20",
+     "who": "",
+     "tone": "hawk",
+     "title": "Markets All But Certain Of December Fed Rate Hike, See Another Likely In January - CU Today",
+     "src": "新聞"
+    },
+    {
+     "time": "11/30 22:04",
+     "who": "",
+     "tone": "hawk",
+     "title": "US Dollar: Fed hike bets to draw support from jobs data - ING - www.tmgm.com",
+     "src": "新聞"
+    },
+    {
+     "time": "11/30 21:58",
+     "who": "",
+     "tone": "hawk",
+     "title": "Euro languishes near yearly lows amid hawkish Fed bets, Lagarde in focus - www.tmgm.com",
+     "src": "新聞"
+    },
+    {
+     "time": "11/30 21:57",
+     "who": "",
+     "tone": "hawk",
+     "title": "Australian Dollar loses ground as Fed hike bets lift the US Dollar again - FXStreet",
+     "src": "新聞"
+    },
+    {
+     "time": "11/30 21:55",
+     "who": "",
+     "tone": "hawk",
+     "title": "US Dollar: Year-end strength underpinned by Fed hike bets - MUFG - www.tmgm.com",
+     "src": "新聞"
+    },
+    {
+     "time": "11/30 21:45",
+     "who": "",
+     "tone": "hawk",
+     "title": "US Dollar: Jobs figures set to underpin Fed rate hike bets - ING - www.tmgm.com",
+     "src": "新聞"
+    },
+    {
+     "time": "11/30 21:39",
+     "who": "",
+     "tone": "",
+     "title": "Global Markets Rally as Nvidia Faces Congressional Scrutiny Over AI Chip Exports - FF News",
+     "src": "新聞"
+    },
+    {
+     "time": "11/30 21:25",
+     "who": "",
+     "tone": "hawk",
+     "title": "Homebuilder Hovnanian Faces Earnings Test as Fed Eyes Hike - 24/7 Wall St.",
+     "src": "新聞"
+    },
+    {
+     "time": "11/30 21:22",
+     "who": "",
+     "tone": "",
+     "title": "Bill Ackman Says the Stock Market Is \"Positioned for a Bull Run\" to Finish 2026 - 24/7 Wall St.",
+     "src": "新聞"
+    },
+    {
+     "time": "11/30 21:19",
+     "who": "",
+     "tone": "hawk",
+     "title": "Wall Street Sees Another Rate Hike Coming: 3 Passive Income Dividend Stocks Built to Handle It - 24/7 Wall St.",
+     "src": "新聞"
+    },
+    {
+     "time": "11/30 21:09",
+     "who": "",
+     "tone": "hawk",
+     "title": "US Dollar Near 20-Month High Amid AI Rally and Fed Rate Hike Bets - KuCoin",
+     "src": "新聞"
+    },
+    {
+     "time": "11/30 21:02",
+     "who": "",
+     "tone": "",
+     "title": "Federal Reserve: Policy divisions cloud December decision - Rabobank - FXStreet",
+     "src": "新聞"
+    },
+    {
+     "time": "11/30 20:52",
+     "who": "",
+     "tone": "hawk",
+     "title": "US Dollar: Fed hike bets support year-end strength - MUFG - FXStreet",
+     "src": "新聞"
+    },
+    {
+     "time": "11/30 20:34",
+     "who": "",
+     "tone": "",
+     "title": "Prediction: This Is What Will Happen to AMD Stock in December - The Globe and Mail",
+     "src": "新聞"
+    },
+    {
+     "time": "11/30 20:32",
+     "who": "",
+     "tone": "",
+     "title": "The Fed Is About to Raise Rates Again. There’s an $11 Trillion Problem That Comes With It - 24/7 Wall St.",
+     "src": "新聞"
+    },
+    {
+     "time": "11/30 20:25",
+     "who": "",
+     "tone": "hawk",
+     "title": "Pound Sterling Price News and Forecast: GBP weakens against US Dollar amid hawkish Fed bets - FXStreet",
+     "src": "新聞"
+    },
+    {
+     "time": "11/30 20:23",
+     "who": "",
+     "tone": "hawk",
+     "title": "US Dollar: Jobs data to sustain Fed hike bets - ING - FXStreet",
+     "src": "新聞"
+    },
+    {
+     "time": "11/30 20:17",
+     "who": "",
+     "tone": "",
+     "title": "Wall Street Has Jobs Data On The Brain This Week - Finimize",
+     "src": "新聞"
+    },
+    {
+     "time": "11/30 19:49",
+     "who": "",
+     "tone": "hawk",
+     "title": "Tesla stock price prediction: Fed rate hike bets could fuel profit-taking - Traders Union",
+     "src": "新聞"
+    },
+    {
+     "time": "11/30 19:34",
+     "who": "",
+     "tone": "hawk",
+     "title": "Dollar eyes third straight monthly gain as hawkish Fed risks loom - Investing.com",
+     "src": "新聞"
+    },
+    {
+     "time": "11/30 19:30",
+     "who": "",
+     "tone": "hawk",
+     "title": "Almost All Fed Officials See Another Rate Hike Ahead. What It Means If You Have a HELOC - Money Talks News",
+     "src": "新聞"
+    },
+    {
+     "time": "11/30 19:16",
+     "who": "",
+     "tone": "hawk",
+     "title": "Bond Traders Look to Jobs Data for Clues on Fed’s Rate-Hike Path - Bloomberg.com",
+     "src": "新聞"
+    },
+    {
+     "time": "11/30 19:13",
+     "who": "",
+     "tone": "",
+     "title": "Behind Fed Policy Divergence Sits a Resilient U.S. Jobs Market - StoneX",
+     "src": "新聞"
+    },
+    {
+     "time": "11/30 19:00",
+     "who": "",
+     "tone": "",
+     "title": "Market Minute: RSM’s Federal Reserve outlook for 2027 - The Real Economy Blog",
+     "src": "新聞"
+    },
+    {
+     "time": "11/30 18:55",
+     "who": "",
+     "tone": "hawk",
+     "title": "A recovery in market risk appetite, coupled with expectations of Federal Reserve rate hikes, may accelerate the upward momentum of the US Dollar Index. - Moomoo",
+     "src": "新聞"
+    },
+    {
+     "time": "11/30 18:52",
+     "who": "",
+     "tone": "",
+     "title": "Fed divisions over inflation cloud mortgage rate outlook for 2027 - Mortgage Professional America",
+     "src": "新聞"
+    },
+    {
+     "time": "11/30 18:45",
+     "who": "",
+     "tone": "hawk",
+     "title": "UBS Sets $65 Silver Target, Betting Fed's Rate-Hike Cycle Has Peaked - BigGo Finance",
+     "src": "新聞"
+    },
+    {
+     "time": "11/30 18:33",
+     "who": "",
+     "tone": "",
+     "title": "Gold Extends Recovery from 15-Month Low but Faces Third Monthly Decline as Fed Rate Expectations Weigh - Yahoo Finance UK",
+     "src": "新聞"
+    },
+    {
+     "time": "11/30 18:20",
+     "who": "",
+     "tone": "",
+     "title": "What Is the Fed Dot Plot? How to Read FOMC Projections - MLQ.ai",
+     "src": "新聞"
+    },
+    {
+     "time": "11/30 18:16",
+     "who": "",
+     "tone": "hawk",
+     "title": "Core PCE at 3.3%: Is the December Fed Rate Hike Already Priced In? - KuCoin",
+     "src": "新聞"
+    },
+    {
+     "time": "11/30 18:15",
+     "who": "",
+     "tone": "hawk",
+     "title": "Stock Market Forecast for December 2026: Wall Street Weighs Fed Rate Hikes Against AI Turmoil - Barron's",
+     "src": "新聞"
+    },
+    {
+     "time": "11/30 17:35",
+     "who": "",
+     "tone": "hawk",
+     "title": "Taiwan Cooperative Financial Holding on Rates: 70% Chance Taiwan's Central Bank Hikes Half a Code in December, Fed to \"Tighten First, Ease Later\" Next Year - BigGo Finance",
+     "src": "新聞"
+    },
+    {
+     "time": "11/30 17:25",
+     "who": "",
+     "tone": "",
+     "title": "Dollar's Three-Month Rally Meets the December Curse: Eight Losses in the Past Ten Years - BigGo Finance",
+     "src": "新聞"
+    },
+    {
+     "time": "11/30 16:54",
+     "who": "",
+     "tone": "",
+     "title": "Federal Reserve rate debate puts inflation stance in focus - Traders Union",
+     "src": "新聞"
+    },
+    {
+     "time": "11/30 16:49",
+     "who": "",
+     "tone": "",
+     "title": "Gold slips from one-week high, pressured by Fed bets and strong USD - FXStreet",
+     "src": "新聞"
+    },
+    {
+     "time": "11/30 15:58",
+     "who": "",
+     "tone": "hawk",
+     "title": "Fed Rate Hike December 2026: What It Means for Stocks, AI and Bitcoin Into 2027 - Investing.com",
+     "src": "新聞"
+    },
+    {
+     "time": "11/30 15:56",
+     "who": "",
+     "tone": "hawk",
+     "title": "Caught Between Tariffs and Energy Costs, Richard Koo Says Fed Rate Hikes Can Only Be \"Slower and Longer\" - BigGo Finance",
+     "src": "新聞"
+    },
+    {
+     "time": "11/30 15:52",
+     "who": "",
+     "tone": "",
+     "title": "FX Daily: Jobs data to keep dollar supported this week - ing think",
+     "src": "新聞"
+    },
+    {
+     "time": "11/30 15:40",
+     "who": "",
+     "tone": "",
+     "title": "US Fed enters quiet period as policymakers see inflation broadening - The National",
+     "src": "新聞"
+    },
+    {
+     "time": "11/30 15:28",
+     "who": "",
+     "tone": "hawk",
+     "title": "How will Fed rate hikes impact markets? - UBS",
+     "src": "新聞"
+    },
+    {
+     "time": "11/30 14:55",
+     "who": "",
+     "tone": "",
+     "title": "Gold Plunges More Than 34% From January Peak; Analysts Say Return to $5,000 May Have to Wait Until 2027 - BigGo Finance",
+     "src": "新聞"
+    },
+    {
+     "time": "11/30 14:32",
+     "who": "",
+     "tone": "",
+     "title": "Bank of Japan Could Raise Rates to 2.25% in 2027, Putting Crypto at Risk - Coinpedia",
+     "src": "新聞"
+    },
+    {
+     "time": "11/30 14:21",
+     "who": "",
+     "tone": "hawk",
+     "title": "The Federal Reserve adopts a collectively hawkish stance as Canada’s data release window approaches; why is the Canadian dollar still struggling to gain momentum? - Moomoo",
+     "src": "新聞"
+    },
+    {
+     "time": "11/30 13:21",
+     "who": "",
+     "tone": "hawk",
+     "title": "Gold price heads for third monthly fall as Fed hike bets swamp war fears - Startup Fortune",
+     "src": "新聞"
+    },
+    {
+     "time": "11/30 12:42",
+     "who": "",
+     "tone": "hawk",
+     "title": "Gold heads for third monthly drop on higher dollar, rate-hike bets - CNBC",
+     "src": "新聞"
+    },
+    {
+     "time": "11/30 12:41",
+     "who": "",
+     "tone": "hawk",
+     "title": "Dollar hovers near 20-month high on AI rally, hawkish Fed bets - CNBC",
+     "src": "新聞"
+    },
+    {
+     "time": "11/30 11:50",
+     "who": "",
+     "tone": "hawk",
+     "title": "Gold heads for third monthly drop on higher dollar and rate-hike bets - Reuters",
+     "src": "新聞"
+    },
+    {
+     "time": "11/30 11:25",
+     "who": "",
+     "tone": "hawk",
+     "title": "Fed Enters Blackout Period as Market Bets on Three More Rate Hikes, U.S. Stock Rally Faces Test - BigGo Finance",
+     "src": "新聞"
+    },
+    {
+     "time": "11/30 11:20",
+     "who": "",
+     "tone": "hawk",
+     "title": "Bank of Japan chief signals strong chance of December rate hike - Nikkei Asia",
+     "src": "新聞"
+    }
+   ]
+  },
+  "credit": {
+   "ok": true,
+   "hy": [],
+   "ig": [],
+   "hyg": {
+    "price": 76.62,
+    "chg": 0.013052329420149
+   },
+   "jnk": {
+    "price": 91.94,
+    "chg": 0.04352391018167534
+   },
+   "hy_dir": null,
+   "hy_newhigh": null,
+   "ig_dir": null,
+   "ig_newhigh": null,
+   "hy_widen": null,
+   "ig_widen": null,
+   "lamp": {
+    "tok": "mut",
+    "label": "N/A",
+    "why": "FRED/Yahoo 來源本次抓取失敗或資料不足"
+   }
+  },
+  "signal_strip": {
+   "vix": {
+    "tok": "ok",
+    "label": "🟢 VIX 退潮中",
+    "detail": "VIX 22.0（-8%）回落，vol-target/risk-parity 減壓趨緩"
+   },
+   "credit": {
+    "tok": "mut",
+    "label": "信用 N/A",
+    "detail": "FRED/Yahoo 來源本次抓取失敗或資料不足"
+   },
+   "flush": {
+    "tok": "mut",
+    "label": "⚪ 賣壓竭：需人工確認",
+    "detail": "等開盤後『深 V 急拉收紅＋爆量』或『開盤砸不下去、尾盤收高』——intraday 反轉日線測不出，人工判讀"
+   },
+   "overall": {
+    "tok": "warn",
+    "text": "分歧／觀察：尚未同時滿足 VIX 退潮與信用止穩，續盯"
+   }
+  }
+ },
+ "footer": "本報告為量化籌碼雷達 V4.5，僅供研究參考，非投資建議。數據：Binance 永續(加密/貴金屬)、Yahoo Finance(美股 cash 收盤/宏觀)、FRED(信用利差)、Google News RSS(新聞)、CBOE(選擇權·本次 MSTR 403 報錯)。時間基準：台北 2026-12-01 10:05｜美東 2026-11-30 21:00 EST。工具：lenses✅/silver_daily✅/radar BTC+ETH✅/vpvr×5✅/urpd BTC✅/options MSTR 報錯(:opt:na)。對抗式驗證：閘門(a)=是(QCOM-4.76%/GOOGL+7.35%/EWY+6.54% 皆≥5%)·(b)=否(今日無 tier-1 事件)·(c)=否(無持倉動作)→已開獨立 subagent(見 adversarial 裁決段)。"
+}
