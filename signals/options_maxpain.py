@@ -33,12 +33,91 @@ API：
 from __future__ import annotations
 
 import argparse
+import datetime
+import http.cookiejar
 import json
+import math
 import re
 import sys
+import time
 import urllib.request
 
 _OCC = re.compile(r"^([A-Z]+)(\d{6})([CP])(\d{8})$")
+
+
+# ─── Yahoo v7 備援鏈（CBOE CDN 自 2026-11 起對本機長期 403） ──────────────────
+# 作法：先打 fc.yahoo.com 取 cookie（回 404 但會 Set-Cookie），再取 crumb，
+# 帶 cookie+crumb 打 /v7/finance/options。Yahoo 不給 gamma/delta → 以 impliedVolatility
+# 跑 Black-Scholes 自算（誠實標注：gamma 為自算近似，非交易所公布值）。
+_UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)"
+
+
+def _bs_gamma(S, K, T, iv, r=0.04):
+    """Black-Scholes gamma（call/put 相同）。參數不合法回 0.0。"""
+    if not (S and K and T) or S <= 0 or K <= 0 or T <= 0 or not iv or iv <= 0:
+        return 0.0
+    d1 = (math.log(S / K) + (r + iv * iv / 2.0) * T) / (iv * math.sqrt(T))
+    return math.exp(-d1 * d1 / 2.0) / math.sqrt(2.0 * math.pi) / (S * iv * math.sqrt(T))
+
+
+def _bs_delta(S, K, T, iv, cp, r=0.04):
+    if not (S and K and T) or S <= 0 or K <= 0 or T <= 0 or not iv or iv <= 0:
+        return 0.0
+    d1 = (math.log(S / K) + (r + iv * iv / 2.0) * T) / (iv * math.sqrt(T))
+    nd1 = 0.5 * (1.0 + math.erf(d1 / math.sqrt(2.0)))
+    return nd1 if cp == "C" else nd1 - 1.0
+
+
+def fetch_yahoo(symbol, expiries=3):
+    """抓 Yahoo v7 選擇權鏈（cookie+crumb）。回 (spot, rows)，gamma/delta 為 BS 自算。
+    任何 HTTP/解析失敗直接拋例外，交由呼叫端處理（不靜默回空）。"""
+    cj = http.cookiejar.CookieJar()
+    op = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(cj))
+    op.addheaders = [("User-Agent", _UA)]
+    try:  # 這一步預期 404，目的只是拿 Set-Cookie
+        op.open("https://fc.yahoo.com", timeout=20).read(1)
+    except Exception:
+        pass
+    crumb = op.open("https://query1.finance.yahoo.com/v1/test/getcrumb", timeout=20).read().decode().strip()
+    if not crumb or "{" in crumb:
+        raise RuntimeError(f"Yahoo crumb 取得失敗：{crumb[:120]!r}")
+
+    def _chain(date=None):
+        u = f"https://query1.finance.yahoo.com/v7/finance/options/{symbol.upper()}?crumb={crumb}"
+        if date:
+            u += f"&date={date}"
+        return json.load(op.open(u, timeout=25))["optionChain"]["result"][0]
+
+    base = _chain()
+    spot = base.get("quote", {}).get("regularMarketPrice")
+    spot = float(spot) if spot is not None else None
+    exp_ts = list(base.get("expirationDates", []))[:max(1, expiries)]
+    now = time.time()
+    rows = []
+    for i, ts in enumerate(exp_ts):
+        res = base if i == 0 else _chain(ts)
+        for o in res.get("options", []) or []:
+            e_ts = o.get("expirationDate") or ts
+            expiry = datetime.datetime.utcfromtimestamp(e_ts).strftime("%Y-%m-%d")
+            T = max((e_ts - now) / 31557600.0, 1.0 / 365.0)
+            for cp, key in (("C", "calls"), ("P", "puts")):
+                for c in o.get(key, []) or []:
+                    k = c.get("strike")
+                    if k is None:
+                        continue
+                    iv = c.get("impliedVolatility") or 0.0
+                    rows.append({
+                        "expiry": expiry,
+                        "type": cp,
+                        "strike": float(k),
+                        "oi": float(c.get("openInterest") or 0.0),
+                        "vol": float(c.get("volume") or 0.0),
+                        "gamma": _bs_gamma(spot, float(k), T, iv),
+                        "delta": _bs_delta(spot, float(k), T, iv, cp),
+                    })
+    if not rows:
+        raise RuntimeError("Yahoo 選擇權鏈回空（無任何履約價）")
+    return spot, rows
 
 
 def parse_occ(sym):
@@ -197,6 +276,14 @@ def _f(p):
     return "NA" if p is None else f"{p:,.2f}"
 
 
+def _src_label(src):
+    """把資料源代碼轉成報告可直接引用的誠實標籤。"""
+    return {
+        "cboe": "CBOE 延遲",
+        "yahoo_v7": "Yahoo v7 延遲備援·gamma/delta 為 BS 自算近似",
+    }.get(src, src or "來源未標")
+
+
 def _walls_str(w):
     c = "、".join(f"{_f(s)}(OI {oi:,.0f})" for s, oi in w["call"]) or "—"
     p = "、".join(f"{_f(s)}(OI {oi:,.0f})" for s, oi in w["put"]) or "—"
@@ -213,7 +300,7 @@ def summary_text(res):
     pcr_str = (f"  PCR  OI {oi:.2f} ｜ Vol {vol:.2f}" if oi is not None and vol is not None
                else f"  PCR  OI {oi if oi is None else f'{oi:.2f}'} ｜ Vol {vol if vol is None else f'{vol:.2f}'}")
     lines = [
-        f"現價 {_f(res['spot'])}（CBOE 延遲；OI 為 T+1 結算，結構底稿非進場訊號）",
+        f"現價 {_f(res['spot'])}（{_src_label(res.get('source'))}；OI 為 T+1 結算，結構底稿非進場訊號）",
         f"最近到期 {res['front_expiry']} Max Pain(磁吸價) {_f(res['front_max_pain'])}",
         f"跨 {len(res['expiries'])} 個到期合算（{', '.join(res['expiries'])}）：",
         f"  Max Pain(合算參考，非單一到期) {_f(n['max_pain_merged'])}",
@@ -248,14 +335,26 @@ def _main(argv):
     ap.add_argument("--expiries", type=int, default=3, help="彙總最近幾個到期（預設 3）")
     ap.add_argument("--html", action="store_true")
     a = ap.parse_args(argv)
-    spot, rows = fetch_cboe(a.symbol)
+    src, errs = "cboe", []
+    try:
+        spot, rows = fetch_cboe(a.symbol)
+    except Exception as e:            # CBOE CDN 長期 403 → 走 Yahoo v7 備援
+        errs.append(f"cboe: {type(e).__name__}: {e}")
+        spot, rows = fetch_yahoo(a.symbol, a.expiries)   # 再失敗就讓例外冒出，不靜默
+        src = "yahoo_v7"
     res = analyze(spot, rows, a.expiries)
+    res["source"] = src
+    res["source_errors"] = errs
     try:
         import runlog
         runlog.stamp("options", {"symbol": a.symbol.upper(), "spot": spot,
+                                 "source": src, "source_errors": errs,
                                  "front_max_pain": res.get("front_max_pain")})
     except Exception:
         pass
+    if src != "cboe":
+        print(f"[來源備援] 主源失敗 → 改用 {src}（gamma/delta 為 BS 自算近似）；主源錯誤："
+              + " | ".join(errs), file=sys.stderr)
     print(summary_html(res) if a.html
           else f"[{a.symbol.upper()} 選擇權籌碼]\n" + summary_text(res))
 
