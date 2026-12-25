@@ -75,7 +75,7 @@ def percentile_rank(values, x):
 # ---------- 客觀訊號模組 ----------
 
 def fetch_ticker(symbol, use_spot):
-    base = "https://api.binance.com/api/v3" if use_spot else "https://fapi.binance.com/fapi/v1"
+    base = "https://data-api.binance.vision/api/v3" if use_spot else "https://www.binance.com/fapi/v1"
     d = json.load(_get(f"{base}/ticker/24hr?symbol={symbol}"))
     return {"price": float(d["lastPrice"]), "pct": float(d["priceChangePercent"]),
             "high": float(d["highPrice"]), "low": float(d["lowPrice"])}
@@ -115,7 +115,7 @@ def _rma(values, period):
 
 
 def supertrend_dir(symbol, interval, use_spot):
-    base = "https://api.binance.com/api/v3" if use_spot else "https://fapi.binance.com/fapi/v1"
+    base = "https://data-api.binance.vision/api/v3" if use_spot else "https://www.binance.com/fapi/v1"
     k = json.load(_get(f"{base}/klines?symbol={symbol}&interval={interval}&limit={_ST_LIMIT}"))
     highs = [float(x[2]) for x in k]
     lows = [float(x[3]) for x in k]
@@ -133,10 +133,10 @@ def fetch_funding(symbol):
     """回傳 {funding_pct, oi, pctile}；pctile 為當前 funding 在近 _FUNDING_HIST_N 期的百分位。"""
     out = {"funding_pct": None, "oi": None, "pctile": None}
     try:
-        prem = json.load(_get(f"https://fapi.binance.com/fapi/v1/premiumIndex?symbol={symbol}"))
+        prem = json.load(_get(f"https://www.binance.com/fapi/v1/premiumIndex?symbol={symbol}"))
         out["funding_pct"] = float(prem["lastFundingRate"]) * 100
-        out["oi"] = float(json.load(_get(f"https://fapi.binance.com/fapi/v1/openInterest?symbol={symbol}"))["openInterest"])
-        hist = json.load(_get(f"https://fapi.binance.com/fapi/v1/fundingRate?symbol={symbol}&limit={_FUNDING_HIST_N}"))
+        out["oi"] = float(json.load(_get(f"https://www.binance.com/fapi/v1/openInterest?symbol={symbol}"))["openInterest"])
+        hist = json.load(_get(f"https://www.binance.com/fapi/v1/fundingRate?symbol={symbol}&limit={_FUNDING_HIST_N}"))
         rates = [float(h["fundingRate"]) * 100 for h in hist]
         out["pctile"] = percentile_rank(rates, out["funding_pct"])
     except Exception:
@@ -166,7 +166,7 @@ def fetch_macro():
 
 
 def fetch_ohlc(symbol, interval, limit, use_spot=False):
-    base = "https://api.binance.com/api/v3" if use_spot else "https://fapi.binance.com/fapi/v1"
+    base = "https://data-api.binance.vision/api/v3" if use_spot else "https://www.binance.com/fapi/v1"
     k = json.load(_get(f"{base}/klines?symbol={symbol}&interval={interval}&limit={limit}"))
     return [(float(x[1]), float(x[2]), float(x[3]), float(x[4])) for x in k]
 

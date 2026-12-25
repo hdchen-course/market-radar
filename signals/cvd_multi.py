@@ -53,7 +53,7 @@ def _get_json(url):
 
 def fetch_binance(symbol, interval, limit, use_spot=False):
     """回傳 [(close, taker_delta, volume), ...]，taker_delta 為真實主動 delta。"""
-    base = "https://api.binance.com/api/v3" if use_spot else "https://fapi.binance.com/fapi/v1"
+    base = "https://data-api.binance.vision/api/v3" if use_spot else "https://www.binance.com/fapi/v1"
     url = f"{base}/klines?symbol={symbol}&interval={interval}&limit={limit}"
     rows = []
     for k in _get_json(url):

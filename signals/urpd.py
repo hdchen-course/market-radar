@@ -97,7 +97,7 @@ def _exp_in_place(res):
 def fetch_binance_history(symbol, interval="1w", limit=200):
     """抓 Binance SPOT K 線，回 (H, L, C, QuoteVolume, span)。
     QuoteVolume=kline[7]（USD 名目成交額）；span=(首根, 末根) 日期字串。"""
-    url = f"https://api.binance.com/api/v3/klines?symbol={symbol}&interval={interval}&limit={int(limit)}"
+    url = f"https://data-api.binance.vision/api/v3/klines?symbol={symbol}&interval={interval}&limit={int(limit)}"
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
     d = json.load(urllib.request.urlopen(req, timeout=15))
     H = [float(k[2]) for k in d]

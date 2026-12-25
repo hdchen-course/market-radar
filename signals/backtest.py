@@ -35,7 +35,7 @@ import radar  # noqa: E402
 
 _UA = {"User-Agent": "Mozilla/5.0"}
 _TIMEOUT = 30
-_BASE = "https://fapi.binance.com/fapi/v1"
+_BASE = "https://www.binance.com/fapi/v1"
 
 # 回測設定
 _SYMBOLS = ["BTCUSDT", "ETHUSDT", "SOLUSDT"]

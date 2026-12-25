@@ -119,7 +119,7 @@ def yahoo_chart(sym, rng="5d", interval="1d", prepost=False):
 
 def binance(sym):
     try:
-        d = json.loads(_get(f"https://fapi.binance.com/fapi/v1/ticker/24hr?symbol={sym}"))
+        d = json.loads(_get(f"https://www.binance.com/fapi/v1/ticker/24hr?symbol={sym}"))
         return float(d["lastPrice"]), float(d["priceChangePercent"])
     except Exception as e:
         sys.stderr.write(f"[warn] binance {sym}: {e}\n"); return None, None
@@ -165,14 +165,14 @@ def binance_equity_movers(n=10):
     """掃全部幣安美股永續(EQUITY/TradFi)，算 5 日%(最新vs5日前日線收)，回 (漲前n, 跌前n)。
        免維護清單——市場在炒哪個板塊一眼看出。失敗回 ([],[])。"""
     try:
-        info = json.loads(_get("https://fapi.binance.com/fapi/v1/exchangeInfo"))
+        info = json.loads(_get("https://www.binance.com/fapi/v1/exchangeInfo"))
         syms = [s["symbol"] for s in info["symbols"]
                 if s.get("underlyingType") == "EQUITY" and s.get("status") == "TRADING" and s["symbol"].endswith("USDT")]
     except Exception as e:
         sys.stderr.write(f"[warn] movers exchangeInfo: {e}\n"); return [], []
     def chg5(sym):
         try:
-            k = json.loads(_get(f"https://fapi.binance.com/fapi/v1/klines?symbol={sym}&interval=1d&limit=6"))
+            k = json.loads(_get(f"https://www.binance.com/fapi/v1/klines?symbol={sym}&interval=1d&limit=6"))
             if len(k) < 6: return None
             c0, c1 = float(k[0][4]), float(k[-1][4])
             return (sym[:-4], (c1/c0 - 1)*100, c1) if c0 else None
@@ -193,13 +193,13 @@ def binance_equity_movers_24h(n=10):
        用單一 /ticker/24hr 批次呼叫(一次回全部標的)省時——非逐檔打 klines。失敗回 ([],[])。
        註:EQUITY 永續 24h% 為滾動窗(含前一盤別),非當日 session;盤別敏感時以 Yahoo 當盤為準。"""
     try:
-        info = json.loads(_get("https://fapi.binance.com/fapi/v1/exchangeInfo"))
+        info = json.loads(_get("https://www.binance.com/fapi/v1/exchangeInfo"))
         eq = {s["symbol"] for s in info["symbols"]
               if s.get("underlyingType") == "EQUITY" and s.get("status") == "TRADING" and s["symbol"].endswith("USDT")}
     except Exception as e:
         sys.stderr.write(f"[warn] movers24 exchangeInfo: {e}\n"); return [], []
     try:
-        allt = json.loads(_get("https://fapi.binance.com/fapi/v1/ticker/24hr"))
+        allt = json.loads(_get("https://www.binance.com/fapi/v1/ticker/24hr"))
     except Exception as e:
         sys.stderr.write(f"[warn] movers24 ticker: {e}\n"); return [], []
     res = []

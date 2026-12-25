@@ -5,7 +5,7 @@ def rma(vals,n):
     return r
 def st(sym,itv):
     try:
-        u=f"https://fapi.binance.com/fapi/v1/klines?symbol={sym}&interval={itv}&limit=320"
+        u=f"https://www.binance.com/fapi/v1/klines?symbol={sym}&interval={itv}&limit=320"
         d=json.load(urllib.request.urlopen(u,timeout=10))
         if len(d)<301: return f"{itv}:資料不足({len(d)})"
         H=[float(k[2]) for k in d];L=[float(k[3]) for k in d];C=[float(k[4]) for k in d]
