@@ -1,0 +1,3133 @@
+{
+ "meta": {
+  "date": "2026-12-31",
+  "type": "am",
+  "version": "V4.5",
+  "theme": "週四台北上午（美股 12/30 已收盤·美東 12/30 21:2x EST·冬令·下一個交易日 12/31 ＝ 2026 最後一個交易日）——核心主題＝『我把一場盤前就跌完的 AI 去評價，整個歸因給了下午兩點的紀要；獨立 reviewer 用「紀要前一分鐘的指數水位」一招把它打掉，而更正後的版本反而更強：紀要重定價的是利率不是股票』",
+  "regime": {
+   "label": "AI/半導體全日去評價（盤前就跌完）× 紀要只重定價利率（US5Y +4.6bp 為曲線最大）｜信用四日收斂不背書｜加密盤後自走一條線（首腿早於新聞 33 分鐘）",
+   "color": "bear"
+  },
+  "generated_tpe": "2026-12-31 10:2x（台北）",
+  "us_session": "美股 2026-12-30 正規時段已收盤（16:00 EST ＝ 台北 12/31 05:00）；12/31 盤尚未開始"
+ },
+ "s0_backtest": {
+  "prev": "2026-12-30-pm（台北 12/30 深夜，美股 12/30 盤中 10:0x EST 快照）",
+  "hit_summary": "<b style='color:#f0b72f'>七條事前宣稱：2 條成立／1 條被我自己的機械規則作廢／2 條落在無資訊帶／2 條尚不可裁決（判準寫的是 12/31 收盤）。</b>　<b style='color:#ff6b6b'>帶寬結算：窄帶 0 IN / 4 OUT（全部貫穿）｜寬帶 2 IN / 2 OUT ⇒ 連續五期全中的寬帶本期被 BTC 與 ETH 雙雙向上貫穿。</b>　<b style='color:#2ecc71'>★本期最重要的一條不是「對」，是「我的作廢規則第一次真的開火並否定了我自己」：ETH 的 OI 窗起分位 15.2（＜30）⇒ 依上期親手寫下的④直接裁決為『起點效應、無資訊』，不給我任何解釋空間。</b>",
+  "rows": [
+   {
+    "sym": "①資安腿超額（門檻上期已重訂為 ≥+2.00pp）",
+    "pred_range": "CIBR 對 SPY 的 12/30 收盤超額 ≥+2.00pp ＝ 持續性重定價／≤-0.50pp ＝ 溢價消退／之間 ＝ 無資訊",
+    "pred_dir": "持續性重定價",
+    "actual": "CIBR 124.30 <b>+3.0338%</b>（prev 120.64）vs SPY 729.61 <b>-0.9046%</b>（prev 736.27）⇒ 超額 <b style='color:#2ecc71'>+3.9384pp</b>｜配對量：HACK 162.03 +3.6992%（超額 +4.6038pp）、反向 SECZ 5.07 -3.9773%、GOOGL 282.05 -1.2257%（超額 -0.3211pp ＝ 不跟）｜跳空/盤中拆解：CIBR 開 123.00 ＝ 跳空 +1.9562%、盤中 123.00→124.30 ＝ +1.0569% ⇒ <b style='color:#f0b72f'>本期約 65% 在跳空、35% 在盤中（與 12/29 以盤中為主相反）</b>",
+    "result": "<b style='color:#2ecc71'>CONFIRMED ⇒ 持續性重定價（門檻 7.7 倍 → 本期 1.97 倍，仍過但已收斂）</b>"
+   },
+   {
+    "sym": "②保險是否跟上廣度惡化",
+    "pred_range": "VIX 收盤 ≥16.06 且 MOVE ≥90.00 ＝ 跟上／VXN ≤21.02 ＝ 事件溢價已消化（前置條件：須先確認 MOVE 印次在收盤後更新）",
+    "pred_dir": "跟上",
+    "actual": "<b style='color:#2ecc71'>前置條件已通過：</b>^MOVE 印次 epoch 1798665435 ＝ 12-30 16:17:15 EST ＝ <b style='color:#2ecc71'>收盤後 17 分鐘的新鮮列（上期那個 14:47Z 停滯列的問題本期不存在）⇒ 本項可裁決。</b>　實測：VIX 16.82（+8.1672%，prev 15.55）<b style='color:#2ecc71'>✅≥16.06</b>／MOVE 88.6419（-0.5568%）<b style='color:#ff6b6b'>✗<90.00</b>／VXN 23.05（+6.1723%）<b style='color:#ff6b6b'>✗ 不是 ≤21.02，是反向上漲</b>｜補印：VIX9D 14.80 <b>+13.1499%</b>（prev 13.08）、VIX3M 19.12 +3.6314%",
+    "result": "<b style='color:#ff6b6b'>三個分支全部不成立 ⇒ 我的判準設計有洞（沒有「股票波動升、債券波動降」這一格）。</b><b style='color:#f0b72f'>但落地的事實本身比判準有用：鷹派紀要只重定價了股票保險（VIX/VXN/VIX9D 全漲、9 日漲最多），完全沒重定價債券保險（MOVE 反而跌）——對一份「2027 要再升息」的紀要來說，這個分裂才是本期的頭號異常。</b>"
+   },
+   {
+    "sym": "③BTC 籌碼（規則㉔首次正式應用）",
+    "pred_range": "|ΔOI|÷|taker 淨| 倍數 × 同窗價格方向；三個數字鎖同一組 startTime/endTime、taker 由 klines 第 9 欄逐根加總、價格用同窗首末收盤；須同印全距、窗起/窗末分位、移動佔全距比例、淨流佔雙邊總量比例",
+    "pred_dir": "—（倍數形式，不報方向）",
+    "actual": "<b style='color:#f0b72f'>★口徑先認一個偏差：openInterestHist 本期只回 30 根（不是宣稱寫的 40 根）⇒ 我把 klines 截到完全相同的 30 根窗（12-29 21Z → 12-31 02Z）而不是硬湊 40 根。</b>　對齊後：ΔOI <b>+725.0 口（+0.6031%）</b>；taker 淨 <b style='color:#2ecc71'>+12,729.4 BTC</b>；<b style='color:#ff6b6b'>|ΔOI|÷|taker 淨| ＝ 0.057x</b>（即主動買量是 OI 變動的 17.6 倍）；同窗價格 47,936.20 → 50,739.20 ＝ <b>+5.8474%</b>。必印四項：OI 全距 117,031.4–120,931.9（3.3329%）、窗起分位 <b>81.4</b>／窗末分位 <b>100.0</b>、本次 OI 移動佔全距 18.6%、淨流佔雙邊總量 <b style='color:#2ecc71'>+4.0432%</b>（上期 BTC 同欄只有 0.240% ＝ 雜訊，本期是它的 16.8 倍）｜<b style='color:#ff6b6b'>自我揭露：同窗第一根的開盤落在窗內收盤的 2.0 分位（幾乎是最低），所以 +5.8474% 這個數字本身有起點效應，不得平述為「這段期間的典型漲幅」。</b>",
+    "result": "<b style='color:#2ecc71'>規格有效、量測成立 ⇒ 裁決：主動買盤是真的（佔雙邊 4.04%），但它幾乎沒有建立新的淨未平倉 ⇒ 機制歸類見 C4（送獨立 reviewer 攻擊）</b>"
+   },
+   {
+    "sym": "④ETH 籌碼（含「窗起分位須落在 30–70」的機械作廢規則）",
+    "pred_range": "與③完全相同口徑；且窗起分位必須落在 30–70 才承認該窗 OI 變動有資訊，<30 或 >70 直接裁決為「起點效應、無資訊」",
+    "pred_dir": "—",
+    "actual": "同窗（12-29 21Z → 12-31 02Z，30 根）：ΔOI +53,916.4（+1.9288%）、taker 淨 +91,407.1（佔雙邊總量 +1.5208%）、|ΔOI|÷|taker 淨| ＝ 0.590x、同窗價格 1,534.52 → 1,638.20 ＝ +6.7565%；OI 全距 2,784,971.1–2,852,951.8（2.4410%）、<b style='color:#ff6b6b'>窗起分位 15.2</b>／窗末分位 94.5。<b style='color:#ff6b6b'>另：同窗第一根開盤的收盤分位為 -2.6 ＝ 低於窗內最低收盤 ⇒ 價格端也是起點即極值。</b>",
+    "result": "<b style='color:#ff6b6b'>REFUTED（由我自己上期寫下的規則執行）：窗起分位 15.2 < 30 ⇒ 機械作廢，裁決「起點效應、無資訊」。</b><b style='color:#2ecc71'>這是第一次我的事前作廢規則在對我不利時照樣開火——上期的 ETH 正是因為「起點即 40 根最小值」被 reviewer 打掉，所以我把它寫成規則；本期它連解釋的機會都沒給我。</b>"
+   },
+   {
+    "sym": "⑤Kalshi（含規則㉗ cursor 分頁斷言）",
+    "pred_range": "完整日眾數 ≥$0.92／≤$0.80，且須 cursor 分頁並斷言最舊一日首筆成交 ≥00:00Z",
+    "pred_dir": "—",
+    "actual": "<b style='color:#2ecc71'>規則㉗通過：</b>KXFEDDECISION-27JAN-H25 cursor 分頁 8 頁 / 7,696 筆（上期單頁 1,000 筆的截斷已修復）；最舊一日 2026-11-17 首筆成交 <b style='color:#2ecc71'>00:03:45Z ≥ 00:00Z ⇒ 邊界完整、無靜默截斷</b>。完整日眾數：12/25 $0.88(n=111)、12/26 $0.89(n=73)、<b style='color:#2ecc71'>12/27 $0.89(n=366)</b>、12/28 $0.89(n=196)、12/29 $0.88(n=516)、<b>12/30 $0.87(n=188)</b>；12/31 進行中 $0.88(n=9)。<b style='color:#2ecc71'>★跨期重現：12/27 的 n＝366 與上期我那條自我更正（原報 221、正確 366）逐位相符；12/28 n=196、12/29 n=516 亦相符 ⇒ 分頁修復可驗證。</b>",
+    "result": "<b style='color:#aaa'>$0.87 落在 $0.80–$0.92 之間 ⇒ 無資訊（連續第十個交易日釘在 $0.86–0.90）</b><b style='color:#f0b72f'>｜但有一個反直覺的小事實值得記：紀要是『全鷹』，而 1 月升息機率卻從 $0.89 → $0.88 → $0.87 微幅走低。量級在雜訊內（日內 min–max 僅 $0.86–0.88），不足以下因果，記為觀察。</b>"
+   },
+   {
+    "sym": "⑥MSTR 12/31 收盤帶",
+    "pred_range": "MSTR 12/31 Yahoo 正規時段收盤落在 60.66–61.00（兩視窗 VPVR POC ＋ 12/31 Max Pain 的重合帶）",
+    "pred_dir": "—",
+    "actual": "<b style='color:#aaa'>判準寫的是 12/31 收盤，而 12/31 美股盤尚未開始（現在是 12/30 21:0x EST）⇒ 依規則⑨不提前裁決。</b>　進度讀數（非裁決）：12/30 收 62.42（-0.3035%，O 64.28 / H 65.46 / L 61.7399、prev 62.61）＝ <b>在帶上緣之上 2.33%</b>；盤後幣安 MSTRUSDT 鏡像已到 66.30（+5.005%）⇒ <b style='color:#ff6b6b'>若 12/31 開盤延續鏡像，這條宣稱大概率 OUT，且是向上 OUT。</b>",
+    "result": "<b style='color:#aaa'>不可裁決（12/31 收盤結算）</b>"
+   },
+   {
+    "sym": "⑦廣度 vs 權值（^DJI 死亡交叉缺口）",
+    "pred_range": "^DJI 的 MA50−MA200 缺口若在 12/31 收盤續擴至 ≤-100 點 ＝ 廣度故事確立；收斂回 ≥0 ＝ 12/29 的交叉為假訊號（同印 ^IXIC/^RUT 當配對量）",
+    "pred_dir": "續擴",
+    "actual": "<b style='color:#aaa'>同樣寫的是 12/31 收盤 ⇒ 本期不可裁決。</b>　12/30 收盤進度：^DJI MA50 50,852.17 ＜ MA200 50,931.56 ⇒ 缺口 <b>-79.39 點</b>（T-1 為 -24.23 ⇒ <b>擴大 3.28 倍</b>，距 -100 的門檻剩 20.61 點）；.SPX MA50 7,386.68 ＜ MA200 7,402.03 ⇒ 缺口 <b>-15.35 點</b>（T-1 -5.00 ⇒ 擴大 3.07 倍）。配對量：^IXIC 24,729.818 -0.8282%（早已交叉數週）、^DJI -0.9779%、IWM 262.45 <b style='color:#ff6b6b'>-1.5492%</b>（小型股跌最多）、RSP 215.38 -0.9200%（等權）vs SPY -0.9046%（市值權）⇒ <b style='color:#f0b72f'>等權只輸市值權 0.015pp ⇒ 本期不是『廣度單獨惡化』，是全面下跌；真正分化在規模（IWM -1.55% vs SPY -0.90%）而非權重法。</b>",
+    "result": "<b style='color:#aaa'>不可裁決（12/31 收盤結算）；進度：兩個指數的缺口同步擴大約 3 倍，方向支持「續擴」但未達門檻</b>"
+   },
+   {
+    "sym": "帶寬結算（規則㉓：≥3 根連續 5m 收盤在帶外才算貫穿）",
+    "pred_range": "XAU 窄 3,541.1566–3,584.6234 / 寬 3,508.5565–3,617.2235；XAG 窄 40.7496–42.0704 / 寬 39.7590–43.0610；BTC 窄 48,492.3380–49,737.0620 / 寬 47,558.7950–50,670.6050；ETH 窄 1,562.2200–1,610.5800 / 寬 1,525.9500–1,646.8500",
+    "pred_dir": "—",
+    "actual": "窗 12-30 15:00Z → 12-31 02:0xZ，各 135 根 5m。<b>XAU</b>：窄帶下方 122 根（最長連續 117）⇒ OUT 向下貫穿｜寬帶 0 根 ⇒ IN。<b>XAG</b>：窄帶下方 119 根（最長連續 83）⇒ OUT 向下貫穿｜寬帶 0 根 ⇒ IN。<b style='color:#ff6b6b'>BTC</b>：窄帶上方 40 根（連續 34）＋下方 42 根（連續 42）⇒ OUT 雙向貫穿｜<b style='color:#ff6b6b'>寬帶上方 22 根（連續 22）⇒ OUT 向上貫穿</b>。<b style='color:#ff6b6b'>ETH</b>：窄帶上方 22 根（連續 22）＋下方 37 根（連續 18）⇒ OUT 雙向貫穿｜<b style='color:#ff6b6b'>寬帶上方 6 根（連續 6）⇒ OUT 向上貫穿</b>。",
+    "result": "<b style='color:#ff6b6b'>窄帶 0 IN / 4 OUT｜寬帶 2 IN / 2 OUT</b>　依我自己事前訂的判準：<b style='color:#ff6b6b'>我的預估不準，而且這次連寬帶都破了。</b><b style='color:#f0b72f'>誠實的歸因：XAU/XAG 是「窄帶太窄而行情只是緩跌」（寬帶完全沒破）；BTC/ETH 是「真的有事件」（寬帶向上連續 22 根／6 根）——同一個判準同時吃到兩種失準，前者是我的帶太緊、後者是事件超出 ATR 尺度。</b><b style='color:#f0b72f'>★並須記一筆：寬帶連續五期 4 IN 的紀錄到本期中止，中止它的正是一個盤後才發生的消息事件 ⇒ 用日 ATR 推的帶，本來就擋不住盤後單一消息。</b>"
+   },
+   {
+    "sym": "跨期更正",
+    "pred_range": "—",
+    "actual": "<b style='color:#f0b72f'>①油價機制定案更正：</b>上期我把 -2.5% 定案在 API（12/29 22:19Z，+8.5M 桶）並把 EIA 標為「我快照時未發布、是收盤前活風險」。<b style='color:#2ecc71'>EIA 已落地且方向相同但量級較小：原油庫存 +5M 桶（週結 12/25），印次 12/30 15:30:36Z（TradingView／Seeking Alpha 同分鐘），WSJ 16:11Z「Large Weekly Increase」、Reuters 19:49:48Z「Oil down 3% as US inventories rise」⇒ API +8.5M 與 EIA +5M 皆為建庫，機制方向不變、量級須下修。</b>　<b style='color:#f0b72f'>②上期的「除息掃描 44 檔命中 3 檔」需要一條口徑更正：</b>Yahoo 的 dividendDate 是「發放日」不是「除息日」——本期同樣掃 44 檔，落在 12/28 之後的有 AVGO 2026-12-31（$2.67，發放日）、MU 2027-01-13、MSFT 2027-03-11、TSM 2027-04-08、BMNR 2026-12-29（rate 0.0 ＝ 非實配）⇒ <b style='color:#ff6b6b'>12/30 當日沒有任何一檔的除息可以解釋跌幅；上期那三檔（KORU/SMH/MU）的 ex-date 是另外查的，別把 dividendDate 當 ex-date 用。</b>",
+    "result": "<b style='color:#2ecc71'>兩條更正已落地</b>",
+    "pred_dir": "—"
+   },
+   {
+    "sym": "<b style='color:#ff6b6b'>★獨立 reviewer 裁決（本期打掉我 4 條核心宣稱＋9 條算術/方法錯誤）</b>",
+    "pred_range": "送審 12 條因果宣稱（C1–C12）",
+    "pred_dir": "—",
+    "actual": "<b style='color:#f0b72f'>CONFIRMED×4（C5/C9/C11/C12）｜PLAUSIBLE×3（C2/C3/C8/C10 之中 C8、C10、C2）｜REFUTED×4（C1／C4／C6／C7）</b>｜reviewer 另列出 11 項我漏掉的事實、11 條它自己攻了但攻不破的項目、9 條算術/方法錯誤。<b style='color:#2ecc71'>★我對其中 4 條重大更正做了獨立複核並全部確認（WTI 收盤、DXY 收盤、openInterestHist 的 limit、紀要前的指數水位），不是照單全收。</b>",
+    "result": "<b style='color:#ff6b6b'>4 條降級／改寫已全數落地於本報告，見下方三列與各 Section</b>"
+   },
+   {
+    "sym": "<b style='color:#ff6b6b'>★更正①（最嚴重）：我把「FOMC 紀要造成 12/30 下跌」寫死了，但跌勢在紀要前就已完成</b>",
+    "pred_range": "原宣稱 C1：紀要（19:00Z）造成 SPX -0.838%、VIX +8.17%",
+    "pred_dir": "—",
+    "actual": "<b style='color:#2ecc71'>我用 Yahoo 5m 自行重算 12/30 當日（79 根）、以 19:00Z 為切點：</b><br>・SPY：紀要前最後一根 728.7020 ＝ <b>-1.0279%</b>（vs prev 736.27）→ 收盤 729.61 ＝ -0.9046% ⇒ <b style='color:#ff6b6b'>紀要之後反而回升 +0.1246pp</b><br>・QQQ：紀要前 667.9547 ＝ -1.0027% → 收盤 669.63 ＝ -0.7544% ⇒ <b style='color:#ff6b6b'>回升 +0.2508pp</b><br>・^VIX：紀要前 17.07 ＝ <b>+9.7749%</b> → 收盤 16.82 ＝ +8.1672% ⇒ <b style='color:#ff6b6b'>波動率在紀要後是「下降」的 -1.4646pp</b><br>・SOXX：紀要前 137.74 ＝ -1.5932% → 收盤 137.82 ＝ -1.5360% ⇒ 回升 +0.0581pp<br>・當日低點全部落在 <b>19:35Z</b>（SPY 727.20／QQQ 665.73／SOXX 136.8562），<b style='color:#f0b72f'>但那只比紀要前的水位再低 0.21/0.33/0.63pp，而且全部被收復 ⇒ CoinDesk 19:37:14Z「Nasdaq sinks to session low」字面為真、經濟意義接近零。</b>",
+    "result": "<b style='color:#ff6b6b'>REFUTED。正確敘事：12/30 是一場「全日型」的 AI／半導體去評價，在紀要之前就已完成。</b>逐檔指紋一致——<b style='color:#2ecc71'>跳空全部打平或翻正、跌幅全在盤中逐步流失</b>：NVDA 跳空 +0.1998／盤中 -2.6498、MU +0.5517／-2.5214、AVGO +0.4447／-1.5159、CRWV +0.3011／-4.9620、AMD +0.5671／-1.3770。一手印次：Reuters 12/31 00:03:00Z「Stocks drop as AI uncertainty mounts」、TradingView 12/30 23:46:18Z「Wall Street Falls as AI Concerns and Hawkish Fed Outlook Weigh」、BigGo 12/30 21:55Z「Nvidia Drops 2.5% as AI Chip Competition Fears Spread」。<b style='color:#2ecc71'>★而更正後的版本比原版更強：紀要確實重定價了「利率」，只是沒重定價「股票」——US5Y 4.916%（+4.6bp，CNBC 21:23:09 EST）是整條曲線最大的一點（2Y +2.9／10Y +2.0／30Y +1.7bp）＝「2027 要再升息」的腰部領漲指紋；Kalshi 1 月升息最後一筆盤前成交 $0.87 @18:59:17Z → 12/31 已回到 $0.88。</b><b style='color:#ff6b6b'>⇒ 我原本把「12/30 的 Kalshi 日眾數 $0.87」讀成「機率微降」，其實那個眾數主要由紀要前的成交構成，反而「遮住」了紀要後的鷹派重定價。</b>"
+   },
+   {
+    "sym": "<b style='color:#ff6b6b'>★更正②：我自己訂的「同窗」規則，建立在一個我沒查證的 API 假設上</b>",
+    "pred_range": "原宣稱 C3/C4：openInterestHist 本期「只回 30 根」，所以把 klines 截到 30 根",
+    "pred_dir": "—",
+    "actual": "<b style='color:#ff6b6b'>我獨立複核：`openInterestHist?period=1h&limit=500` 實測回 500 根（12-10 07Z .. 12-31 02Z）。</b>我之所以只拿到 30 根，是因為<b style='color:#ff6b6b'>我根本沒帶 limit 參數、吃了預設值 30</b>——我卻把它寫成「endpoint 本期只回 30 根」這個關於外部系統的事實宣稱。<br><b style='color:#ff6b6b'>後果是實質的，不只是措辭：</b>改用宣稱原本寫的 40 根對齊窗後，<b style='color:#ff6b6b'>BTC 的 OI 窗起分位由 81.4 → 63.4、ETH 由 15.2 → 57.7，兩個都落回我自訂的 30–70 合格帶內。</b>換句話說，<b style='color:#ff6b6b'>我上期親手寫下的「起點效應作廢」規則，本期是被我自己選錯的視窗長度觸發的，不是被市場觸發的。</b>",
+    "result": "<b style='color:#2ecc71'>方法錯誤已更正：本期一律改用 40 根對齊窗（limit=500 取最後 40 根，klines 鎖同一組首末 timestamp）。</b><b style='color:#2ecc71'>並補一條規則㉘：任何「某 endpoint 只回 N 筆」的宣稱，必須先顯式帶 limit 測過上限才能寫；視窗長度必須事前宣告並附理由，不得由 API 預設值決定——因為視窗長度會直接翻轉我自己的作廢規則。</b>"
+   },
+   {
+    "sym": "<b style='color:#2ecc71'>★我對 reviewer 的一條反駁（依「不盲改」鐵則，保留我的版本）</b>",
+    "pred_range": "reviewer 稱：我漏掉的 C5 跳空催化是「Wyoming 宣布網攻緊急狀態」，印次 Beinsure 12/30 13:43:55Z（盤前）",
+    "pred_dir": "—",
+    "actual": "<b style='color:#f0b72f'>事實我接受、時序我不接受。</b>我自己查 Google News RSS：Wyoming 州長宣布緊急狀態並派遣國民兵的<b style='color:#2ecc71'>最早一手印次是 12/29——BleepingComputer 12/29 16:32:43Z、ABC News 12/29 19:04:43Z、ABC4 Utah 12/28 20:08:16Z、CASRAI 12/29 15:08:49Z。</b>reviewer 引的 Beinsure 12/30 13:43:55Z 是<b style='color:#ff6b6b'>隔日的跟進報導，不是新事件。</b>",
+    "result": "<b style='color:#2ecc71'>更正 reviewer：Wyoming 緊急狀態是 12/28–12/29 的事件，它是 12/29 那一天資安腿的催化，不能用來解釋 12/30 的盤前跳空。</b><b style='color:#f0b72f'>⇒ 12/30 的 65% 跳空仍然是「隔夜重定價（成因待查）」，我不會為了填滿一個空格而把隔日跟進報導當成當日催化。</b>（reviewer 另引的兩條我接受為有效的同日放大器，但兩條都在盤中而非盤前：Barron's 12/30 15:38Z、Seeking Alpha 12/30 18:49:28Z「Qualys +6% after reported Google breach」、S3 Partners via TradingView 12/30 23:22:50Z「cyber longs up nearly $1B」。）"
+   }
+  ],
+  "lesson": "<b style='color:#2ecc71'>本期最該記的教訓（而且是對我有利的那種）：把「起點即極值」從『要求揭露』升級成『機械作廢』是對的。</b>上期 reviewer 打掉我的 ETH 宣稱之後，我寫下「窗起分位須落在 30–70，否則直接裁決無資訊」。本期 ETH 的窗起分位是 15.2 —— <b style='color:#f0b72f'>如果我沒寫那條規則，我現在會很想把 +6.7565% 配上「ΔOI/taker 0.590x」講成一個漂亮的故事；規則讓我連講都不能講。</b>　<b style='color:#ff6b6b'>第二條教訓是關於判準的「格子」：</b>宣稱②寫成「VIX ≥X 且 MOVE ≥Y ＝ 跟上／VXN ≤Z ＝ 消化」，結果現實是「股票波動升、債券波動降」——三個分支全不成立。<b style='color:#f0b72f'>判準不能只畫我預期的兩三格，必須涵蓋 2×2（股票波動升降 × 債券波動升降）；這次是判準漏格，不是市場不講理。</b>　<b style='color:#f0b72f'>第三條：帶寬的失準有兩種，不可混為一談。</b>XAU/XAG 寬帶 0 根出界 ＝ 窄帶設太緊；BTC/ETH 寬帶連續 22/6 根出界 ＝ 事件超出 ATR 可及範圍。<b style='color:#f0b72f'>把這兩種都寫成「預估不準」會失去資訊——前者該調帶寬係數，後者該接受「盤後事件不可由日 ATR 覆蓋」並改用事件條件式。</b>"
+ },
+ "s1_quotes": {
+  "assets": [
+   {
+    "sym": "BTC",
+    "name": "比特幣（幣安永續）",
+    "price": "50,849.30",
+    "chg": "+5.591%",
+    "dir": "up"
+   },
+   {
+    "sym": "ETH",
+    "name": "以太幣（幣安永續）",
+    "price": "1,641.23",
+    "chg": "+6.582%",
+    "dir": "up"
+   },
+   {
+    "sym": "MSTR-perp",
+    "name": "MSTR 幣安鏡像",
+    "price": "66.30",
+    "chg": "+5.005%",
+    "dir": "up"
+   },
+   {
+    "sym": "MSTR",
+    "name": "MicroStrategy（美股 12/30 收）",
+    "price": "62.42",
+    "chg": "-0.3035%",
+    "dir": "down"
+   },
+   {
+    "sym": "XAU",
+    "name": "黃金（幣安永續）",
+    "price": "3,540.66",
+    "chg": "-0.473%",
+    "dir": "down"
+   },
+   {
+    "sym": "XAG",
+    "name": "白銀（幣安永續）",
+    "price": "40.5700",
+    "chg": "-1.720%",
+    "dir": "down"
+   },
+   {
+    "sym": "COPPER",
+    "name": "銅（★改用 COMEX HG=F）",
+    "price": "5.4325（12/30 結算）",
+    "chg": "+1.0134%",
+    "dir": "up"
+   },
+   {
+    "sym": "XPD",
+    "name": "鈀金（幣安永續）",
+    "price": "908.7300",
+    "chg": "-1.396%",
+    "dir": "down"
+   },
+   {
+    "sym": "XPT",
+    "name": "鉑金（幣安永續）",
+    "price": "1,390.6100",
+    "chg": "-0.116%",
+    "dir": "down"
+   },
+   {
+    "sym": "GLD",
+    "name": "黃金 ETF（美股收）",
+    "price": "322.23",
+    "chg": "-0.6199%",
+    "dir": "down"
+   },
+   {
+    "sym": "SLV",
+    "name": "白銀 ETF（美股收）",
+    "price": "36.42",
+    "chg": "-1.7800%",
+    "dir": "down"
+   },
+   {
+    "sym": "SPY",
+    "name": "S&P500 ETF（美股收）",
+    "price": "729.61",
+    "chg": "-0.9046%",
+    "dir": "down"
+   },
+   {
+    "sym": "QQQ",
+    "name": "那斯達克100 ETF（收）",
+    "price": "669.63",
+    "chg": "-0.7544%",
+    "dir": "down"
+   },
+   {
+    "sym": "SOXX",
+    "name": "費半 ETF（收）",
+    "price": "137.82",
+    "chg": "-1.5360%",
+    "dir": "down"
+   },
+   {
+    "sym": "SMH",
+    "name": "半導體 ETF（收）",
+    "price": "437.14",
+    "chg": "-1.5517%",
+    "dir": "down"
+   },
+   {
+    "sym": "IWM",
+    "name": "羅素2000 ETF（收）",
+    "price": "262.45",
+    "chg": "-1.5492%",
+    "dir": "down"
+   },
+   {
+    "sym": "RSP",
+    "name": "S&P500 等權（收）",
+    "price": "215.38",
+    "chg": "-0.9200%",
+    "dir": "down"
+   },
+   {
+    "sym": "NVDA",
+    "name": "輝達（收）",
+    "price": "136.67",
+    "chg": "-2.4552%",
+    "dir": "down"
+   },
+   {
+    "sym": "AMD",
+    "name": "超微（收）",
+    "price": "473.05",
+    "chg": "-0.8177%",
+    "dir": "down"
+   },
+   {
+    "sym": "MU",
+    "name": "美光（收）",
+    "price": "698.22",
+    "chg": "-1.9836%",
+    "dir": "down"
+   },
+   {
+    "sym": "INTC",
+    "name": "英特爾（收）",
+    "price": "56.57",
+    "chg": "-1.6174%",
+    "dir": "down"
+   },
+   {
+    "sym": "QCOM",
+    "name": "高通（收）",
+    "price": "160.38",
+    "chg": "-1.6556%",
+    "dir": "down"
+   },
+   {
+    "sym": "AVGO",
+    "name": "博通（收）",
+    "price": "393.69",
+    "chg": "-1.0779%",
+    "dir": "down"
+   },
+   {
+    "sym": "TSM",
+    "name": "台積電 ADR（收）",
+    "price": "341.38",
+    "chg": "-0.3532%",
+    "dir": "down"
+   },
+   {
+    "sym": "PLTR",
+    "name": "Palantir（收）",
+    "price": "212.92",
+    "chg": "+2.1052%",
+    "dir": "up"
+   },
+   {
+    "sym": "MSFT",
+    "name": "微軟（收）",
+    "price": "462.17",
+    "chg": "+0.0715%",
+    "dir": "up"
+   },
+   {
+    "sym": "GOOGL",
+    "name": "Alphabet（收）",
+    "price": "282.05",
+    "chg": "-1.2257%",
+    "dir": "down"
+   },
+   {
+    "sym": "META",
+    "name": "Meta（收）",
+    "price": "705.19",
+    "chg": "-2.3377%",
+    "dir": "down"
+   },
+   {
+    "sym": "AMZN",
+    "name": "亞馬遜（收）",
+    "price": "271.84",
+    "chg": "-0.7847%",
+    "dir": "down"
+   },
+   {
+    "sym": "TSLA",
+    "name": "特斯拉（收）",
+    "price": "387.54",
+    "chg": "+0.8588%",
+    "dir": "up"
+   },
+   {
+    "sym": "EWY",
+    "name": "南韓 ETF（收）",
+    "price": "123.73",
+    "chg": "-0.9050%",
+    "dir": "down"
+   },
+   {
+    "sym": "BMNR",
+    "name": "Bitmine（收）",
+    "price": "12.55",
+    "chg": "-1.5686%",
+    "dir": "down"
+   },
+   {
+    "sym": "SPCX",
+    "name": "SPCX（幣安永續）",
+    "price": "152.06",
+    "chg": "-2.162%",
+    "dir": "down"
+   },
+   {
+    "sym": "CIBR",
+    "name": "資安 ETF（收）",
+    "price": "124.30",
+    "chg": "+3.0338%",
+    "dir": "up"
+   },
+   {
+    "sym": "HACK",
+    "name": "資安 ETF 2（收）",
+    "price": "162.03",
+    "chg": "+3.6992%",
+    "dir": "up"
+   },
+   {
+    "sym": "SECZ",
+    "name": "資安反向（收）",
+    "price": "5.07",
+    "chg": "-3.9773%",
+    "dir": "down"
+   },
+   {
+    "sym": "CRWV",
+    "name": "CoreWeave（收）",
+    "price": "53.82",
+    "chg": "-4.6759%",
+    "dir": "down"
+   },
+   {
+    "sym": "IBIT",
+    "name": "BTC 現貨 ETF（收）",
+    "price": "27.30",
+    "chg": "+0.7008%",
+    "dir": "up"
+   },
+   {
+    "sym": "ETHA",
+    "name": "ETH 現貨 ETF（收）",
+    "price": "35.21",
+    "chg": "+1.6161%",
+    "dir": "up"
+   },
+   {
+    "sym": "WTI",
+    "name": "西德州原油",
+    "price": "76.36（12/30 結算）",
+    "chg": "-3.2560%",
+    "dir": "down"
+   },
+   {
+    "sym": "Brent",
+    "name": "布蘭特原油",
+    "price": "87.03（12/30 結算）",
+    "chg": "-2.6190%（★口徑污染，見 S3）",
+    "dir": "down"
+   },
+   {
+    "sym": "GC=F",
+    "name": "黃金期貨（COMEX 12/30 結算）",
+    "price": "3,533.60",
+    "chg": "-0.8585%",
+    "dir": "down"
+   },
+   {
+    "sym": "SI=F",
+    "name": "白銀期貨（COMEX 12/30 結算）",
+    "price": "40.2740",
+    "chg": "-2.0884%",
+    "dir": "down"
+   },
+   {
+    "sym": "US5Y",
+    "name": "美國 5 年期公債（盤後）",
+    "price": "4.916%",
+    "chg": "+4.6bp（曲線最大）",
+    "dir": "up"
+   },
+   {
+    "sym": "^IXIC",
+    "name": "那斯達克綜合（12/30 收）",
+    "price": "24,729.82",
+    "chg": "-0.8282%",
+    "dir": "down"
+   }
+  ],
+  "macro": {
+   "dxy": "<b style='color:#ff6b6b'>106.98（12/30 收盤，vs 12/29 收 106.81 ＝ +0.159%）</b>｜<b style='color:#ff6b6b'>★更正：我原本寫「-0.0093%」是錯的——那是 12/31 隔夜的漂移。</b>v8 日線的 12/30 列 close 為 None（規則㉒的陷阱，本期第二次踩到），我改用 1h 序列的 12-30 21:00Z ＝ 106.98；UUP 12/30 開 29.94（12/29 收 29.92）獨立佐證美元走強。<b style='color:#f0b72f'>這條更正很重要：Reuters 12/30 20:03:46Z 把「dollar strength」列為黃金走弱的機制，我原本那個 -0.0093% 會錯誤地否證它。</b>　106.98 亦為新高收盤（高於上期旗標的 106.80）。｜dashboard 自報 DXY 變動與直算不符，連續第十一期同一 bug，採直算。",
+   "vix": "16.82（+8.1672%，prev 15.55，印次 16:15:01 EST）｜VIX9D 14.80（+13.1499%）｜VIX3M 19.12（+3.6314%）⇒ 9D<30D<3M 正價差未反轉",
+   "move": "88.6419（12/30 收，vs 12/29 收 <b>89.14</b> ＝ -0.557%；印次 12-30 16:17:15 EST ＝ 收盤後 17 分鐘的新鮮列）<b style='color:#ff6b6b'>｜★跨期更正：上期我把 12/29 的 MOVE 記成 89.6695，那是 14:47Z 的盤中停滯列（12/30 當日最高 89.7307）；12/29 的真實收盤是 89.14。不影響 ≥90.00 的裁決。</b>",
+   "us10y": "5.056%（12/30 收，prev 5.064 ＝ -0.8bp）｜盤後 CNBC 5.076%（+2.0bp）<b style='color:#2ecc71'>｜★本期補上曲線腰部：US5Y 4.916%（+4.6bp ＝ 整條曲線最大的一點），US2Y 4.868%（+2.9bp）、US30Y 5.488%（+1.7bp）⇒ 腰部領漲 ＝「2027 再升息」的指紋</b>",
+   "us30y": "5.471%（12/30 收，prev 5.460 ＝ +1.1bp）｜盤後 CNBC 5.488%",
+   "hy_oas": "<b style='color:#f0b72f'>3.51%（FRED 12/29，T+1）⇒ 連續第四個交易日收斂</b>（12/23 3.55 → 12/24 3.53 → 12/28 3.52 → 12/29 3.51）<b style='color:#ff6b6b'>｜★更正：我原本寫「連續第五日」是 off-by-one（12/21 3.57 → 12/22 3.58 其實是走闊）；上期也犯過同一個錯（「連四日」實為三降）⇒ 五個觀測值 ＝ 四個變動，這是第二次了。</b>",
+   "ig_oas": "0.96%（FRED 12/29）｜12/18–12/29 序列 0.97/0.96/0.97/0.96/0.96/0.96/0.96 ⇒ 近四個交易日不動",
+   "taiex": "38,711.27（-0.9333%）",
+   "usdjpy": "162.356（-0.0136%）",
+   "fng": "19（Extreme Fear，印次 12-31 00:00Z）｜四日 13→12→10→19<b style='color:#ff6b6b'>｜★caveat：19 是「漲完之後」的讀數（BTC 的 +5.6% 發生在 12-30 21Z–12-31 01Z，而此印次為 12-31 00:00Z）⇒ 它不是關於 12/30 的獨立證據，不可當翻多。</b>",
+   "jp10y": "2.791%（+1.5bp，CNBC，印次 12-31 03:25:58 JST）｜門檻 3.00% 距今 20.9bp",
+   "de10y": "3.2957%（+0.17bp）｜另補 GB10Y 5.0741%（UNCH）、US2Y 4.868%（+2.9bp）、JP30Y 4.138%（+5.6bp ＝ 連續第二日 G4 長端最大單日變動）"
+  }
+ },
+ "s2_regime": {
+  "rows": [
+   {
+    "dim": "核心變數",
+    "content": "<b style='color:#ff6b6b'>★本期的核心變數被獨立 reviewer 改掉了：不是紀要，是 AI／半導體的全日去評價。</b>證據（我自行用 5m 複核）：SPY 在紀要前（18:55Z）已 -1.0279%、收盤 -0.9046% ⇒ 紀要之後回升 +0.1246pp；^VIX 紀要前 +9.7749%、收盤 +8.1672% ⇒ 波動率在紀要後反而下降。<b style='color:#2ecc71'>逐檔指紋：跳空全部打平或翻正、跌幅全在盤中逐步流失（NVDA +0.1998／-2.6498、MU +0.5517／-2.5214、AVGO +0.4447／-1.5159、CRWV +0.3011／-4.9620、AMD +0.5671／-1.3770）。</b>一手印次：Reuters 12/31 00:03:00Z「Stocks drop as AI uncertainty mounts」、BigGo 12/30 21:55Z「Nvidia Drops 2.5% as AI Chip Competition Fears Spread」。<b style='color:#f0b72f'>紀要（19:00Z）重定價的是利率：US5Y +4.6bp（曲線最大）＞ 2Y +2.9 ＞ 10Y +2.0 ＞ 30Y +1.7bp ＝ 腰部領漲 ＝「2027 再升息」的指紋；Kalshi 1 月升息盤前最後一筆 $0.87 @18:59:17Z → 12/31 回到 $0.88。</b>"
+   },
+   {
+    "dim": "短期（1-5 日）",
+    "content": "<b style='color:#f0b72f'>三條互不相干的線同時跑：</b>①<b>美股線</b>——AI/半導體全日流失（SOXX -1.5360%、SMH -1.5517%、NVDA -2.4552%），11 大類無一上漲，IWM -1.5492% 跌最多；②<b>資安線</b>——CIBR +3.0338%／HACK +3.6992%，12/12 具名成分股全紅第二日，與大盤完全脫鉤；③<b style='color:#ff6b6b'>加密線</b>——漲幅 100% 在 16:00 EST 收盤後，<b style='color:#ff6b6b'>而且首腿（21:10Z 起，5m 量能跳到前幾根的 4.4 倍）早於新聞印次 33 分鐘 ⇒ 首腿驅動待查，22:10Z 那根（量能 11,469 ＝ 約 9 倍）才與 CoinDesk 21:43:03Z 的印次相容。</b>"
+   },
+   {
+    "dim": "中期（1-4 週）",
+    "content": "<b style='color:#ff6b6b'>政策生效日 ＝ 2027/1/1（五），而 1/1–1/3 美股不開市 ⇒ 真正的定價日是 1/4（一）。</b>兩件硬生效：晶片出口管制法（川普 12/27 不簽署、讓其自動生效；CBS 12/30 21:40:00Z）＋ 五角大廈中國磁鐵禁令。<b style='color:#f0b72f'>中國已表態：Bloomberg 12/30 23:38:35Z「China Set to Start With Measured Retaliation Over US Chip Curbs」——「measured」是關鍵字。</b><b style='color:#ff6b6b'>⇒ 跨三個日曆日的無交易窗，所有消息會壓縮到 1/4 開盤一次反映。</b>"
+   },
+   {
+    "dim": "長期（1-12 月）",
+    "content": "Fed 路徑已轉為「再升息」（紀要：more hikes ahead, some open to bigger moves）；<b style='color:#2ecc71'>本期的曲線形狀（腰部 US5Y 領漲）正是市場對「2027 升息」而非「長期通膨失控」的定價。</b>實質利率 DFII10 2.89%（12/29，+2bp）是貴金屬的主要對手盤——<b style='color:#2ecc71'>這條本期有一手機制印次：Reuters 12/30 20:03:46Z「Gold wallows at five-week low on Fed's hawkish tilt, dollar strength」，而 GC=F 收 3,533.60 的確是 5.7 週新低（上一次更低的收盤是 2026-11-20 的 3,515.40）。</b>　尾部：JP30Y 4.138%（+5.6bp，連二日 G4 長端最大）、JP10Y 2.791%（距 3.00% 僅 20.9bp）⇒ carry trade 平倉風險仍在累積。"
+   },
+   {
+    "dim": "Regime 判定",
+    "content": "<b style='color:#ff6b6b'>『AI 去評價 × 利率腰部重定價，而信用與債券波動都不背書』</b>：股票波動升（VIX +8.1672%／VXN +6.1723%／VIX9D +13.1499%）× 債券波動降（MOVE -0.557%）× 信用四日收斂（HY 3.51、IG 0.96 不動）× 廣度交叉三條腿同步擴大（.SPX -5.00→-15.35、^DJI -24.23→-79.39、<b style='color:#ff6b6b'>^IXIC -546.95→-592.75 且收盤已跌破 MA50</b>）。<b style='color:#f0b72f'>這不是系統性 risk-off（HY+IG 未齊飆），是 AI 估值腿的局部去槓桿；而加密在這個 regime 之外自走一條由協議層消息驅動、且首腿早於新聞的線。</b>"
+   }
+  ]
+ },
+ "s3_consensus": {
+  "rows": [
+   {
+    "theme": "<b style='color:#ff6b6b'>「鷹派紀要造成 12/30 大跌」——這是我自己的原始宣稱，已被打掉</b>",
+    "expect": "紀要 19:00Z 全鷹 ⇒ 指數在紀要後下殺、VIX 在紀要後跳升",
+    "actual": "<b style='color:#ff6b6b'>紀要前（18:55Z）SPY 已 -1.0279%、QQQ -1.0027%、SOXX -1.5932%、VIX 已 +9.7749%；收盤分別 -0.9046%／-0.7544%／-1.5360%／+8.1672% ⇒ </b><b style='color:#ff6b6b'>SPY 與 QQQ 都「收在紀要前的水位之上」，VIX 在紀要後是下降的。</b>當日低點全在 19:35Z 且只比紀要前再低 0.21–0.63pp，並被完全收復。",
+    "mispricing": "<b style='color:#2ecc71'>★這條是本期最大的自我錯價：我把一場盤前就跌完的 AI 去評價，整個歸因給了一個事後的事件。正確的宣稱更強也更可檢驗——紀要重定價的是利率（US5Y +4.6bp 為曲線最大），不是股票。</b>"
+   },
+   {
+    "theme": "鷹派紀要 ⇒ 債券波動應該跳升",
+    "expect": "「2027 要再升息、有人願意更大步」⇒ MOVE 應同步跳升",
+    "actual": "US5Y 4.916%（+4.6bp）／US2Y 4.868%（+2.9bp）／US10Y 5.076%（+2.0bp）／US30Y 5.488%（+1.7bp）都動了，但 <b style='color:#ff6b6b'>MOVE 88.6419（-0.557%，確認為 16:17:15 EST 的收盤後新鮮列；12/29 收盤更正為 89.14）</b>",
+    "mispricing": "<b style='color:#f0b72f'>殖利率「水位」動了、波動率「保險」沒動 ⇒ 市場認為方向確定但路徑不確定性沒增加。可檢驗：若市場是對的，MOVE 在 1/4 政策定價日仍應低於 90；若錯了，MOVE 會補跳。</b>"
+   },
+   {
+    "theme": "資安腿是一次性事件溢價",
+    "expect": "12/29 的事件溢價應在第二日消退",
+    "actual": "CIBR +3.0338%（超額 +3.9384pp）、HACK +3.6992%（+4.6038pp）、SECZ -3.9773%；12/12 具名成分股再度全紅（S +7.7365／RPD +5.0088／NET +4.8976／OKTA +4.7629／TENB +4.6547／QLYS +3.8768／ZS +3.6362／CRWD +3.4090／CHKP +3.2787／FTNT +3.2739／PANW +2.9958／AKAM +2.7213）",
+    "mispricing": "<b style='color:#f0b72f'>溢價未消退反而擴大，且 ETF 層的 65% 跳空遮住了個股層的分裂：</b><b style='color:#2ecc71'>CRWD 99% 在跳空（+3.371／+0.037）、AKAM 跳空為正而盤中為負（+3.139／-0.405）；但 S（+2.980／+4.619）、RPD（+1.933／+3.017）、OKTA、NET 以盤中為主。</b><b style='color:#f0b72f'>⇒ 不能一句「65% 在跳空」帶過；盤中買盤確實存在，只是集中在中小型標的。</b>同日放大器（盤中，非盤前）：Barron's 12/30 15:38Z、Seeking Alpha 12/30 18:49:28Z「Qualys +6% after reported Google breach」、S3 Partners via TradingView 12/30 23:22:50Z「cyber longs up nearly $1B」。<b style='color:#ff6b6b'>★跳空本身仍為「隔夜重定價、成因待查」——reviewer 提議的 Wyoming 緊急狀態其最早印次是 12/28–12/29（BleepingComputer 12/29 16:32:43Z、ABC News 12/29 19:04:43Z），是前一日的事件，不能解釋 12/30 的盤前跳空。</b>"
+   },
+   {
+    "theme": "<b style='color:#ff6b6b'>「地緣升級被庫存壓過」——我的油價宣稱，量級與盤別都錯了</b>",
+    "expect": "原宣稱：WTI -1.51%，地緣升級輸給 EIA 建庫",
+    "actual": "<b style='color:#ff6b6b'>★更正：WTI 12/30 結算 76.36（12/29 收 78.93）＝ -3.2560%，不是 -1.508%。</b>我那個 77.74 是 12/31 的 Globex 盤中價，被我拿去和 12/29 的收盤相比 ＝ 跨盤別比較。<b style='color:#ff6b6b'>而我自己引的 Reuters 19:49:48Z 標題就寫「Oil down 3%」——我引了一個與我數字矛盾的來源卻沒發現。</b><br><b style='color:#2ecc71'>更重要的是結論要改：地緣沒有「輸」，它贏了隔夜——WTI 76.36 → 78.49（12/31 現價）＝ +2.7894%，時間上與 NYT 12/31 00:28:42Z、Guardian 12/31 01:36:00Z 吻合。</b><br>Brent：v8 日線 12/29 C 89.37 → 12/30 C 87.03（-2.619%），但 v7 的 previousClose 回 87.18 ⇒ <b style='color:#ff6b6b'>前月合約轉倉（2 月 Brent 到期）污染 ⇒ 本週任何 Brent 百分比皆不可用，標為未能證實。</b>",
+    "mispricing": "<b style='color:#ff6b6b'>正確敘事：EIA 建庫主導 12/30 盤中（-3.26%），地緣主導隔夜（+2.79%）。現價仍幾乎沒有 Hormuz 斷流的風險溢價——疲乏本身就是最大的錯價。</b>"
+   },
+   {
+    "theme": "<b style='color:#ff6b6b'>「黃金沒漲 ⇒ 加密不是避險買盤」——我的反向檢查方法錯了</b>",
+    "expect": "原宣稱 C7：GLD -0.620% ⇒ 地緣避險解釋被否證",
+    "actual": "<b style='color:#ff6b6b'>★我用現貨盤資料去檢驗一個盤後假說。</b>在與 BTC 漲幅對齊的窗（12-30 20Z → 12-31 02Z）內，黃金其實是<b style='color:#ff6b6b'>漲的</b>：XAU-perp 3,528.07 → 3,541.32 ＝ +0.376%、XAG +0.395%、銅 +0.802% ⇒ <b style='color:#ff6b6b'>「符號」完全沒有否證避險說。</b><br><b style='color:#2ecc71'>真正能否證它的是量級：同窗 BTC +5.53% vs 黃金 +0.376% ＝ 14.7 倍不對稱 ⇒ 黃金不可能是這個定價管道。</b>",
+    "mispricing": "<b style='color:#f0b72f'>更正後的否證反而更乾淨：不是「黃金沒漲」（它漲了），而是「黃金的量級撐不起這個解釋」——這正是我自己鐵則裡的『量級對得上嗎』。我拿錯盤別的資料差點用一個錯的理由得到一個對的結論。</b>"
+   },
+   {
+    "theme": "F&G 跳 +9 ⇒ 恐懼結束",
+    "expect": "單日 10→19 是情緒反轉",
+    "actual": "19 仍在 <b>Extreme Fear</b> 區；<b style='color:#ff6b6b'>且印次 12-31 00:00Z ＝ 在 BTC 漲完之後 ⇒ 它是結果不是原因</b>｜同時 Deribit DVOL：BTC 57.68／ETH 65.38（印次 12-31 02Z）",
+    "mispricing": "<b style='color:#f0b72f'>消退≠反轉；而且這個讀數是「漲完之後」的，不構成關於 12/30 的獨立證據。</b>"
+   },
+   {
+    "theme": "半導體腿已止穩",
+    "expect": "MU 連七跌後 12/29 翻正 ⇒ 記憶體腿落底",
+    "actual": "MU -1.9836%（跳空 +0.5517／盤中 -2.5214）、NVDA -2.4552%、SOXX -1.5360%、SMH -1.5517%、EWY -0.9050%",
+    "mispricing": "<b style='color:#ff6b6b'>12/29 的翻正是單日反彈不是落底；且 1/1 晶片管制法生效與中國 measured retaliation 的印次（21:40Z／23:38:35Z）都在收盤之後 ⇒ 完全沒被 12/30 收盤定價，1/4 才是定價日。</b>"
+   }
+  ],
+  "alert": "<b style='color:#ff6b6b'>★最大 Mispricing（更正版）：殖利率的「水位」被紀要推動了，但波動率的「保險」沒有。</b>　US5Y 4.916%（<b>+4.6bp ＝ 整條曲線最大</b>）＞ US2Y +2.9bp ＞ US10Y +2.0bp ＞ US30Y +1.7bp ＝ 腰部領漲，這正是「2027 要再升息」該有的形狀，所以<b style='color:#2ecc71'>紀要確實有被定價——只是定在利率上，不在股票上。</b>　而 <b>MOVE 88.6419（-0.557%）</b>（已確認為 16:17:15 EST 的收盤後新鮮列，非停滯列）、<b style='color:#f0b72f'>HY OAS 連四個交易日收斂至 3.51、IG 四日釘在 0.96、VIX 在紀要後反而下降 1.4646pp。</b><br><b style='color:#ff6b6b'>★而我原本掛在這個分裂上的那句因果（「鷹派紀要砸了股票」）已被獨立 reviewer 用「紀要前一分鐘的指數水位」整條打掉，我也自行複核確認：</b>SPY 紀要前 -1.0279% → 收盤 -0.9046%、QQQ -1.0027% → -0.7544% ⇒ <b style='color:#ff6b6b'>兩者都收在紀要前水位之上。</b><br><b style='color:#2ecc71'>兩種解釋互斥且都可檢驗：</b>（a）股票的跌與紀要無關（AI 去評價），紀要只動利率 ⇒ 預期 1/4 的主導變數是晶片管制法與中國回應，而非 Fed；（b）紀要的股票衝擊只是被日內買盤吸收、將在 1/4 兌現 ⇒ 預期 1/4 開盤 VIX ≥20 且 MOVE 補跳過 90。<b style='color:#ff6b6b'>★caveat：FRED 的 HY/IG 是 T+1，最新一筆是 12/29，完全不含 12/30 ⇒ 「信用沒動」這句本期只能用同日的 HYG -0.2622%／JNK -0.2847% 當『補強』而非『替代』</b>（它們是價格不是利差、且含存續期，同日 TLT -0.3524%；兩者僅跌 SPY 跌幅的 29%／31%、IWM 跌幅的 17%／18%）。"
+ },
+ "s4_matrix": {
+  "rows": [
+   {
+    "rank": "1",
+    "asset": "ETH（幣安永續 24h）",
+    "chg": "+6.582%",
+    "st": "1d/4h/1h 全中性（ATR 1d 93.01）",
+    "driver": "盤後協議層消息外溢（Waystone 抗量子升級 rough consensus，CoinDesk 12/30 21:43:03Z）＋高 beta 跟隨；<b style='color:#ff6b6b'>但催化本體是 Bitcoin-specific，ETH 卻跑贏 BTC（ETH/BTC +1.113%）⇒ ETH 自身催化待查</b>｜籌碼依我上期自訂的作廢規則：窗起分位 15.2＜30 ⇒ <b style='color:#ff6b6b'>起點效應、無資訊</b>"
+   },
+   {
+    "rank": "2",
+    "asset": "BTC（幣安永續 24h）",
+    "chg": "+5.591%",
+    "st": "1d/4h/1h 全中性（ATR 1d 2,396.59）",
+    "driver": "<b style='color:#2ecc71'>已查證：</b>Waystone 抗量子升級提案取得 rough consensus（CoinDesk 12/30 21:43:03Z）→ Bloomberg 12/31 00:57Z「Bitcoin Reclaims $50,000 on Signs of Consensus on New Security」、Bitcoin Magazine 12/30 22:36:25Z「Sudden Late-Day Rally」｜<b style='color:#2ecc71'>時間軸鐵證：紀要那一小時（19Z）只 +0.18%，漲幅集中在 21Z 之後（+1.22/+1.59/+0.71/+2.09%）＝ 美股收盤後</b>"
+   },
+   {
+    "rank": "3",
+    "asset": "MSTR（幣安鏡像 24h）",
+    "chg": "+5.005%",
+    "st": "1d/4h/1h 全中性（ATR 1d 4.96）",
+    "driver": "BTC 代理（美股 12/30 正規收盤僅 -0.3035%，盤後鏡像才拉到 66.30）｜<b style='color:#f0b72f'>跳空/盤中：開 64.28（跳空 +2.667%）→ 收 62.42（盤中 -2.894%）⇒ 正規時段是「高開低走」，與盤後鏡像方向相反</b>"
+   },
+   {
+    "rank": "4",
+    "asset": "資安 ETF HACK",
+    "chg": "+3.6992%",
+    "st": "（非追蹤庫標的，未自算 ST）",
+    "driver": "<b style='color:#2ecc71'>已查證：</b>資安腿事件溢價第二日；12/12 具名成分股全紅（見 6-E）｜超額 +4.6038pp vs SPY"
+   },
+   {
+    "rank": "5",
+    "asset": "資安 ETF CIBR",
+    "chg": "+3.0338%",
+    "st": "（非追蹤庫標的，未自算 ST）",
+    "driver": "<b style='color:#2ecc71'>已查證：</b>同上；<b style='color:#2ecc71'>超額 +3.9384pp ⇒ 通過上期事前門檻 ≥+2.00pp</b>｜跳空 +1.9562%／盤中 +1.0569%（65%:35%）"
+   },
+   {
+    "rank": "6",
+    "asset": "PLTR",
+    "chg": "+2.1052%",
+    "st": "（Yahoo 當盤）",
+    "driver": "<b style='color:#ff6b6b'>驅動待查</b>——全市場普跌中逆勢上漲 2.11%，未查到一手催化（Google News RSS／Yahoo search 皆未取得當日具名新聞）；可能與資安/政府 AI 預算主題同源但<b style='color:#ff6b6b'>未經證實，不作因果</b>"
+   },
+   {
+    "rank": "7",
+    "asset": "銅 HG=F（★COMEX 12/30 結算）",
+    "chg": "+1.0134%",
+    "st": "（未自算 ST）",
+    "driver": "<b style='color:#ff6b6b'>★口徑更正（我自己的 commodity_venue 鐵則）：原本用的 +1.340% 是幣安永續 24h，被隔夜污染；COMEX 當盤為 +1.0134%（5.378→5.4325）。</b><b style='color:#f0b72f'>工業買盤成立；但配對量仍打臉傳導：SI=F -2.0884% 輸 GC=F -0.8585% 達 1.2299pp。</b>",
+    "leg_tag": "工業"
+   },
+   {
+    "rank": "8",
+    "asset": "TSLA",
+    "chg": "+0.8588%",
+    "st": "（Yahoo 當盤）",
+    "driver": "<b style='color:#ff6b6b'>驅動待查</b>——未查到 12/30 當日具名催化"
+   },
+   {
+    "rank": "9",
+    "asset": "MSFT",
+    "chg": "+0.0715%",
+    "st": "（Yahoo 當盤）",
+    "driver": "大型科技中唯一收紅，幅度在雜訊內（+0.07%）⇒ 不給理由"
+   },
+   {
+    "rank": "10",
+    "asset": "XPT 鉑金（24h）",
+    "chg": "-0.116%",
+    "st": "（未自算 ST）",
+    "driver": "<b style='color:#ff6b6b'>驅動待查</b>；幅度在雜訊內",
+    "leg_tag": "貴金屬·未定性"
+   },
+   {
+    "rank": "11",
+    "asset": "REMX 稀土 ETF",
+    "chg": "-0.2112%",
+    "st": "（未自算 ST）",
+    "driver": "中國擴大禁稀土仍停在 reportedly（Yahoo 12/28 17:08:11Z）未成公告｜<b style='color:#f0b72f'>配對量：MP -1.6834% ⇒ ETF 與龍頭同向但量級差 8 倍 ⇒ 仍是個股故事非板塊輪動</b>"
+   },
+   {
+    "rank": "12",
+    "asset": "MSTR（美股正規收盤）",
+    "chg": "-0.3035%",
+    "st": "1d/4h/1h 全中性",
+    "driver": "見第 3 列（高開低走）"
+   },
+   {
+    "rank": "13",
+    "asset": "TSM ADR",
+    "chg": "-0.3532%",
+    "st": "（Yahoo 當盤）",
+    "driver": "半導體腿中跌最少；1/1 晶片管制法生效尚未定價"
+   },
+   {
+    "rank": "14",
+    "asset": "XAU 黃金（24h）",
+    "chg": "-0.473%",
+    "st": "1d/4h/1h 全中性（ATR 1d 83.67）",
+    "driver": "<b style='color:#2ecc71'>已查證且有一手機制：</b>Reuters 12/30 20:03:46Z「Gold wallows at five-week low on Fed's hawkish tilt, dollar strength」。<b style='color:#2ecc71'>GC=F 收 3,533.60 ＝ -0.8585%，確為 5.7 週新低（上一次更低的收盤是 2026-11-20 的 3,515.40，我已獨立核對）。</b><b style='color:#ff6b6b'>★DXY 更正後支持這條：12/30 收 106.98 vs 12/29 106.81 ＝ +0.159%（我原本的 -0.0093% 是 12/31 漂移，會錯誤地否證 Reuters 的機制）。</b>",
+    "leg_tag": "貨幣"
+   },
+   {
+    "rank": "15",
+    "asset": "GLD 黃金 ETF",
+    "chg": "-0.6199%",
+    "st": "（見 XAU）",
+    "driver": "同上｜<b style='color:#ff6b6b'>★更正：這條原本被我當成「加密避險說」的反證，但方法錯了——在與 BTC 漲幅對齊的盤後窗內黃金其實是漲的（XAU-perp +0.376%）。真正的否證是量級（BTC +5.53% vs 金 +0.376% ＝ 14.7 倍），不是符號。</b>",
+    "leg_tag": "貨幣"
+   },
+   {
+    "rank": "16",
+    "asset": "QQQ",
+    "chg": "-0.7544%",
+    "st": "（未自算 ST）",
+    "driver": "鷹派紀要殺高估值；跌幅小於 SPY ⇒ 本期不是純估值殺"
+   },
+   {
+    "rank": "17",
+    "asset": "AMZN",
+    "chg": "-0.7847%",
+    "st": "（Yahoo 當盤）",
+    "driver": "大型科技普跌"
+   },
+   {
+    "rank": "18",
+    "asset": "AMD",
+    "chg": "-0.8177%",
+    "st": "（Yahoo 當盤）",
+    "driver": "半導體腿；跌幅小於 NVDA/MU"
+   },
+   {
+    "rank": "19",
+    "asset": "SPY",
+    "chg": "-0.9046%",
+    "st": "（未自算 ST）",
+    "driver": "<b style='color:#ff6b6b'>★更正：不可歸因於紀要。</b>紀要前（18:55Z）已 -1.0279%，收盤 -0.9046% ⇒ 紀要之後回升 +0.1246pp。<b style='color:#2ecc71'>真正的驅動是全日型 AI/半導體去評價（Reuters 12/31 00:03:00Z「Stocks drop as AI uncertainty mounts」）。</b>跳空 +0.0204%／盤中 -0.9247%。"
+   },
+   {
+    "rank": "20",
+    "asset": "EWY 南韓",
+    "chg": "-0.9050%",
+    "st": "（未自算 ST）",
+    "driver": "記憶體腿連動；1/1 晶片管制法生效前的部位調整（<b style='color:#ff6b6b'>推測，未證實</b>）"
+   },
+   {
+    "rank": "21",
+    "asset": "RSP 等權 S&P",
+    "chg": "-0.9200%",
+    "st": "（未自算 ST）",
+    "driver": "<b style='color:#f0b72f'>配對量：只輸市值權 SPY 0.0154pp ⇒ 本期不是廣度單獨惡化，是全面下跌</b>"
+   },
+   {
+    "rank": "22",
+    "asset": ".SPX",
+    "chg": "-0.838%",
+    "st": "（未自算 ST）",
+    "driver": "死亡交叉第二日，MA50 7,386.6828 ＜ MA200 7,402.0292 ⇒ 缺口 -15.3464（T-1 -5.0003，擴大 3.069 倍）"
+   },
+   {
+    "rank": "23",
+    "asset": "^IXIC",
+    "chg": "-0.8282%",
+    "st": "（未自算 ST）",
+    "driver": "<b style='color:#ff6b6b'>★reviewer 補上的第三條腿：MA50 24,766.858 ＜ MA200 25,359.610，缺口由 -546.95 擴大到 -592.75，且收盤 24,729.82 已跌破 MA50。</b>｜另：死亡交叉敘事在 12/30 盤前就已公開（24/7 Wall St 12/30 12:03:00Z「The S&P 500 and the Dow Just Flashed Death Crosses on the Same Day」）⇒ 不是事後解讀。"
+   },
+   {
+    "rank": "24",
+    "asset": "^TWII 台股",
+    "chg": "-0.9333%",
+    "st": "（未自算 ST）",
+    "driver": "跟隨半導體腿"
+   },
+   {
+    "rank": "25",
+    "asset": "^DJI",
+    "chg": "-0.9779%",
+    "st": "（未自算 ST）",
+    "driver": "<b style='color:#f0b72f'>死亡交叉缺口 -24.2346 → -79.3855（擴大 3.276 倍），距上期門檻 -100 剩 20.61 點</b>"
+   },
+   {
+    "rank": "26",
+    "asset": "AVGO",
+    "chg": "-1.0779%",
+    "st": "（Yahoo 當盤）",
+    "driver": "半導體腿｜<b style='color:#f0b72f'>注意 12/31 是 AVGO 的股息「發放日」$2.67（非除息日）⇒ 不影響 12/30 價格</b>"
+   },
+   {
+    "rank": "27",
+    "asset": "GOOGL",
+    "chg": "-1.2257%",
+    "st": "（Yahoo 當盤）",
+    "driver": "上期 Gemini 事件的另一端；本期與資安腿反向（資安 +3%、GOOGL -1.23%）⇒ <b style='color:#f0b72f'>配對量支持「資安是受益方、Google 是受害方」的分化讀法</b>"
+   },
+   {
+    "rank": "28",
+    "asset": "SOXX 費半 ETF",
+    "chg": "-1.5360%",
+    "st": "1d 中性（ATR 4.91）/ 4h 中性（ATR 4.30）/ 1h 中性（ATR 2.25）",
+    "driver": "跳空 +0.6644%／盤中 -2.1859% ⇒ 跌幅全在盤中，但<b style='color:#ff6b6b'>紀要前（18:55Z）已 -1.5932%、收盤 -1.5360% ⇒ 紀要之後反而回升 0.0581pp ⇒ 不可歸因於紀要，是全日流失。</b>量能 16,737,339。<b style='color:#ff6b6b'>MA50 144.8260 ＜ MA200 163.8234，缺口 -18.9974（★更正：我原本的 -18.28 是 12/29 的值被標成 12/30——規則㉒第二次踩到，已用 v7 的 12/30 收盤補齊）。</b>"
+   },
+   {
+    "rank": "29",
+    "asset": "SMH 半導體 ETF",
+    "chg": "-1.5517%",
+    "st": "（未自算 ST）",
+    "driver": "同上腿"
+   },
+   {
+    "rank": "30",
+    "asset": "IWM 羅素2000",
+    "chg": "-1.5492%",
+    "st": "（未自算 ST）",
+    "driver": "<b style='color:#ff6b6b'>本期跌最多的大類 ⇒ 真正的分化在「規模」（小型股）而非「權重法」</b>"
+   },
+   {
+    "rank": "31",
+    "asset": "BMNR",
+    "chg": "-1.5686%",
+    "st": "（未自算 ST）",
+    "driver": "加密代理股卻逆 BTC 下跌（BTC 盤後才漲，BMNR 收盤在漲之前）⇒ 時間差非背離"
+   },
+   {
+    "rank": "32",
+    "asset": "INTC",
+    "chg": "-1.6174%",
+    "st": "（Yahoo 當盤）",
+    "driver": "半導體腿"
+   },
+   {
+    "rank": "33",
+    "asset": "QCOM",
+    "chg": "-1.6556%",
+    "st": "（Yahoo 當盤）",
+    "driver": "半導體腿"
+   },
+   {
+    "rank": "34",
+    "asset": "MP 稀土",
+    "chg": "-1.6834%",
+    "st": "（未自算 ST）",
+    "driver": "見 REMX 列"
+   },
+   {
+    "rank": "35",
+    "asset": "XAG 白銀（24h）",
+    "chg": "-2.0884%（SI=F，COMEX 當盤）",
+    "st": "1d/4h/1h 全中性（ATR 1d 2.54）",
+    "driver": "<b style='color:#ff6b6b'>連續第四期無法定性（但口徑已修正為 COMEX）：</b>HG=F +1.0134%（工業買盤成立）而 SI=F -2.0884%、輸 GC=F 1.2299pp ⇒ 工業腿否證；跟金方向對但量級錯 2.43 倍 ⇒ 貨幣腿不完整。<b style='color:#f0b72f'>★但須加一條 scope：在盤後對齊窗內白銀其實有回應（+0.395%，與金 +0.376% 同量級）⇒「沒回應銅的買盤」只適用於 12/30 現貨盤，不適用於隔夜。</b>",
+    "leg_tag": "待定性"
+   },
+   {
+    "rank": "36",
+    "asset": "SLV 白銀 ETF",
+    "chg": "-1.7800%",
+    "st": "（見 XAG）",
+    "driver": "同上｜輸 GLD 1.1601pp（ETF 口徑）／輸 GC=F 1.2299pp（期貨口徑）",
+    "leg_tag": "待定性"
+   },
+   {
+    "rank": "37",
+    "asset": "MU 美光",
+    "chg": "-1.9836%",
+    "st": "（Yahoo 當盤）",
+    "driver": "12/29 連七跌後首度翻正，12/30 又跌 ⇒ <b style='color:#ff6b6b'>上期「落底」的讀法被否證，是單日反彈</b>"
+   },
+   {
+    "rank": "38",
+    "asset": "SPCX（幣安永續 24h）",
+    "chg": "-2.162%",
+    "st": "（未自算 ST）",
+    "driver": "<b style='color:#ff6b6b'>驅動待查</b>"
+   },
+   {
+    "rank": "39",
+    "asset": "META",
+    "chg": "-2.3377%",
+    "st": "（Yahoo 當盤）",
+    "driver": "大型科技跌幅第二｜<b style='color:#ff6b6b'>驅動待查</b>（未查到具名催化）"
+   },
+   {
+    "rank": "40",
+    "asset": "NVDA 輝達",
+    "chg": "-2.4552%",
+    "st": "（Yahoo 當盤）",
+    "driver": "<b style='color:#2ecc71'>已查證且時間軸相符：</b>全日型 AI 競爭疑慮（BigGo 12/30 21:55Z「Nvidia Drops 2.5% as AI Chip Competition Fears Spread」）；跳空 +0.1998%／盤中 -2.6498% ⇒ 開盤打平、全日流失。<b style='color:#ff6b6b'>1/1 晶片管制法（CBS 21:40:00Z）與中國 measured retaliation（Bloomberg 23:38:35Z）印次都在收盤後 ⇒ 是 1/4 的風險、不是 12/30 的原因。</b>"
+   },
+   {
+    "rank": "41",
+    "asset": "SECZ 資安反向",
+    "chg": "-3.9773%",
+    "st": "（未自算 ST）",
+    "driver": "資安腿的配對量（反向 ETF，與 CIBR/HACK 互為鏡像）"
+   },
+   {
+    "rank": "42",
+    "asset": "CRWV CoreWeave",
+    "chg": "-4.6759%",
+    "st": "（未自算 ST）",
+    "driver": "<b style='color:#ff6b6b'>AI 基建信用個股本期跌最深（跳空 +0.3011／盤中 -4.9620 ⇒ 100% 在盤中）</b>｜信用面未背書：HY OAS 連四個交易日收斂、IG 四日不動（T+1，不含 12/30）；同日代理 HYG -0.2622%／JNK -0.2847%"
+   },
+   {
+    "rank": "43",
+    "asset": "WTI 原油（★12/30 結算）",
+    "chg": "-3.2560%",
+    "st": "（未自算 ST）",
+    "driver": "<b style='color:#ff6b6b'>★最大的一條更正：我原本寫 -1.508%，那是拿 12/31 的 Globex 盤中價（77.74）去比 12/29 的收盤。真值 ＝ 12/29 收 78.93 → 12/30 結算 76.36 ＝ -3.2560%。</b><b style='color:#2ecc71'>機制已查證：EIA 原油庫存 +5M 桶（週結 12/25，印次 12/30 15:30:36Z，TradingView／Seeking Alpha 同分鐘）、WSJ 16:11Z「Large Weekly Increase」、Reuters 19:49:48Z「Oil down 3% as US inventories rise」。</b><b style='color:#f0b72f'>組成（reviewer 補）：Cushing -0.039M（前期 +1.218M，Newsquawk 15:50Z）、煉廠開工 -225,000 b/d（Oil & Gas Journal 19:32:34Z）；另有具名異見 Alhajji Substack 12/30 23:42:18Z「A 5-Million-Barrel Head Fake」。</b>",
+    "leg_tag": "商品·供需主導"
+   },
+   {
+    "rank": "44",
+    "asset": "WTI 原油（12/31 隔夜至今）",
+    "chg": "+2.7894%（76.36 → 78.49）",
+    "st": "（未自算 ST）",
+    "driver": "<b style='color:#2ecc71'>★結論更正：地緣沒有「輸」，它贏了隔夜。</b>時間上吻合 NYT 12/31 00:28:42Z「Trump Weighing New Round of Major Strikes Against Iran」、Guardian 12/31 01:36:00Z「Houthis claim attacks on Saudi ports, airport and power station」。<b style='color:#2ecc71'>正確敘事 ＝「EIA 主導 12/30 盤中、地緣主導隔夜」，而不是「地緣被壓過」。</b>",
+    "leg_tag": "商品·地緣"
+   }
+  ]
+ },
+ "s5_risk": {
+  "risks": [
+   {
+    "risk": "<b style='color:#ff6b6b'>2027/1/1（五）兩件政策硬生效，而 1/1–1/3 美股不開市 ⇒ 真正定價日 ＝ 1/4（一）</b>",
+    "prob": "確定（已立法／已公告）",
+    "impact": "<b style='color:#ff6b6b'>晶片出口管制法（川普 12/27 不簽署、讓其自動生效；CBS 12/30 21:40:00Z）＋ 五角大廈中國磁鐵禁令。</b>中國已表態：Bloomberg 12/30 23:38:35Z「China Set to Start With Measured Retaliation Over US Chip Curbs」<b style='color:#f0b72f'>——「measured」是關鍵字，不是全面報復；但 12/30 收盤完全沒定價這兩件事（兩則印次都在收盤後）。</b><b style='color:#ff6b6b'>跨 3 個日曆日的無交易窗 ＝ 所有消息會壓縮到 1/4 開盤一次反映。</b>",
+    "assets": "SOXX / SMH / NVDA / MU / AVGO / QCOM / EWY / TSM / ^TWII / REMX / MP",
+    "severity": 5
+   },
+   {
+    "risk": "<b style='color:#ff6b6b'>殖利率水位動了、債券波動沒動；而股票的跌根本不是紀要造成的</b>",
+    "prob": "高（已發生，尚未解決）",
+    "impact": "<b style='color:#2ecc71'>紀要確實重定價了利率：US5Y 4.916%（+4.6bp ＝ 曲線最大）＞ 2Y +2.9 ＞ 10Y +2.0 ＞ 30Y +1.7bp ＝ 腰部領漲 ＝「2027 再升息」。</b><b style='color:#ff6b6b'>但它沒重定價股票：SPY 紀要前 -1.0279% → 收盤 -0.9046%、QQQ -1.0027% → -0.7544%、VIX +9.7749% → +8.1672%（我自行用 5m 複核）。</b><b style='color:#f0b72f'>也沒重定價波動保險與信用：MOVE 88.6419（-0.557%，16:17:15 EST 新鮮列）、HY OAS 連四個交易日收斂至 3.51、IG 四日釘在 0.96。</b><b style='color:#ff6b6b'>★caveat：FRED T+1，最新 12/29 不含紀要反應；同日只能用 HYG -0.2622%／JNK -0.2847% 補強（價格非利差、含存續期，TLT 同日 -0.3524%）。</b>",
+    "assets": "全市場（US5Y/MOVE/VIX/HY/IG）",
+    "severity": 4
+   },
+   {
+    "risk": "<b style='color:#ff6b6b'>地緣升級已被市場「定價疲乏」——這本身是最大的錯價</b>",
+    "prob": "中高（多源實質升級已發生）",
+    "impact": "<b style='color:#ff6b6b'>已查證的升級清單：</b>NYT 12/31 00:28:42Z「Trump Weighing New Round of Major Strikes Against Iran」｜Haaretz 12/30 21:14:00Z「Israel on high alert…possible renewed U.S. offensive in Iran」｜JPost 12/30 19:10:53Z「Trump convenes high-level meeting on Iran」｜Guardian 12/31 01:36:00Z「Houthis claim attacks on Saudi ports, airport and power station」｜Gulf News 12/30 14:16:04Z「another tanker is struck in Strait of Hormuz」。<b style='color:#2ecc71'>★結論已更正：12/30 盤中是 EIA 建庫主導（WTI -3.2560% 至 76.36），但隔夜是地緣主導（76.36 → 78.49 ＝ +2.7894%）⇒ 不是「地緣被壓過」，是兩者分盤別各自主導。</b><b style='color:#ff6b6b'>風險仍在：$78.49 相對於「Hormuz 可能斷流 ＋ 美國可能對伊朗動武」這個組合，風險溢價依然極薄。</b>",
+    "assets": "WTI / Brent / XAU / 航運 / 通膨預期",
+    "severity": 4
+   },
+   {
+    "risk": "<b style='color:#ff6b6b'>日本長債：JP30Y 連續第二日為 G4 長端最大單日變動（+5.6bp → 4.138%）；JP10Y 距 3.00% 門檻 20.9bp</b>",
+    "prob": "中（結構性累積中）",
+    "impact": "<b style='color:#f0b72f'>carry trade 平倉是「跨資產同步暴動」最常見的隱形觸發。</b>USDJPY 162.356（-0.0136%）尚未反映。<b style='color:#ff6b6b'>門檻事件 ＝ JP10Y 破 3.00%（30 年新高）⇒ 日資回流、全球流動性收緊、無息貴金屬與高估值腿同壓。</b>本期已可取得源（CNBC JP10Y-JP／JP30Y-JP，連續第二期），不再是盲區。",
+    "assets": "全球風險資產 / USDJPY / 貴金屬 / 加密",
+    "severity": 3
+   },
+   {
+    "risk": "<b style='color:#ff6b6b'>加密的驅動是協議層治理消息，而「rough consensus」不是「已部署」</b>",
+    "prob": "高（已是本期唯一成立的加密催化）",
+    "impact": "<b style='color:#f0b72f'>CoinDesk 12/30 21:43:03Z 的原文是「'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal」——</b>是「in sight（在望）」＋「proposal（提案）」＋「initial（初版更新）」，離實際軟/硬分叉部署還很遠。<b style='color:#ff6b6b'>⇒ +5.6% 定價的是治理不確定性下降，不是升級完成；任何共識破裂的消息都可以完整退回。</b>可檢驗：BTC 若跌破 49,075.86（本期寬帶下緣）即為退回。",
+    "assets": "BTC / ETH / MSTR / IBIT / ETHA / BMNR",
+    "severity": 3
+   },
+   {
+    "risk": "<b style='color:#f0b72f'>資安腿已連兩日超額，組成卻從盤中轉為跳空 ⇒ 第二日起不可歸因於盤中資訊</b>",
+    "prob": "中",
+    "impact": "12/29 ＝ 盤中為主（可歸因於 SEC 揭露 09:39 ET）；12/30 ＝ 65% 跳空／35% 盤中。<b style='color:#f0b72f'>盤前跳空那一半沒有對應的盤中一手資訊 ⇒ 只能寫「隔夜重定價」，不可寫「市場在盤中消化了 X」。</b>放大器：Bill Ackman「DEFCON 1」（上期查證，最早 Moneycontrol 12/30 06:29:23Z）點名 CRWD/PANW/OKTA。",
+    "assets": "CIBR / HACK / SECZ / CRWD / PANW / OKTA / S / NET / ZS / FTNT",
+    "severity": 2
+   },
+   {
+    "risk": "<b style='color:#ff6b6b'>機率市場只剩 Kalshi 一源（Polymarket 連續第十四期 http=000、CME FedWatch 不可達）</b>",
+    "prob": "—（結構性）",
+    "impact": "<b style='color:#2ecc71'>本期 Kalshi 的分頁缺陷已修復（8 頁 / 7,696 筆、最舊日首筆 00:03:45Z）⇒ 資料品質改善；</b><b style='color:#ff6b6b'>但單一來源仍無法交叉驗證，而 12/29 法院裁定直接點名 Kalshi ⇒ 來源連續性本身是風險。</b>",
+    "assets": "所有政策機率判讀",
+    "severity": 2
+   },
+   {
+    "risk": "白銀連續第四期無法定性（工業腿與貨幣腿同時解釋不了）",
+    "prob": "—（方法論風險）",
+    "impact": "<b style='color:#f0b72f'>銅 +1.340% 成立但白銀零回應（SLV -1.7800% 輸 GLD 1.1601pp、XAG -1.720%）⇒ 工業腿否證；</b>跟金方向對但量級錯 3 倍 ⇒ 貨幣腿不完整。<b style='color:#ff6b6b'>實體證據完全空白（LBMA/EFP/租賃利率無免費即時源——已試 LBMA 官網、FRED、Yahoo 皆無序列）⇒ 依規則㉕只能寫「本期未取得」。</b>",
+    "assets": "XAG / SLV",
+    "severity": 2
+   },
+   {
+    "risk": "<b style='color:#ff6b6b'>我自己的方法風險：視窗長度由 API 預設值決定，而視窗長度會翻轉我自己的作廢規則</b>",
+    "prob": "已發生（本期）",
+    "impact": "<b style='color:#ff6b6b'>我宣稱「openInterestHist 本期只回 30 根」——實測帶 limit=500 回 500 根（12-10 07Z..12-31 02Z）；我只是沒帶 limit、吃了預設 30。</b><b style='color:#ff6b6b'>後果：改用宣稱原本寫的 40 根後，BTC 窗起分位 81.4 → 63.4、ETH 15.2 → 57.7，兩者都落回我自訂的 30–70 合格帶內 ⇒ 我上期寫下的「起點效應作廢」規則，本期是被我選錯的視窗長度觸發的。</b><b style='color:#2ecc71'>已寫死規則㉘：任何「某 endpoint 只回 N 筆」的宣稱必須先顯式帶 limit 測過上限；視窗長度必須事前宣告並附理由。</b>",
+    "assets": "所有籌碼型宣稱（BTC/ETH OI × taker）",
+    "severity": 3
+   }
+  ],
+  "setups": [
+   {
+    "asset": "BTC",
+    "price": "50,849.30",
+    "pattern": "<b style='color:#2ecc71'>三外部（bull）</b>",
+    "basis": "patterns 日線末根；前一根為收盤光頭光腳(bull)＋長線(bull)＋吞沒(bull) ⇒ 連兩根多方型態"
+   },
+   {
+    "asset": "ETH",
+    "price": "1,641.23",
+    "pattern": "<b style='color:#2ecc71'>捉腰帶（bull）＋三外部（bull）</b>",
+    "basis": "radar 日線型態；站上 VA 上緣 1,615.98（radar 口徑）"
+   },
+   {
+    "asset": "MSTR-perp",
+    "price": "66.30",
+    "pattern": "<b style='color:#ff6b6b'>Hikkake 陷阱（bear）</b>",
+    "basis": "patterns 日線末根；前一根為跳空三法(bear)＋鑷頂(bear) ⇒ 連兩根空方型態，與價格 +5% 相反"
+   },
+   {
+    "asset": "SOXX",
+    "price": "137.82",
+    "pattern": "<b style='color:#2ecc71'>Hikkake 陷阱（bull）</b>",
+    "basis": "patterns（Yahoo 日線 ＋ 依規則㉒以 v7 補上缺失的 12/30 列：O140.90/H141.27/L136.73/C137.82）"
+   },
+   {
+    "asset": "XAU",
+    "price": "3,540.66",
+    "pattern": "無明顯型態",
+    "basis": "patterns 日線末根與前一根皆無訊號；再前一根為收盤光頭光腳(bear)＋長線(bear)"
+   },
+   {
+    "asset": "XAG",
+    "price": "40.5700",
+    "pattern": "<b style='color:#2ecc71'>母子（bull）</b>",
+    "basis": "patterns 日線末根；radar 另報錘子線(bull)＋母子(bull) 且判在籌碼區低檔"
+   },
+   {
+    "asset": "XPD 鈀金",
+    "price": "908.7300",
+    "pattern": "未取得（無 patterns 執行）",
+    "basis": "<b style='color:#f0b72f'>誠實標註：本期未對 XPD 跑 patterns（非 3.8 五標的），不假裝有型態判讀</b>"
+   },
+   {
+    "asset": "XPT 鉑金",
+    "price": "1,390.6100",
+    "pattern": "未取得（無 patterns 執行）",
+    "basis": "<b style='color:#f0b72f'>同上</b>"
+   },
+   {
+    "asset": "SPY",
+    "price": "729.61",
+    "pattern": "跳空 +0.0203% / 盤中 -0.9247%",
+    "basis": "幾乎全部跌幅在盤中、在 19:00Z 紀要之後 ⇒ 可歸因"
+   },
+   {
+    "asset": "CIBR",
+    "price": "124.30",
+    "pattern": "跳空 +1.9562% / 盤中 +1.0569%",
+    "basis": "<b style='color:#f0b72f'>65% 跳空、35% 盤中 ⇒ 與 12/29 相反</b>"
+   },
+   {
+    "asset": "MSTR（美股）",
+    "price": "62.42",
+    "pattern": "跳空 +2.6673% / 盤中 -2.8938%",
+    "basis": "<b style='color:#f0b72f'>高開低走；正規時段與盤後鏡像方向相反</b>"
+   },
+   {
+    "asset": "NVDA",
+    "price": "136.67",
+    "pattern": "跳空 +0.1998% / 盤中 -2.6498%",
+    "basis": "跌幅全在盤中"
+   },
+   {
+    "asset": "MU",
+    "price": "698.22",
+    "pattern": "跳空 +0.5518% / 盤中 -2.5227%",
+    "basis": "跌幅全在盤中"
+   },
+   {
+    "asset": "S（SentinelOne）",
+    "price": "39.41",
+    "pattern": "跳空 +2.9798% / 盤中 +4.6190%",
+    "basis": "<b style='color:#2ecc71'>資安腿漲最多者，約 61% 在盤中 ⇒ 個股層仍有盤中資訊</b>"
+   },
+   {
+    "asset": "VIX",
+    "price": "16.82",
+    "pattern": "<b style='color:#f0b72f'>+8.1672%，期限結構仍正價差</b>",
+    "basis": "VIX9D 14.80 ＜ VIX 16.82 ＜ VIX3M 19.12 ⇒ 無逆價差 ＝ 非恐慌"
+   },
+   {
+    "asset": "MOVE",
+    "price": "88.6419",
+    "pattern": "<b style='color:#ff6b6b'>-0.5568%（收盤後新鮮列）</b>",
+    "basis": "印次 12-30 16:17:15 EST ⇒ 本期可裁決，非停滯列"
+   },
+   {
+    "asset": "BTC DVOL",
+    "price": "57.68",
+    "pattern": "<b style='color:#f0b72f'>漲勢中先升後崩：60.05@21Z → 61.11@23Z → 58.11@01Z → 57.68@02Z</b>",
+    "basis": "<b style='color:#ff6b6b'>★更正：原本只寫「五日分位 0.0」是個幾乎沒資訊的統計——五日視窗的最高點 65.65@12-28 10Z 正是上期banked 的那次壓力，所以分位只是在說「比上次恐慌低」。</b><b style='color:#2ecc71'>改報水位與方向：首腿（21Z–23Z）DVOL 其實上升 +1.06 點，之後才被壓掉 3.43 點 ⇒ 不是單純的 vol-crush。</b>"
+   },
+   {
+    "asset": "ETH DVOL",
+    "price": "65.38",
+    "pattern": "66.85@21Z → 67.94@23Z → 65.38@02Z（同 BTC：先升後崩）",
+    "basis": "<b style='color:#2ecc71'>★連續十一期盲區已清除（Deribit get_volatility_index_data，145 根 hourly）；分位統計同樣作廢，改報水位與方向</b>"
+   },
+   {
+    "asset": "HY OAS",
+    "price": "3.51%",
+    "pattern": "連續第四個交易日收斂（★更正：原寫第五日為 off-by-one）",
+    "basis": "12/23 3.55 → 12/24 3.53 → 12/28 3.52 → 12/29 3.51；12/21 3.57 → 12/22 3.58 其實是走闊（FRED，T+1）"
+   },
+   {
+    "asset": "IG OAS",
+    "price": "0.96%",
+    "pattern": "近四個交易日不動",
+    "basis": "12/18–12/29：0.97/0.96/0.97/0.96/0.96/0.96/0.96 ⇒ HY 動 IG 不動 ＝ 壓力仍局部"
+   },
+   {
+    "asset": "WTI",
+    "price": "76.36（12/30 結算）／78.49（12/31 現價）",
+    "pattern": "<b style='color:#f0b72f'>12/30 -3.2560%（EIA 建庫）→ 隔夜 +2.7894%（地緣）</b>",
+    "basis": "<b style='color:#ff6b6b'>★更正：原寫 -1.508% 係拿 12/31 Globex 價比 12/29 收盤 ＝ 跨盤別比較</b>"
+   },
+   {
+    "asset": "銅 HG=F（COMEX）",
+    "price": "5.4325",
+    "pattern": "+1.0134%（當盤）",
+    "basis": "<b style='color:#ff6b6b'>★口徑更正：原 +1.340% 為幣安永續 24h；依自訂 commodity_venue 鐵則改用 COMEX</b>"
+   },
+   {
+    "asset": "F&G",
+    "price": "19",
+    "pattern": "Extreme Fear（四日 13→12→10→19）",
+    "basis": "<b style='color:#ff6b6b'>★caveat：印次 12-31 00:00Z ＝ 在 BTC 漲完之後 ⇒ 是結果不是原因，不構成關於 12/30 的獨立證據</b>"
+   },
+   {
+    "asset": "GC=F 黃金期貨",
+    "price": "3,533.60",
+    "pattern": "<b style='color:#ff6b6b'>-0.8585%，5.7 週新低</b>",
+    "basis": "上一次更低的收盤是 2026-11-20 的 3,515.40（我已獨立核對）；機制 Reuters 12/30 20:03:46Z「Fed's hawkish tilt, dollar strength」"
+   },
+   {
+    "asset": "SI=F 白銀期貨",
+    "price": "40.2740",
+    "pattern": "-2.0884%（輸 GC=F 1.2299pp）",
+    "basis": "<b style='color:#f0b72f'>依 commodity_venue 鐵則改用 COMEX；但盤後對齊窗內白銀其實 +0.395%、與金 +0.376% 同量級 ⇒ 「沒回應」只適用現貨盤</b>"
+   },
+   {
+    "asset": "US5Y",
+    "price": "4.916%",
+    "pattern": "<b style='color:#2ecc71'>+4.6bp ＝ 整條曲線最大</b>",
+    "basis": "CNBC 印次 12-30 21:23:09 EST；腰部領漲 ＝「2027 再升息」的指紋（2Y +2.9／10Y +2.0／30Y +1.7bp）"
+   },
+   {
+    "asset": "^IXIC",
+    "price": "24,729.82",
+    "pattern": "<b style='color:#ff6b6b'>死亡交叉缺口 -592.75（由 -546.95 擴大），收盤跌破 MA50</b>",
+    "basis": "MA50 24,766.858 ＜ MA200 25,359.610 ⇒ 廣度故事的第三條腿"
+   }
+  ]
+ },
+ "s6": {
+  "xau": {
+   "st": "1d 中性（c 3,538.9 / U 3,779.9 / L 3,277.9 / ATR 83.67）｜4h 中性（c 3,538.9 / U 3,617.0 / L 3,440.9 / ATR 29.35）｜1h 中性（c 3,538.9 / U 3,564.2 / L 3,513.8 / ATR 8.40）⇒ <b style='color:#aaa'>三框全中性（連續第 N 期），無方向共振</b>",
+   "scorecard": [
+    {
+     "factor": "DXY 美元",
+     "read": "<b style='color:#ff6b6b'>106.98（12/30 收盤）vs 12/29 收 106.81 ＝ +0.159%</b><b style='color:#ff6b6b'>（★更正：我原寫 -0.0093% 是 12/31 隔夜漂移；v8 日線 12/30 的 close 為 None ＝ 規則㉒陷阱，改用 1h 的 12-30 21:00Z。UUP 開 29.94 vs 前收 29.92 獨立佐證）</b>",
+     "score": "<b style='color:#ff6b6b'>-1（美元走強，且為新高收盤）</b>"
+    },
+    {
+     "factor": "實質利率（DFII10）",
+     "read": "2.89%（FRED 12/29，T+1；12/24 2.87 → 12/28 2.87 → 12/29 2.89 ＝ +2bp）",
+     "score": "<b style='color:#ff6b6b'>-1（鷹派紀要後方向對金不利）</b>"
+    },
+    {
+     "factor": "央行購金",
+     "read": "<b style='color:#ff6b6b'>本期未取得</b>（已試 FRED、World Gold Council 無免費即時序列）⇒ 依規則㉕記為未取得，不沿用舊值",
+     "score": "<b style='color:#aaa'>—（不計分）</b>"
+    },
+    {
+     "factor": "SuperTrend",
+     "read": "三框全中性",
+     "score": "<b style='color:#aaa'>0</b>"
+    },
+    {
+     "factor": "地緣",
+     "read": "實質升級多源已查證（NYT 00:28:42Z／Haaretz 21:14Z／Guardian 01:36Z／Gulf News 14:16:04Z／JPost 19:10:53Z）",
+     "score": "<b style='color:#f0b72f'>+1｜★但須分盤別：12/30 現貨盤黃金跌（GC=F -0.8585%）、隔夜對齊窗黃金漲（XAU-perp +0.376%）⇒ 地緣在隔夜才開始被定價，與 WTI 的 +2.7894% 同向</b>"
+    },
+    {
+     "factor": "ETF 資金流",
+     "read": "GLD -0.6199%（價格，非流量）｜<b style='color:#ff6b6b'>淨流量本期未取得</b>",
+     "score": "<b style='color:#aaa'>—（不計分）</b>"
+    },
+    {
+     "factor": "VPVR 位置",
+     "read": "180 日：POC 4,139.70、VA 3,723.53–4,483.50 ⇒ <b style='color:#ff6b6b'>現價 3,538.79 在 VA 之下</b>",
+     "score": "<b style='color:#ff6b6b'>-1（偏空結構）</b>"
+    }
+   ],
+   "bias_24h": "24h 預估（凍結 <b>3,537.92</b> ＠台北 12/31 10:1x ＝ 02:1xZ）<b>★判準帶（窄帶 ATR14×0.26）：3,522.3669 – 3,553.4731（±15.5531 ＝ ±0.440%）</b>　背景帶（寬帶 ATR14×0.65）：3,499.0374 – 3,576.8026（±38.8826 ＝ ±1.099%）　ATR14（日）＝ 59.8194。<b style='color:#f0b72f'>★貫穿定義沿用規則㉓：≥3 根連續 5m 收盤在帶外才算貫穿。係數不動（0.26/0.65），理由：上期的失準有兩種成因——XAU/XAG 是窄帶太緊（寬帶 0 根出界）、BTC/ETH 是盤後事件超出日 ATR（寬帶連續 22/6 根）。調係數只能治前者、且會把判準變成廢紙 ⇒ 正確修法是加事件條件式。</b><b style='color:#ff6b6b'>方向：偏空（低信心）</b>——<b style='color:#2ecc71'>★本期與前十一期不同：我終於有一條可歸因的機制了。</b>Reuters 12/30 20:03:46Z「Gold wallows at five-week low on Fed's hawkish tilt, dollar strength」，<b style='color:#2ecc71'>而兩端都查證得到：(a) GC=F 收 3,533.60 確為 5.7 週新低（上一次更低收盤 ＝ 2026-11-20 的 3,515.40，我獨立核對）；(b) DXY 12/30 收 106.98 vs 106.81 ＝ +0.159% ＝ 新高收盤。</b><b style='color:#ff6b6b'>★而這條機制原本會被我自己的錯誤數字否證掉：我原寫 DXY -0.0093%（12/31 漂移），若照那個寫就會得出「美元沒動、所以 Reuters 的機制不成立」——一個由盤別錯誤產生的假否證。</b><b style='color:#f0b72f'>信心仍標「低」的理由：DXY +0.159% 的量級依然很小，撐不起 -0.86% 的全部；實質利率只動 +2bp。所以我寫「偏空」而不寫「強空」。</b>",
+   "ops": [
+    {
+     "scenario": "區間偏空（主）",
+     "entry": "反彈至 3,553.47（窄帶上緣）不過",
+     "stop": "3,576.80（寬帶上緣）",
+     "target": "3,522.37（窄帶下緣）→ 3,499.04（寬帶下緣）",
+     "rr": "(3553.47-3499.04)/(3576.80-3553.47) ＝ <b>2.33:1</b>"
+    },
+    {
+     "scenario": "跌破續跌",
+     "entry": "跌破 3,499.04（寬帶下緣）",
+     "stop": "3,522.37",
+     "target": "3,488.30（180 日 LVN 真空帶，快穿）",
+     "rr": "(3499.04-3488.30)/(3522.37-3499.04) ＝ <b style='color:#ff6b6b'>0.46:1（不划算，僅為結構標示）</b>"
+    },
+    {
+     "scenario": "翻多（需條件）",
+     "entry": "<b style='color:#2ecc71'>站上 3,576.80（寬帶上緣）且 4h SuperTrend 轉 LONG（需 c>3,617.0）</b>",
+     "stop": "3,553.47",
+     "target": "3,633.06（HVN）→ 3,723.53（180 日 VAL）",
+     "rr": "(3633.06-3576.80)/(3576.80-3553.47) ＝ <b style='color:#2ecc71'>2.41:1</b>"
+    }
+   ],
+   "scenarios_5d": [
+    {
+     "name": "Base：區間磨、無方向",
+     "prob": "45%",
+     "desc": "在 3,499.04–3,576.80（寬帶）內震盪；<b style='color:#f0b72f'>可檢驗觸發：DXY 維持 106.5–107.5 且 DFII10 不破 2.95%</b>"
+    },
+    {
+     "name": "Bear：實質利率續升",
+     "prob": "30%",
+     "desc": "跌破 3,499.04 → 3,488.30（LVN 快穿）→ 挑戰 3,450；<b style='color:#ff6b6b'>觸發：DFII10 ≥2.95% 或 US10Y 收盤 ≥5.15%</b>"
+    },
+    {
+     "name": "Bull：地緣終於被定價",
+     "prob": "20%",
+     "desc": "站上 3,576.80 → 3,633.06（HVN）→ 3,723.53（VAL）；<b style='color:#f0b72f'>觸發：Hormuz 實際斷流或美國對伊朗動武落地（目前僅「評估中」）⇒ 這需要新事件，不是現況的延伸</b>"
+    },
+    {
+     "name": "Tail：carry 平倉 risk-off",
+     "prob": "5%",
+     "desc": "<b style='color:#ff6b6b'>JP10Y 破 3.00%（距今 20.9bp）⇒ 初期金銀可能被一起殺（去槓桿賣一切），之後才轉避險買盤 ⇒ 方向先下後上，不可直接當作利多</b>"
+    }
+   ],
+   "extra": "<b style='color:#f0b72f'>■ 黃金 → 白銀傳導（★口徑已改為 COMEX，依我自訂的 commodity_venue 鐵則）：</b>GC=F -0.8585%（3,564.20 → 3,533.60）vs SI=F <b>-2.0884%</b>（41.133 → 40.274）⇒ <b style='color:#ff6b6b'>白銀跌幅是黃金的 2.43 倍、輸黃金 1.2299pp。</b>ETF 口徑同向：GLD -0.6199% vs SLV -1.7800%（輸 1.1601pp）。同時 <b>HG=F +1.0134%</b>（5.378 → 5.4325，★原寫的 +1.340% 是幣安永續 24h、被隔夜污染）。<br><b style='color:#2ecc71'>★但本期必須加一條 scope（reviewer 的指正我接受）：以上全部只適用 12/30 現貨/期貨盤。</b>在與 BTC 漲幅對齊的盤後窗（12-30 20Z → 12-31 02Z）內，<b style='color:#2ecc71'>白銀其實有回應：XAG-perp +0.395%，與黃金 +0.376%、銅 +0.802% 同量級。</b><b style='color:#f0b72f'>⇒ 正確說法是「白銀在 12/30 現貨盤沒回應銅的買盤」，而不是「白銀根本沒回應銅」。這個區分很重要，因為它決定下一期該看哪個盤別。</b><br>金銀比：COMEX 口徑 87.74（GC=F/SI=F）／silver 工具讀數 87.3（不同時戳）⇒ <b style='color:#f0b72f'>比值擴大 ＝ 傳統上的貨幣主導判法，但本期白銀連貨幣腿的量級都沒跟上（跌 2.43 倍），所以這個判法本期仍不可用。</b>"
+  },
+  "xag": {
+   "st": "1d 中性（c 40.6 / U 48.1 / L 32.8 / ATR 2.54）｜4h 中性（c 40.6 / U 42.4 / L 38.5 / ATR 0.66）｜1h 中性（c 40.6 / U 41.2 / L 40.0 / ATR 0.20）⇒ <b style='color:#aaa'>三框全中性</b>",
+   "scorecard": [
+    {
+     "factor": "DXY",
+     "read": "106.99（-0.0093%）",
+     "score": "<b style='color:#aaa'>0（量級為零）</b>"
+    },
+    {
+     "factor": "黃金方向",
+     "read": "<b style='color:#ff6b6b'>GC=F -0.8585%（COMEX 當盤）</b>；白銀 80% 方向應由黃金決定",
+     "score": "<b style='color:#f0b72f'>-1（方向對）但量級只能解釋白銀跌幅的 41%（SI=F -2.0884%）</b>"
+    },
+    {
+     "factor": "金銀比",
+     "read": "COMEX 87.74（GC=F/SI=F）／工具 87.3（不同時戳）",
+     "score": "<b style='color:#ff6b6b'>-1（比值擴大 ＝ 傳統貨幣主導，但本期白銀連貨幣腿量級都沒跟 ⇒ 此判法失效）</b>"
+    },
+    {
+     "factor": "SuperTrend",
+     "read": "三框全中性",
+     "score": "<b style='color:#aaa'>0</b>"
+    },
+    {
+     "factor": "COT 籌碼",
+     "read": "投機空單 22,055 口（26週 96.0% / 52週 98.0% / 5年 42.9%）、淨多 11,237（52週分位 0.0）、空單佔 OI 19.0%",
+     "score": "<b style='color:#f0b72f'>+1（空頭燃料池在近半年偏高 ⇒ 軋空燃料存在，但 5 年僅 42.9% ⇒ 不算大）</b>"
+    },
+    {
+     "factor": "現貨溢價 / 實體",
+     "read": "<b style='color:#ff6b6b'>本期未取得</b>——已試 LBMA 官網、FRED、Yahoo，皆無免費即時 EFP／租賃利率序列（規則㉕揭露）",
+     "score": "<b style='color:#aaa'>—（不計分）</b>"
+    },
+    {
+     "factor": "風險事件",
+     "read": "鷹派紀要（已發生）＋ 1/1 政策生效（未定價）＋ 地緣升級（未被定價）",
+     "score": "<b style='color:#ff6b6b'>-1（實質利率逆風為當前主導）</b>"
+    }
+   ],
+   "bias_24h": "24h 預估（凍結 <b>40.6400</b> ＠台北 12/31 10:1x）<b>★判準帶（窄帶 ATR14×0.26）：40.2875 – 40.9925（±0.3525 ＝ ±0.867%）</b>　背景帶（寬帶 ATR14×0.65）：39.7587 – 41.5213（±0.8813 ＝ ±2.169%）　ATR14（日）＝ 1.3559。<b style='color:#f0b72f'>★貫穿定義沿用規則㉓；係數不動，理由同 6-A。</b><b style='color:#aaa'>方向：無方向（連續第四期無法定性）</b>——具體理由（口徑已改為 COMEX）：<b style='color:#ff6b6b'>工業腿在現貨盤被配對量否證（HG=F +1.0134% 而 SI=F -2.0884%、輸 GC=F 1.2299pp）；貨幣腿方向對但量級錯 2.43 倍。</b><b style='color:#2ecc71'>★但新增一個分盤別的發現：在盤後對齊窗內白銀 +0.395%、與金 +0.376% 幾乎同量級 ⇒ 白銀在隔夜是「正常的貨幣腿」，只有在 12/30 現貨盤才失常。</b><b style='color:#f0b72f'>這讓「無法定性」第一次有了可檢驗的下一步：下期須分別結算現貨盤與隔夜兩個窗，而不是把兩者混成一個「白銀」。</b>",
+   "ops": [
+    {
+     "scenario": "區間（主）",
+     "entry": "40.2875–40.9925（窄帶）內不追",
+     "stop": "—",
+     "target": "—",
+     "rr": "<b style='color:#aaa'>不進場（三框中性＋驅動待查＝無 edge）</b>"
+    },
+    {
+     "scenario": "跌破",
+     "entry": "跌破 39.7587（寬帶下緣）",
+     "stop": "40.2875",
+     "target": "39.6721（90 日 LVN 真空帶）→ 38.50（4h ST 下軌）",
+     "rr": "(39.7587-38.50)/(40.2875-39.7587) ＝ <b>2.38:1</b>"
+    },
+    {
+     "scenario": "翻多（需條件）",
+     "entry": "<b style='color:#2ecc71'>站上 41.5213（寬帶上緣）且 XAU 同步站上 3,576.80</b>",
+     "stop": "40.9925",
+     "target": "42.4162（VPVR POC）→ 42.88（radar POC）",
+     "rr": "(42.4162-41.5213)/(41.5213-40.9925) ＝ <b style='color:#f0b72f'>1.69:1</b>"
+    }
+   ],
+   "scenarios_5d": [
+    {
+     "name": "Base：跟金磨區間",
+     "prob": "45%",
+     "desc": "39.7587–41.5213 內震盪；<b style='color:#f0b72f'>觸發：XAU 留在 3,499–3,577 寬帶內</b>"
+    },
+    {
+     "name": "Bear：實質利率續壓",
+     "prob": "30%",
+     "desc": "跌破 39.7587 → 39.6721（LVN）→ 38.50；<b style='color:#ff6b6b'>觸發：DFII10 ≥2.95%</b>"
+    },
+    {
+     "name": "Bull：軋空（燃料池已在 26 週 96 分位）",
+     "prob": "20%",
+     "desc": "站上 41.5213 → 42.4162（POC）；<b style='color:#f0b72f'>觸發：XAU 先站上 3,576.80 ＋ 白銀當日量能放大。注意 COT 落後約 10 天（持倉日 12/28），不可宣稱抓即時軋空頂底</b>"
+    },
+    {
+     "name": "Tail：去槓桿先殺",
+     "prob": "5%",
+     "desc": "<b style='color:#ff6b6b'>JP10Y 破 3.00% ⇒ carry 平倉初期白銀常跌更凶（高 beta）⇒ 跌破 38.50 測 36–37</b>"
+    }
+   ],
+   "signals_box": "<b style='color:#2ecc71'>🔧 signals 工具參考欄（silver_daily.py，2026-12-31，實驗性）</b><br>① 工具傾向：<b>偏多（低信心），分數 +3</b>（VIX 環境：有效 VIX≥15；地緣狀態：🟢 中性偏多，歷史上漲率 55.5%）<br>② 觸發的進場訊號：<b style='color:#aaa'>無</b>（工具不硬找方向）｜觸發的背景燈：OIL_WEAK_GREEN、GSR_CHEAP_GREEN<br>③ <b>COT 空頭多尺度分位（必須三尺度 ＋ 全距同列）：</b>投機空單 <b>22,055 口</b>（4 週變動 -32）｜<b>短空 26 週分位 96.0% ／ 52 週分位 98.0% ／ 5 年分位 42.9%</b>｜26 週全距僅 <b>13,423 口</b>｜空單佔 OI <b>19.0%</b>｜淨多 11,237 口（52 週分位 0.0，4 週變動 -1,390）<br>④ 工具自述判讀：<b style='color:#f0b72f'>「空頭在近半年區間相對高、放 5 年仍偏低 ⇒ 燃料池『有累積、尚不算大』」</b><br>⑤ 其他：金 $3,521.6｜金銀比 87.3（5日 +0.02／z +2.14）｜油 20 日 -10.6%｜200 日均 $62.1｜20 日低 $40.27<br><b style='color:#ff6b6b'>⚠ 鐵則揭露：(a) 三尺度 ＋ 全距已同列（26 週 96% 與 5 年 42.9% 並存 ＝ 帶寬假象，只寫「96%」會誤讀成空單擁擠）；(b) COT 落後約 10 天（此為 2026-12-28 持倉），只反映報告日結構，不得宣稱抓即時軋空頂底；原始口數跨 5 年受 OI 時代漂移影響不可比；(c) 工具為實驗性、樣本外驗證未完成，僅參考不當進場依據；</b><b style='color:#f0b72f'>(d) 工具傾向與我的判斷衝突且兩者並陳不強行統一：工具 ＝ 偏多（低信心）+3；我 ＝ 無方向（驅動待查）。分歧的原因是工具的偏多分來自背景燈（油弱、金銀比便宜）這類「環境」訊號，而我要求的是「當期驅動可查證」——本期白銀的驅動兩條腿都否證，所以我不給方向。工具另有自述：「偏空側結構性失效，想做空時本工具能幫的有限」⇒ 它的 +3 也不該被當成做多理由。</b>",
+   "extra": "<b style='color:#f0b72f'>■ 籌碼面：</b>COT（見上欄）投機空單 22,055 口、26/52/5y ＝ 96.0%/98.0%/42.9%、26 週全距 13,423、空單佔 OI 19.0%、淨多 11,237（52 週分位 0.0）。幣安永續 funding 0.0097%（近 120 期分位 94%）⇒ 永續端多頭偏熱。<b style='color:#ff6b6b'>★口徑鐵則（本期親自犯過並已更正）：商品籌碼/價格一律看 COMEX/LBMA 本場——我原本把銅寫成 +1.340%（幣安永續 24h，含隔夜），COMEX 當盤其實是 +1.0134%。幣安永續只是價格影子，影響不了白銀本體。</b><br><b style='color:#ff6b6b'>■ 屬性判定（連續第四期：無法定性，但本期首度分出盤別）：</b>12/30 現貨/期貨盤 ＝ 工業腿否證（HG=F +1.0134% vs SI=F -2.0884%）＋ 貨幣腿量級錯 2.43 倍 ⇒ 兩條腿都解釋不了；<b style='color:#2ecc71'>隔夜對齊窗（20Z→02Z）＝ XAG +0.395%、XAU +0.376%、HG 代理 +0.802% ⇒ 白銀回到正常的貨幣腿。</b><b style='color:#f0b72f'>⇒ 定性為「待查，且疑似盤別相依」——這比單純的「待查」多了一個可檢驗的結構。</b><br><b style='color:#f0b72f'>■ 風控：</b>支撐 40.1294（VPVR VAL）→ 39.7587（寬帶下緣）→ 39.6721（LVN 真空帶，快穿不要掛在此）；壓力 40.9925（窄帶上緣）→ 41.5213（寬帶上緣）→ 42.4162（VPVR POC）。<b style='color:#ff6b6b'>插針風險：1h ATR 僅 0.20 ⇒ 止損掛在 ±0.20 內必被掃；最小合理止損 ≥0.35（窄帶半寬）。</b><b style='color:#f0b72f'>★S/R 鐵則：POC/HVN ＝ 均值回歸磁吸，只在平衡/區間盤穩健；三框全中性 ⇒ 本期可用，但 ST 一轉向即須棄守，不得把「價格必走向密集區」寫成結論。</b>"
+  },
+  "btc": {
+   "st": "1d 中性（c 50,910.5 / U 58,022.1 / L 43,642.5 / ATR 2,396.59）｜4h 中性（c 50,918.5 / U 54,422.7 / L 47,241.9 / ATR 1,196.80）｜1h 中性（c 50,911.6 / U 52,073.2 / L 49,523.4 / ATR 424.96）⇒ <b style='color:#aaa'>三框全中性——即使 +5.6%，距 1d 上軌仍有 13.97%</b>",
+   "scorecard": [
+    {
+     "factor": "DXY",
+     "read": "<b style='color:#ff6b6b'>106.98（12/30 收）＝ +0.159%（★更正後為「走強」而非「不動」）</b>",
+     "score": "<b style='color:#ff6b6b'>-1（美元走強 ⇒ 「弱美元推漲」不只量級不足，方向根本相反）</b>"
+    },
+    {
+     "factor": "F&G 情緒",
+     "read": "19（Extreme Fear；四日 13→12→10→19）",
+     "score": "<b style='color:#f0b72f'>+1（反向指標仍在極度恐懼）但不可當翻多——消退≠反轉</b>"
+    },
+    {
+     "factor": "Funding",
+     "read": "<b>兩個不同量必須分開讀：</b>①最後一次結算（12-31 00Z）＝ +0.00006369，近 120 期分位 <b>65.0</b>（120 次中 19 次為負）；②radar 讀的 premiumIndex 預測率 ＝ 0.0100%，近 120 期分位 <b>91%</b>。<b style='color:#2ecc71'>★這是兩個不同的 endpoint／不同的量，不是矛盾；上期的教訓是不要把兩個窗混用，這裡同理：結算率才是已實現成本，預測率是下一次的估計。</b>",
+     "score": "<b style='color:#f0b72f'>-1（預測率偏熱 ⇒ 易殺多）／0（結算率仍在中位附近）⇒ 淨 -0.5</b>"
+    },
+    {
+     "factor": "OI / 擁擠度",
+     "read": "<b style='color:#ff6b6b'>★視窗已更正為 40 根（limit=500 取最後 40 根；我原本的「endpoint 只回 30 根」是錯的，實測回 500 根）：</b>ΔOI（口數）+1,427.5 ＝ +1.1946%，窗起分位 <b>63.4</b>／窗末 100.0（★原 30 根窗為 81.4，視窗長度直接翻轉了合格判定）；<b style='color:#ff6b6b'>★更關鍵的是名目口徑：sumOpenInterestValue $5,772.2M → $6,149.9M ＝ +6.543%（+$377.7M）</b>",
+     "score": "<b style='color:#ff6b6b'>-1（以名目計，淨槓桿是「大幅增加」而非持平 ⇒ 擁擠度上升）</b>"
+    },
+    {
+     "factor": "美股連動",
+     "read": "SPY -0.9046%、QQQ -0.7544%｜<b style='color:#ff6b6b'>BTC 漲幅 100% 在美股收盤後 ⇒ 本期連動性斷裂，此項不構成資訊</b>",
+     "score": "<b style='color:#aaa'>0（連動斷裂）</b>"
+    },
+    {
+     "factor": "鏈上 / 成本分布",
+     "read": "URPD 代理：現價 50,747.80 在最大成本簇 POC 65,408.82 之下（成本簇為壓力）；本視窗約 25% 成交量在下方、75% 在上方",
+     "score": "<b style='color:#ff6b6b'>-1（偏空結構）</b>"
+    }
+   ],
+   "bias_24h": "24h 預估（凍結 <b>50,860.20</b> ＠台北 12/31 10:1x）<b>★判準帶（窄帶 ATR14×0.26）：50,146.4645 – 51,573.9355（±713.7355 ＝ ±1.403%）</b>　背景帶（寬帶 ATR14×0.65）：49,075.8612 – 52,644.5388（±1,784.3388 ＝ ±3.508%）　ATR14（日）＝ 2,745.1366。<b style='color:#f0b72f'>★貫穿定義沿用規則㉓。</b><b style='color:#f0b72f'>★事件條件式（補上期「寬帶被盤後消息貫穿」的洞）：若 Waystone 共識出現破裂/延後的一手印次 ⇒ 判準帶作廢，改以「退回 49,075.86 以下」結算；若出現共識擴大/實作時程（BIP 編號）的一手印次 ⇒ 以「站穩 52,644.54 以上」結算。</b><b style='color:#f0b72f'>方向：偏多（低信心）</b>——與 radar 的「偏空（高信心）」<b style='color:#ff6b6b'>直接衝突，兩者並陳不強行統一</b>。<b style='color:#ff6b6b'>★而我的偏多理由在對抗驗證後「換了一半」：</b>原本我寫「主動買盤很真但沒建立新槓桿 ⇒ 空單回補」，<b style='color:#ff6b6b'>這個機制被打掉了（見下方衍生品欄）——以名目計 OI 增加 +$377.7M、且 funding 為正（多頭在付錢給空頭），這是『新多頭加槓桿』不是『空單回補』。</b><b style='color:#2ecc71'>偏多仍然成立的那一半是：主動買盤的量級是可見樣本的最大值（taker 淨佔雙邊總量 +3.2381% ＝ 461 個滾動 40 根窗裡的第 99.8 分位、也就是最大的那一窗；中位數僅 +0.410%）。</b>radar 偏空的理由是結構 1d CVD 淨流出 -103,888 ＋ funding 預測率 91 分位 ＋ 價在 URPD POC 之下。<b style='color:#f0b72f'>衝突根源：radar 的 1d 結構窗涵蓋上漲之前的多日派發，我看的是最近 40 小時的事件窗 ⇒ 尺度不同、兩者都對。</b>",
+   "ops": [
+    {
+     "scenario": "事件續航（主）",
+     "entry": "<b style='color:#2ecc71'>站穩 51,573.94（窄帶上緣）且 Waystone 共識無破裂印次</b>",
+     "stop": "50,146.46（窄帶下緣）",
+     "target": "52,644.54（寬帶上緣）→ 53,026.45（180 日 LVN，快穿）→ 55,355.85（LVN）",
+     "rr": "(52644.54-51573.94)/(51573.94-50146.46) ＝ <b style='color:#ff6b6b'>0.75:1</b>（<b style='color:#ff6b6b'>風報比不及格 ⇒ 不是好進場點；再加上名目 OI 已增 +$377.7M、funding 為正，追高等於在已經變擁擠的多方裡再加一層</b>）"
+    },
+    {
+     "scenario": "回測不破（較佳）",
+     "entry": "回測 50,146.46（窄帶下緣）或 VPVR HVN 區不破",
+     "stop": "49,075.86（寬帶下緣）",
+     "target": "52,644.54 → 53,026.45",
+     "rr": "(52644.54-50146.46)/(50146.46-49075.86) ＝ <b style='color:#2ecc71'>2.33:1</b>"
+    },
+    {
+     "scenario": "事件退回（空）",
+     "entry": "<b style='color:#ff6b6b'>跌破 49,075.86（寬帶下緣）＝ 事件條件式的作廢線</b>",
+     "stop": "50,146.46",
+     "target": "47,202.95（VPVR HVN）→ 46,211.73（URPD LVN）",
+     "rr": "(49075.86-47202.95)/(50146.46-49075.86) ＝ <b style='color:#f0b72f'>1.75:1</b>"
+    }
+   ],
+   "scenarios_5d": [
+    {
+     "name": "Base：消息消化後區間",
+     "prob": "40%",
+     "desc": "49,075.86–52,644.54（寬帶）內震盪；<b style='color:#f0b72f'>觸發：無新的 Waystone 一手印次、且 DVOL 維持 55–62</b>"
+    },
+    {
+     "name": "Bull：共識具體化",
+     "prob": "25%",
+     "desc": "站穩 52,644.54 → 53,026.45（LVN 快穿）→ 55,355.85；<b style='color:#2ecc71'>觸發：出現實作時程/BIP 編號的一手印次（目前只有「rough consensus in sight」＋「proposal 初版更新」）</b>"
+    },
+    {
+     "name": "Bear：1/4 政策定價日把風險資產一起殺",
+     "prob": "25%",
+     "desc": "跌破 49,075.86 → 47,202.95（HVN）→ 46,211.73（LVN）；<b style='color:#ff6b6b'>觸發：1/4 開盤 SOXX 跳空 ≤-2% 或 VIX ≥20</b>"
+    },
+    {
+     "name": "Tail：carry 平倉 / 共識破裂",
+     "prob": "10%",
+     "desc": "<b style='color:#ff6b6b'>JP10Y 破 3.00%（距今 20.9bp）或 Waystone 共識破裂 ⇒ 兩者皆可讓這 +5.6% 完整退回；下看 43,642.5（1d ST 下軌）</b>"
+    }
+   ],
+   "radar_html": "<div class=\"radar-draft\">\n  <div class=\"radar-head\">🛰️ radar 客觀底稿（BTCUSDT，永續，2026-12-31 10:21）｜主劇本：偏空（高信心，2.0 vs 6.5）</div>\n  <table class=\"radar-panel\">\n    <tr><td>報價</td><td>50905.7000　24h +5.61%</td></tr>\n    <tr><td>Volume Profile</td><td>POC 47741.98｜Value Area 43761.92–52859.21</td></tr>\n    <tr><td>SuperTrend(300,3)</td><td>1d:中 / 4h:中 / 1h:中</td></tr>\n    <tr><td>funding/OI</td><td>0.0100%（近120期分位91%）｜OI 121093.381</td></tr>\n    <tr><td>宏觀背景</td><td>10Y 5.056 / DXY 107.061 / VIX 16.82 / HY None</td></tr>\n    <tr><td>K線形態(日)</td><td>三外部（bull）</td></tr>\n    <tr><td>CVD規則判讀</td><td>健康下跌：價跌且資金流出 / 短線賣壓衰竭/買盤回歸（可能短彈或止穩） / 長短同向偏多，順勢但注意過熱</td></tr>\n  </table>\n  <div class=\"radar-bull\"><b>偏多訊號：</b><ul><li>[強度2/3 ×權重1.0] CVD短線：短線CVD 後半轉流入↑</li><li>[強度0/3 ×權重0.5] K線形態：K線 三外部：吞沒+順勢確認=反轉確認（非低檔，弱化）</li></ul></div>\n  <div class=\"radar-bear\"><b>偏空訊號：</b><ul><li>[強度3/3 ×權重1.5] CVD結構：結構1d CVD淨流出-103461=派發</li><li>[強度2/3 ×權重1.0] funding：funding 0.0100% 近120期分位91%=多頭偏熱（易殺多）</li></ul></div>\n  <div class=\"radar-watch\"><b>待盯數據：</b><ul><li>多方確認：短線CVD持續翻正 + 價站穩 POC 47741.98 / VAH 52859.21 + SuperTrend 轉多</li><li>空方確認：價跌破 VAL 43761.92 + 結構CVD續流出 + funding 轉負 + 宏觀逆風(VIX破20/HY走闊)</li><li>情境層（規則抓不到、需人工/LLM）：財報、指數調整(如MSCI)、政策/地緣催化、當日新聞</li></ul></div>\n  <div class=\"radar-note\">※ radar 為規則化客觀層，權重/門檻為經驗值未回測；情境催化（財報/MSCI 指數調整/地緣/當日新聞）不在此欄，須人工或 LLM 補，與我的情境判讀衝突時兩者並陳。</div>\n</div>",
+   "urpd_html": "<div class=\"urpd-box\">🪙 BTC 成本分布代理（URPD proxy）<br>⚠ 交易所成交量(USD)成本代理（視窗 2023-03-06→2026-12-28）；非鏈上真 URPD，真鏈上請用 Glassnode/CoinGlass<br>最大成本簇 POC 65,408.82 ｜ 價值區 VA 55,810.27–117,667.59（70%）<br>壓力區（上）：55,810.27(VAL)、65,408.82(POC)、80,339.90(HVN)、86,738.93(HVN)<br>支撐區（下）：29,147.64(HVN)<br>真空帶 LVN（快穿）：24,881.62、33,413.66、46,211.73、54,743.77、76,073.88、88,871.94<br>現價在最大成本簇之下（成本簇為壓力，偏空結構）<br>現價 50,938.50：本視窗約 25% 成交量在下方、75% 在上方　⚠此為『視窗內成交量-時間加權』非真實持幣成本；近 ATH 時下方%會機械趨近 100%，不可當『供給在獲利%』、不可與鏈上 URPD 類比</div>",
+   "extra": "<b style='color:#2ecc71'>■ 衍生品（★視窗已更正為 40 根，鎖同一組 startTime/endTime，規則㉔）：</b><b style='color:#ff6b6b'>★先認一條方法錯誤：我上一版寫「openInterestHist 本期只回 30 根」，那是錯的——我只是沒帶 limit、吃了預設 30；實測 limit=500 回 500 根（12-10 07Z..12-31 02Z）。</b><b style='color:#ff6b6b'>而視窗長度不是細節：改用宣稱原本寫的 40 根後，窗起分位由 81.4 → 63.4，直接從「超出 30–70 合格帶」翻成「合格」。已寫死規則㉘。</b><br>對齊窗 ＝ 12-29 11Z → 12-31 02Z（40 根 1h），klines 鎖同一組首末 timestamp、taker 由第 9 欄 takerBuyBaseVolume 逐根加總。<br>・ΔOI（口數）<b>+1,427.5（+1.1946%）</b>｜窗起分位 <b style='color:#2ecc71'>63.4（落在 30–70 合格帶內 ⇒ 本期不作廢）</b>／窗末分位 100.0<br>・<b style='color:#ff6b6b'>ΔOI（名目）$5,772.2M → $6,149.9M ＝ +6.543%（+$377.7M）</b><b style='color:#ff6b6b'>　★這是本期機制判讀翻轉的關鍵：用「口數」衡量 OI，會在價格上漲 5.5% 時系統性低估槓桿增幅。</b><br>・taker 淨 <b style='color:#2ecc71'>+13,195.5 BTC</b>，佔雙邊總量 <b style='color:#2ecc71'>+3.2381%</b>（★我自行在同一口徑下跑了 461 個滾動 40 根窗（回溯至 12-10）：taker 淨佔雙邊總量的中位數 +0.410%、<b style='color:#2ecc71'>可見樣本最大值 +3.294% ＝ 就是本期這一窗（99.8 分位）</b>）<br>・|ΔOI| ÷ |taker 淨| ＝ <b>0.108x</b>｜<b style='color:#f0b72f'>★並須揭露這個比值為什麼小：不是因為 OI 持平，而是因為分母（主動買盤）接近紀錄。比值的「新奇」在分母不在分子。</b><br>・同窗價格（首末收盤）48,266.10 → 50,901.70 ＝ <b>+5.4606%</b><br>・funding 最後結算（12-31 00Z）<b style='color:#ff6b6b'>+0.00006369（正值，近 120 期分位 65.0，19/120 為負）</b><br>・<b style='color:#f0b72f'>隱含波動 Deribit DVOL：60.05@21Z → 61.11@23Z → 58.11@01Z → 57.68@02Z</b><b style='color:#ff6b6b'>（★更正：上一版我只寫「五日分位 0.0」——那幾乎沒有資訊，因為五日視窗的最高點 65.65@12-28 10Z 正是上期 banked 的那次壓力，分位只是在說「比上次恐慌低」。改報水位與路徑：首腿其實是升的 +1.06 點，之後才被壓掉 3.43 點。）</b><br>・清算熱力圖／CME Gap／鏈上真 URPD：<b style='color:#ff6b6b'>本期未取得</b>（已試 CoinGlass http=000、Binance allForceOrders 回錯誤頁、Glassnode 無免費端點；規則㉕）<br>・BTC 現貨 ETF 12/30 淨流量：<b style='color:#ff6b6b'>本期未取得（12/30 的流量尚未公布）</b>——已試 Farside 主表（403）、farside.co.uk/?p=997（403）、CoinGlass ETF flow-history（000）。<b style='color:#ff6b6b'>★並須擋掉一個陷阱：坊間流傳的 -$12.7M 是 12/29 的數字，不是 12/30 的 ⇒ 不沿用、不以 IBIT +0.7008% 的價格冒充流量。</b><br><br><b style='color:#ff6b6b'>💡 關鍵洞察（★本期被獨立 reviewer 整條翻轉，我複核後接受）：</b>我原本寫「主動買盤很真、但沒建立新的淨槓桿 ⇒ 空單平倉／部位換手」。<b style='color:#ff6b6b'>三條證據同時指向相反方向：</b>①<b>空單回補會讓 OI 下降，而 OI 在兩個口徑都上升</b>（口數 +1.1946%、名目 <b>+6.543% ＝ +$377.7M</b>；ETH 同窗名目 +6.940% ＝ +$303.5M）；②<b>funding 為正且多頭在付錢給空頭</b>（BTC +0.00006369 ＠65 分位、ETH +0.00008122 ＠80.8 分位，premiumIndex 預測率兩者皆 0.0100%）——空單回補不會留下多頭付錢的結構；③<b>比值小是因為分母大</b>（我自算 461 個滾動 40 根窗：taker 淨佔雙邊的中位數 +0.410%、最大 +3.294% ＝ 本期（99.8 分位）；而 |ΔOI|/|taker| 的中位數 0.601、p10 0.098、p90 4.218 ⇒ 本期 0.106 落在 11.7 分位）。<br><b style='color:#2ecc71'>⇒ 更正後的機制：這是「主動買盤建立了新的淨多頭槓桿曝險」，不是空單回補。</b><b style='color:#ff6b6b'>這對風控的意涵完全相反——空單回補是「賣壓耗盡、利多」，新多頭加槓桿是「上方擁擠、殺多風險升高」。我原本的版本會讓讀者把風險讀反。</b>　（軋空成分無法檢驗：清算資料兩個場館都取不到 ⇒ 未能證實。）"
+  },
+  "eth": {
+   "st": "1d 中性（c 1,645.5 / U 1,906.6 / L 1,348.6 / ATR 93.01）｜4h 中性（c 1,646.0 / U 1,747.1 / L 1,508.1 / ATR 39.84）｜1h 中性（c 1,645.5 / U 1,687.7 / L 1,594.9 / ATR 15.47）⇒ <b style='color:#aaa'>三框全中性</b>",
+   "scorecard": [
+    {
+     "factor": "BTC 方向",
+     "read": "BTC 24h +5.591%（同窗 +5.8474%）",
+     "score": "<b style='color:#2ecc71'>+1（ETH 80% 方向跟 BTC）</b>"
+    },
+    {
+     "factor": "ETH/BTC 比值",
+     "read": "<b style='color:#2ecc71'>0.032329 vs 24h 前 0.031973 ＝ +1.113%</b> ⇒ ETH 跑贏 BTC",
+     "score": "<b style='color:#2ecc71'>+1｜★但「矛盾」已被 reviewer 化解：整個幣圈的漲幅是 BTC 領漲而非全面普漲（ADA +5.46／LTC +3.95／DOGE +3.53／BNB +3.28／SOL +3.06／XRP +2.36 vs BTC +5.59、ETH +6.58）⇒ 若是市場全面買盤，SOL/XRP/BNB 不會只有 BTC 的 1/3–1/2。ETH 多出的約 1pp 是尋常的 ETH/BTC beta，不需要另一個催化。</b>"
+    },
+    {
+     "factor": "Funding",
+     "read": "最後結算（12-31 00Z）+0.00008122，近 120 期分位 <b>80.8</b>（24/120 為負）｜radar 的 premiumIndex 預測率 0.0100%、分位 89%",
+     "score": "<b style='color:#ff6b6b'>-1（兩個口徑都偏熱）</b>"
+    },
+    {
+     "factor": "OI / 擁擠度",
+     "read": "<b style='color:#2ecc71'>★視窗更正為 40 根後，本期不再作廢：</b>ΔOI（口數）+25,013.7 ＝ +0.8857%，窗起分位 <b style='color:#2ecc71'>57.7（原 30 根窗為 15.2 ⇒ 落在 30–70 合格帶內）</b>；<b style='color:#ff6b6b'>名目 $4,373.1M → $4,676.6M ＝ +6.940%（+$303.5M）</b>；taker 淨 +109,493.5 ETH ＝ 佔雙邊總量 +1.3910%；|ΔOI|÷|taker 淨| ＝ 0.228x；同窗收盤 1,548.08 → 1,643.78 ＝ +6.1819%",
+     "score": "<b style='color:#ff6b6b'>-1（名目淨槓桿大增 ＋ funding 分位 80.8 ⇒ 上方擁擠）</b>"
+    },
+    {
+     "factor": "催化劑",
+     "read": "<b style='color:#2ecc71'>★結論更正：ETH 不需要獨立催化。</b>幣圈橫斷面顯示 BTC 領漲全場（見比值列），ETH 的超額約 1pp 屬尋常 beta。已試管道：Google News RSS（ethereum+rally+December+30／crypto+market+news+today）、Yahoo Finance search ⇒ <b style='color:#2ecc71'>未取得 ETH 專屬催化，而這次「沒有」正是正確答案而非缺漏。</b>（唯一相關印次 Benzinga 12/31 01:54:07Z「Bitcoin, Ethereum, XRP, and Dogecoin Rise Following Quantum Upgrade Agreement」＝ 把整個複合體歸給 BTC 的故事。）",
+     "score": "<b style='color:#aaa'>0（跟隨 BTC，非獨立驅動）</b>"
+    }
+   ],
+   "bias_24h": "24h 預估（凍結 <b>1,644.26</b> ＠台北 12/31 10:1x）<b>★判準帶（窄帶 ATR14×0.26）：1,620.9832 – 1,667.5368（±23.2768 ＝ ±1.416%）</b>　背景帶（寬帶 ATR14×0.65）：1,586.0680 – 1,702.4520（±58.1920 ＝ ±3.539%）　ATR14（日）＝ 89.5261。<b style='color:#f0b72f'>★貫穿定義沿用規則㉓；事件條件式同 BTC（Waystone 共識破裂 ⇒ 判準帶作廢，改以退回 1,586.07 以下結算）。</b><b style='color:#f0b72f'>方向：偏多（低信心，已由「極低信心」上修一級）</b>——<b style='color:#2ecc71'>★上修的理由是一個「問題消失了」而不是「證據增加了」：</b>我原本把「ETH 跑贏 BTC 1.113% 卻找不到 ETH 專屬催化」當成一個未解的矛盾，<b style='color:#2ecc71'>但橫斷面顯示這根本不是矛盾——BTC 領漲全場（ADA +5.46／LTC +3.95／DOGE +3.53／BNB +3.28／SOL +3.06／XRP +2.36），ETH 的 +1pp 超額是尋常 beta。</b><b style='color:#f0b72f'>並同時排除我原本想用的另一個解釋：ETHA +1.6161% vs IBIT +0.7008% 的超額是 16:00 EST 收盤價、發生在 21Z 漲幅「之前」⇒ 時間軸上它是「ETH 當日本來就比較強」的證據，不能當作盤後超額的原因。</b>",
+   "ops": [
+    {
+     "scenario": "跟 BTC（主）",
+     "entry": "<b style='color:#2ecc71'>BTC 站穩 51,573.94 時，ETH 站穩 1,667.54（窄帶上緣）</b>",
+     "stop": "1,620.98（窄帶下緣）",
+     "target": "1,702.45（寬帶上緣）→ 1,771.69（VPVR HVN）",
+     "rr": "(1702.45-1667.54)/(1667.54-1620.98) ＝ <b style='color:#ff6b6b'>0.75:1</b>（同 BTC：追高的風報比不及格）"
+    },
+    {
+     "scenario": "回測不破（較佳）",
+     "entry": "回測 1,620.98 不破",
+     "stop": "1,586.07（寬帶下緣）",
+     "target": "1,702.45 → 1,771.69",
+     "rr": "(1702.45-1620.98)/(1620.98-1586.07) ＝ <b style='color:#2ecc71'>2.33:1</b>"
+    },
+    {
+     "scenario": "退回（空）",
+     "entry": "<b style='color:#ff6b6b'>跌破 1,586.07（寬帶下緣）</b>",
+     "stop": "1,620.98",
+     "target": "1,587.68→1,449.67（VPVR HVN）",
+     "rr": "(1586.07-1449.67)/(1620.98-1586.07) ＝ <b style='color:#2ecc71'>3.91:1</b>（但需先破位確認，勿預掛接刀）"
+    }
+   ],
+   "scenarios_5d": [
+    {
+     "name": "Base：跟 BTC 區間",
+     "prob": "40%",
+     "desc": "1,586.07–1,702.45 內震盪；<b style='color:#f0b72f'>觸發：BTC 留在寬帶內</b>"
+    },
+    {
+     "name": "Bull：ETH 自身催化出現",
+     "prob": "25%",
+     "desc": "站穩 1,702.45 → 1,771.69（HVN）→ 1,863.70（POC）；<b style='color:#2ecc71'>觸發：出現 ETH 專屬的一手印次（升級/ETF/質押政策），目前完全沒有</b>"
+    },
+    {
+     "name": "Bear：1/4 政策定價日",
+     "prob": "25%",
+     "desc": "跌破 1,586.07 → 1,587.68→1,449.67（HVN）；<b style='color:#ff6b6b'>觸發：VIX ≥20 或 BTC 破 49,075.86</b>"
+    },
+    {
+     "name": "Tail：carry 平倉",
+     "prob": "10%",
+     "desc": "<b style='color:#ff6b6b'>JP10Y 破 3.00% ⇒ ETH 作為高 beta 通常跌幅大於 BTC；下看 1,348.6（1d ST 下軌）</b>"
+    }
+   ],
+   "radar_html": "<div class=\"radar-draft\">\n  <div class=\"radar-head\">🛰️ radar 客觀底稿（ETHUSDT，永續，2026-12-31 10:21）｜主劇本：偏空（低信心，3.5 vs 6.5）</div>\n  <table class=\"radar-panel\">\n    <tr><td>報價</td><td>1646.8600　24h +6.79%</td></tr>\n    <tr><td>Volume Profile</td><td>POC 1578.06｜Value Area 1287.32–1615.98</td></tr>\n    <tr><td>SuperTrend(300,3)</td><td>1d:中 / 4h:中 / 1h:中</td></tr>\n    <tr><td>funding/OI</td><td>0.0100%（近120期分位89%）｜OI 2844866.129</td></tr>\n    <tr><td>宏觀背景</td><td>10Y 5.056 / DXY 107.059 / VIX 16.82 / HY None</td></tr>\n    <tr><td>K線形態(日)</td><td>長線（bull）、捉腰帶（bull）、三外部（bull）</td></tr>\n    <tr><td>CVD規則判讀</td><td>健康下跌：價跌且資金流出 / 短線賣壓衰竭/買盤回歸（可能短彈或止穩） / 長短同向偏多，順勢但注意過熱</td></tr>\n  </table>\n  <div class=\"radar-bull\"><b>偏多訊號：</b><ul><li>[強度2/3 ×權重1.0] CVD短線：短線CVD 後半轉流入↑</li><li>[強度1/3 ×權重1.5] VolumeProfile：價 1646.86 站上 Value Area 上緣 1615.98=突破籌碼區</li><li>[強度0/3 ×權重0.5] K線形態：K線 長線：長實體短影=趨勢強（非低檔，弱化）</li><li>[強度0/3 ×權重0.5] K線形態：K線 捉腰帶：開盤端無影長實體=反轉起手（非低檔，弱化）</li><li>[強度0/3 ×權重0.5] K線形態：K線 三外部：吞沒+順勢確認=反轉確認（非低檔，弱化）</li></ul></div>\n  <div class=\"radar-bear\"><b>偏空訊號：</b><ul><li>[強度3/3 ×權重1.5] CVD結構：結構1d CVD淨流出-2311080=派發</li><li>[強度2/3 ×權重1.0] funding：funding 0.0100% 近120期分位89%=多頭偏熱（易殺多）</li></ul></div>\n  <div class=\"radar-watch\"><b>待盯數據：</b><ul><li>多方確認：短線CVD持續翻正 + 價站穩 POC 1578.06 / VAH 1615.98 + SuperTrend 轉多</li><li>空方確認：價跌破 VAL 1287.32 + 結構CVD續流出 + funding 轉負 + 宏觀逆風(VIX破20/HY走闊)</li><li>情境層（規則抓不到、需人工/LLM）：財報、指數調整(如MSCI)、政策/地緣催化、當日新聞</li></ul></div>\n  <div class=\"radar-note\">※ radar 為規則化客觀層，權重/門檻為經驗值未回測；情境催化（財報/MSCI 指數調整/地緣/當日新聞）不在此欄，須人工或 LLM 補，與我的情境判讀衝突時兩者並陳。</div>\n</div>",
+   "extra": "<b style='color:#2ecc71'>■ ETH/BTC 分析（★本期結論與上一版相反）：</b>0.032329（24h 前 0.031973）＝ <b>+1.113%</b>；40 根同窗 ETH +6.1819% vs BTC +5.4606% ⇒ ETH 超額 +0.7213pp。<b style='color:#ff6b6b'>★我上一版寫「這個超額我解釋不了」，並推論 Bitcoin-specific 的催化不該讓 ETH 跑贏。那個推論的錯誤在於我只看了兩個標的。</b>把整個幣圈攤開看：<b style='color:#2ecc71'>BTC +5.591% 領先 ADA +5.460／LTC +3.952／DOGE +3.527／BNB +3.283／SOL +3.059／XRP +2.355，只有 ETH（+6.582%）超過它。</b><b style='color:#2ecc71'>若是「市場全面買盤」，SOL/XRP/BNB 不會只拿到 BTC 的 1/3–1/2 ⇒ 這是一個以 BTC 為震央、向外遞減的擴散，ETH 以最高 beta 略微超車，完全不需要第二個催化。</b><b style='color:#2ecc71'>⇒ 矛盾消失，「待查」撤回。</b><br><br><b style='color:#2ecc71'>■ 衍生品（★視窗更正為 40 根）：</b>ΔOI（口數）+25,013.7（+0.8857%）｜窗起分位 <b style='color:#2ecc71'>57.7 ⇒ 落在我自訂的 30–70 合格帶內，本期不作廢</b>（★原本的 15.2 是 30 根窗造成的，而那個 30 根來自我沒帶 limit 的 API 預設值 ⇒ 我上期親手寫下的作廢規則，差點被我自己選錯的視窗長度誤觸發）<br>・<b style='color:#ff6b6b'>ΔOI（名目）$4,373.1M → $4,676.6M ＝ +6.940%（+$303.5M）</b> ⇒ 與 BTC 同向且幅度更大<br>・taker 淨 +109,493.5 ETH ＝ 佔雙邊總量 +1.3910%｜|ΔOI|÷|taker 淨| ＝ 0.228x｜同窗收盤 1,548.08 → 1,643.78 ＝ +6.1819%<br>・funding 最後結算（12-31 00Z）+0.00008122（正值，分位 80.8，24/120 為負）⇒ <b style='color:#ff6b6b'>多頭在付錢給空頭 ⇒ 與「空單回補」不相容，機制同 BTC ＝ 新多頭加槓桿</b><br>・<b style='color:#2ecc71'>★連續十一期的盲區本期清除：Deribit ETH DVOL 已取得 ＝ 66.85@21Z → 67.94@23Z → 65.38@02Z（145 根 hourly）</b><b style='color:#ff6b6b'>｜★並撤回「五日分位 0.0」這個說法：五日視窗的最高點就是上期 banked 的那次壓力，分位只是在說「比上次恐慌低」，幾乎沒有資訊 ⇒ 改報水位與路徑（首腿升、之後崩）。</b><br>・ETH 選擇權鏈（Deribit instruments 掃描）：<b style='color:#f0b72f'>本期未執行（只取得 DVOL 序列）</b>（規則㉕揭露）<br>・ETH 現貨 ETF 12/30 淨流量：<b style='color:#ff6b6b'>本期未取得（Farside 403、CoinGlass 000；12/30 流量尚未公布）</b>；價格代理 ETHA +1.6161%（vs IBIT +0.7008%），<b style='color:#f0b72f'>但那是 16:00 EST 的收盤、在 21Z 漲幅之前 ⇒ 不可當作盤後超額的原因。</b>"
+  },
+  "stocks": {
+   "gainers": [
+    {
+     "sym": "PLTR",
+     "chg": "+2.1052%（212.92，prev 208.53，O 210.253）",
+     "analysis": "<b style='color:#f0b72f'>為何被選中：</b>追蹤庫中 12/30 唯一漲幅 >2% 的個股，且在全市場普跌（11 大類無一上漲）中逆勢。<b style='color:#ff6b6b'>驅動：待查。</b>已跨管道查證（Google News RSS「Palantir December 30」／Yahoo Finance search）<b style='color:#ff6b6b'>未取得 12/30 當日的一手催化 ⇒ 依鐵則不填理由。</b>　可能與資安/政府 AI 預算主題同源（同日 CIBR +3.03%／HACK +3.70%），<b style='color:#ff6b6b'>但這是推測、未經證實，不作因果。</b><br>ST：未自算（非 3.8 五標的）。跳空 +0.8248%／盤中 +1.2688% ⇒ 約 60% 在盤中 ⇒ 盤中確有買盤。<br>關鍵價位：<b style='color:#f0b72f'>站上 215 才算延續；跌破 208.53（前收）即為一日行情。</b><br>5 日情境：Base 區間 205–215（50%）｜Bull 政府 AI 預算題材具體化 → 225（25%）｜Bear 隨高估值腿補跌 → 198（25%）<b style='color:#ff6b6b'>｜★所有情境都附帶同一個 caveat：驅動未查證，因此這些價位是技術性的，沒有基本面依據。</b>"
+    },
+    {
+     "sym": "TSLA",
+     "chg": "+0.8588%（387.54，prev 384.24，O 388.00）",
+     "analysis": "<b style='color:#f0b72f'>為何被選中：</b>追蹤庫中漲幅第二。<b style='color:#ff6b6b'>驅動：待查。</b>已查 Google News RSS／Yahoo search，未取得 12/30 具名催化。<br>跳空 +0.9785%／盤中 <b style='color:#ff6b6b'>-0.1186%</b> ⇒ <b style='color:#ff6b6b'>漲幅 100% 在跳空、盤中反而微跌 ⇒ 盤中沒有買盤、不可歸因於盤中資訊。</b><br>ST：未自算。關鍵價位：388.00（當日開盤 ＝ 當日高）為第一壓力；跌破 384.24（前收）＝ 跳空回補。<br>5 日情境：Base 380–395（55%）｜Bull 突破 395 → 410（20%）｜Bear 跳空回補後下探 370（25%）<b style='color:#ff6b6b'>｜caveat：2027/1/2 的交車數據日期仍未經一手確認（`date` 核出那天是週六）⇒ 不把它寫進行事曆當確定事件。</b>"
+    },
+    {
+     "sym": "MSFT",
+     "chg": "+0.0715%（462.17，prev 461.84，O 460.72）",
+     "analysis": "<b style='color:#f0b72f'>為何被選中：</b>大型科技（MSFT/GOOGL/META/AMZN/NVDA）中<b>唯一收紅</b>者 —— 這個「唯一」比漲幅本身有資訊。<b style='color:#ff6b6b'>但幅度 +0.07% 完全在雜訊內 ⇒ 不給任何理由，也不寫「抗跌」這種敘事。</b><br>跳空 -0.2425%／盤中 +0.3147% ⇒ 低開高走，盤中買盤略強於賣壓。<br>ST：未自算。關鍵價位：465 為壓力、455 為支撐（整數關卡，非 VPVR 實算 ⇒ <b style='color:#f0b72f'>已標明為 fallback，因 MSFT 非 3.8 五標的、本期未對其跑 vpvr。</b>）<br>5 日情境：Base 455–468（60%）｜Bull 隨大盤反彈 → 475（20%）｜Bear 隨估值腿補跌 → 445（20%）"
+    }
+   ],
+   "losers": [
+    {
+     "sym": "NVDA",
+     "chg": "-2.4552%（136.67，prev 140.11，O 140.39）",
+     "analysis": "<b style='color:#f0b72f'>為何被選中：</b>AI 核心跌幅最大，且是整個半導體腿的領跌者。<b style='color:#2ecc71'>驅動（分層）：</b>（a）<b style='color:#2ecc71'>已查證且可歸因：</b>FOMC 紀要全鷹（19:00Z），跳空 +0.1998%／盤中 <b>-2.6498%</b> ⇒ <b style='color:#2ecc71'>跌幅 100% 在盤中、在紀要之後 ⇒ 時間軸支持歸因於紀要。</b>（b）<b style='color:#ff6b6b'>已查證但不可用來解釋 12/30 收盤：</b>1/1 晶片出口管制法生效（CBS 12/30 <b>21:40:00Z</b>）＋ 中國 measured retaliation（Bloomberg 12/30 <b>23:38:35Z</b>）<b style='color:#ff6b6b'>——兩則印次都在 16:00 EST（21:00Z）收盤之後 ⇒ 它們是 12/31 與 1/4 的風險，不是 12/30 的原因。</b><br>ST：未自算（非 3.8 五標的）。配對量：AMD -0.8177%、AVGO -1.0779%、MU -1.9836%、SOXX -1.5360%、SMH -1.5517% ⇒ <b style='color:#f0b72f'>NVDA 跌幅是腿平均的約 1.6 倍 ⇒ 有個股層的額外賣壓，但我查不到它的具名來源 ⇒ 那一部分記「待查」。</b><br>入場/止損/目標（偏空續跌情境）：入場 跌破 136.00｜止損 140.11（前收）｜目標 132.00 → 128.00｜風報比 (136-128)/(140.11-136) ＝ <b>1.95:1</b><br>5 日情境：Base 132–140（40%）｜Bear 1/4 政策定價日跳空下殺 → 125（35%）｜Bull 超跌反彈 → 145（25%）"
+    },
+    {
+     "sym": "META",
+     "chg": "-2.3377%（705.19，prev 722.07，O 720.55）",
+     "analysis": "<b style='color:#f0b72f'>為何被選中：</b>大型科技跌幅第二。<b style='color:#f0b72f'>驅動：部分可歸因、部分待查。</b>跳空 -0.2106%／盤中 <b>-2.1322%</b> ⇒ 跌幅幾乎全在盤中、在紀要之後 ⇒ <b style='color:#ff6b6b'>紀要可解釋「高估值腿一起跌」這一層；但 META -2.34% 大於 QQQ -0.7544% 達 1.58pp，這個超額部分我查不到具名催化 ⇒ 待查。</b><br>ST：未自算。配對量：GOOGL -1.2257%、AMZN -0.7847%、MSFT +0.0715% ⇒ <b style='color:#f0b72f'>同為大型科技但分散度很大（+0.07% 到 -2.34%）⇒ 本期不是「大型科技被統一殺估值」，是個股分化。</b><br>入場/止損/目標（偏空）：入場 跌破 700（整數關卡，fallback ⇒ 本期未對 META 跑 vpvr）｜止損 722.07｜目標 680 → 660｜風報比 (700-660)/(722.07-700) ＝ <b>1.81:1</b><br>5 日情境：Base 690–720（45%）｜Bear 破 700 → 660（30%）｜Bull 反彈回 730（25%）"
+    },
+    {
+     "sym": "MU",
+     "chg": "-1.9836%（698.22，prev 712.35，O 716.28）",
+     "analysis": "<b style='color:#f0b72f'>為何被選中：</b>記憶體腿的代表，且直接否證上期的讀法。<b style='color:#ff6b6b'>★跨期更正：</b>上期我記「MU 連七跌後首度翻正」並把它當作記憶體腿可能落底的訊號；<b style='color:#ff6b6b'>12/30 又跌 1.98% ⇒ 12/29 的翻正是單日反彈，不是落底。</b><br>驅動：跳空 +0.5517%／盤中 <b>-2.5214%</b> ⇒ 跌幅全在盤中、在紀要之後，與整個半導體腿同步 ⇒ <b style='color:#f0b72f'>可歸因於紀要 ＋ 腿層級賣壓；CXMT 供給衝擊的說法本期未取得新的一手印次 ⇒ 不重複沿用。</b><br>ST：未自算。配對量：EWY -0.9050%（南韓，SK 海力士/三星的代理）⇒ <b style='color:#f0b72f'>MU 跌幅是 EWY 的 2.2 倍 ⇒ 若是全球記憶體供需問題，南韓不該只跌一半 ⇒ 有 MU 個股成分，來源待查。</b><br>入場/止損/目標（偏空）：入場 跌破 695｜止損 712.35｜目標 675 → 660｜風報比 (695-660)/(712.35-695) ＝ <b>2.02:1</b><br>5 日情境：Base 680–715（40%）｜Bear 1/4 政策日 → 650（35%）｜Bull 反彈 730（25%）<b style='color:#aaa'>｜注意：MU 的股息發放日是 2027-01-13（$0.60，非除息日）⇒ 不影響本週價格。</b>"
+    }
+   ],
+   "quick": [
+    {
+     "sym": "S (SentinelOne)",
+     "price": "39.41",
+     "chg": "+7.7365%",
+     "dir": "強多",
+     "levels": "跳空 +2.9798% / 盤中 +4.6191%（61% 在盤中）",
+     "note": "<b style='color:#2ecc71'>資安腿漲最多；盤中占比高 ⇒ 個股層仍有盤中資訊</b>"
+    },
+    {
+     "sym": "RPD",
+     "price": "23.90",
+     "chg": "+5.0088%",
+     "dir": "強多",
+     "levels": "O 23.20 / prev 22.76",
+     "note": "資安腿"
+    },
+    {
+     "sym": "NET",
+     "price": "417.01",
+     "chg": "+4.8976%",
+     "dir": "強多",
+     "levels": "O 407.755 / prev 397.54",
+     "note": "資安腿"
+    },
+    {
+     "sym": "OKTA",
+     "price": "254.05",
+     "chg": "+4.7629%",
+     "dir": "強多",
+     "levels": "O 248.07 / prev 242.50",
+     "note": "資安腿｜Ackman 點名之一"
+    },
+    {
+     "sym": "TENB",
+     "price": "62.28",
+     "chg": "+4.6547%",
+     "dir": "強多",
+     "levels": "O 61.36 / prev 59.51",
+     "note": "資安腿"
+    },
+    {
+     "sym": "QLYS",
+     "price": "256.69",
+     "chg": "+3.8768%",
+     "dir": "多",
+     "levels": "O 252.11 / prev 247.11",
+     "note": "資安腿"
+    },
+    {
+     "sym": "ZS",
+     "price": "304.39",
+     "chg": "+3.6362%",
+     "dir": "多",
+     "levels": "O 302.00 / prev 293.71",
+     "note": "資安腿"
+    },
+    {
+     "sym": "CRWD",
+     "price": "272.10",
+     "chg": "+3.4090%",
+     "dir": "多",
+     "levels": "O 272.00 / prev 263.13",
+     "note": "資安腿｜Ackman 點名之一"
+    },
+    {
+     "sym": "CHKP",
+     "price": "195.93",
+     "chg": "+3.2787%",
+     "dir": "多",
+     "levels": "O 193.75 / prev 189.71",
+     "note": "資安腿"
+    },
+    {
+     "sym": "FTNT",
+     "price": "214.82",
+     "chg": "+3.2739%",
+     "dir": "多",
+     "levels": "O 212.002 / prev 208.01",
+     "note": "資安腿"
+    },
+    {
+     "sym": "PANW",
+     "price": "522.92",
+     "chg": "+2.9958%",
+     "dir": "多",
+     "levels": "O 516.85 / prev 507.71",
+     "note": "資安腿｜Ackman 點名之一"
+    },
+    {
+     "sym": "AKAM",
+     "price": "125.32",
+     "chg": "+2.7213%",
+     "dir": "多",
+     "levels": "O 125.83 / prev 122.00",
+     "note": "資安腿｜<b style='color:#2ecc71'>12/12 具名成分股全紅第二日</b>"
+    },
+    {
+     "sym": "HACK",
+     "price": "162.03",
+     "chg": "+3.6992%",
+     "dir": "多",
+     "levels": "超額 +4.6038pp vs SPY",
+     "note": "資安腿 ETF（配對量）"
+    },
+    {
+     "sym": "CIBR",
+     "price": "124.30",
+     "chg": "+3.0338%",
+     "dir": "多",
+     "levels": "超額 <b style='color:#2ecc71'>+3.9384pp</b> vs SPY",
+     "note": "<b style='color:#2ecc71'>通過上期事前門檻 ≥+2.00pp</b>"
+    },
+    {
+     "sym": "SECZ",
+     "price": "5.07",
+     "chg": "-3.9773%",
+     "dir": "空",
+     "levels": "資安反向 ETF",
+     "note": "資安腿的鏡像配對量"
+    },
+    {
+     "sym": "GOOGL",
+     "price": "282.05",
+     "chg": "-1.2257%",
+     "dir": "弱",
+     "levels": "超額 -0.3211pp vs SPY",
+     "note": "<b style='color:#f0b72f'>與資安腿反向 ⇒ 支持「資安受益、Google 受害」的分化讀法</b>"
+    },
+    {
+     "sym": "CRWV",
+     "price": "53.82",
+     "chg": "-4.6759%",
+     "dir": "強空",
+     "levels": "AI 基建信用個股",
+     "note": "<b style='color:#f0b72f'>股權端最深跌幅，但信用端（HY 五日收斂）未背書；HY 為 T+1 不含 12/30</b>"
+    },
+    {
+     "sym": "IWM",
+     "price": "262.45",
+     "chg": "-1.5492%",
+     "dir": "空",
+     "levels": "羅素 2000",
+     "note": "<b style='color:#ff6b6b'>本期跌最多的大類 ⇒ 分化在規模而非權重法</b>"
+    },
+    {
+     "sym": "RSP",
+     "price": "215.38",
+     "chg": "-0.9200%",
+     "dir": "空",
+     "levels": "等權 S&P",
+     "note": "只輸市值權 SPY 0.0154pp ⇒ 非廣度單獨惡化"
+    },
+    {
+     "sym": "SMH",
+     "price": "437.14",
+     "chg": "-1.5517%",
+     "dir": "空",
+     "levels": "半導體 ETF",
+     "note": "與 SOXX 同步（-1.5360%）"
+    },
+    {
+     "sym": "QQQ",
+     "price": "669.63",
+     "chg": "-0.7544%",
+     "dir": "弱",
+     "levels": "跌幅小於 SPY",
+     "note": "<b style='color:#f0b72f'>本期不是純估值殺（QQQ 跌得比 SPY 少）</b>"
+    },
+    {
+     "sym": "INTC",
+     "price": "56.57",
+     "chg": "-1.6174%",
+     "dir": "空",
+     "levels": "O 57.775 / prev 57.50",
+     "note": "半導體腿"
+    },
+    {
+     "sym": "QCOM",
+     "price": "160.38",
+     "chg": "-1.6556%",
+     "dir": "空",
+     "levels": "O 164.11 / prev 163.08",
+     "note": "半導體腿"
+    },
+    {
+     "sym": "AVGO",
+     "price": "393.69",
+     "chg": "-1.0779%",
+     "dir": "弱",
+     "levels": "O 399.75 / prev 397.98",
+     "note": "<b style='color:#aaa'>12/31 為股息發放日 $2.67（非除息日）⇒ 不影響價格</b>"
+    },
+    {
+     "sym": "TSM",
+     "price": "341.38",
+     "chg": "-0.3532%",
+     "dir": "弱",
+     "levels": "O 349.74 / prev 342.59",
+     "note": "半導體腿跌最少；1/1 管制法未定價"
+    },
+    {
+     "sym": "AMD",
+     "price": "473.05",
+     "chg": "-0.8177%",
+     "dir": "弱",
+     "levels": "O 479.655 / prev 476.95",
+     "note": "半導體腿"
+    },
+    {
+     "sym": "AMZN",
+     "price": "271.84",
+     "chg": "-0.7847%",
+     "dir": "弱",
+     "levels": "O 274.22 / prev 273.99",
+     "note": "大型科技"
+    },
+    {
+     "sym": "EWY",
+     "price": "123.73",
+     "chg": "-0.9050%",
+     "dir": "弱",
+     "levels": "南韓 ETF",
+     "note": "<b style='color:#f0b72f'>MU 跌幅是其 2.2 倍 ⇒ MU 有個股成分</b>"
+    },
+    {
+     "sym": "BMNR",
+     "price": "12.55",
+     "chg": "-1.5686%",
+     "dir": "空",
+     "levels": "加密代理股",
+     "note": "收盤在 BTC 盤後上漲之前 ⇒ 時間差非背離"
+    },
+    {
+     "sym": "MP",
+     "price": "42.05",
+     "chg": "-1.6834%",
+     "dir": "空",
+     "levels": "稀土龍頭",
+     "note": "REMX -0.2112% ⇒ ETF 與個股量級差 8 倍 ⇒ 個股故事"
+    },
+    {
+     "sym": "REMX",
+     "price": "47.24",
+     "chg": "-0.2112%",
+     "dir": "弱",
+     "levels": "稀土 ETF",
+     "note": "中國擴大禁稀土仍停在 reportedly（未成公告）"
+    },
+    {
+     "sym": "KORU",
+     "price": "5.80",
+     "chg": "-2.8476%",
+     "dir": "空",
+     "levels": "南韓 3x",
+     "note": "約為 EWY（-0.905%）的 3.1 倍 ⇒ 槓桿倍數吻合，無額外異常"
+    },
+    {
+     "sym": "EWJ",
+     "price": "89.78",
+     "chg": "+0.1338%",
+     "dir": "平",
+     "levels": "日本 ETF",
+     "note": "<b style='color:#f0b72f'>全球唯一收紅的主要區域；但 JP30Y +5.6bp ⇒ 股債不同調</b>"
+    },
+    {
+     "sym": "HYG",
+     "price": "76.08",
+     "chg": "-0.2622%",
+     "dir": "弱",
+     "levels": "高收益債 ETF",
+     "note": "<b style='color:#2ecc71'>同日信用代理：僅跌 SPY 跌幅的 29%</b>"
+    },
+    {
+     "sym": "JNK",
+     "price": "91.07",
+     "chg": "-0.2847%",
+     "dir": "弱",
+     "levels": "高收益債 ETF",
+     "note": "<b style='color:#2ecc71'>僅跌 SPY 跌幅的 31% ⇒ 信用未跟上股票</b>"
+    },
+    {
+     "sym": "TLT",
+     "price": "79.17",
+     "chg": "-0.3524%",
+     "dir": "弱",
+     "levels": "20 年期公債 ETF",
+     "note": "長端小跌，與 ^TYX +1.1bp 一致"
+    },
+    {
+     "sym": "IEF",
+     "price": "90.54",
+     "chg": "+0.0331%",
+     "dir": "平",
+     "levels": "7-10 年公債 ETF",
+     "note": "中段幾乎不動，與 ^TNX -0.8bp 一致"
+    },
+    {
+     "sym": "TIP",
+     "price": "103.97",
+     "chg": "-0.0673%",
+     "dir": "平",
+     "levels": "抗通膨債 ETF",
+     "note": "與 DFII10 +2bp 一致"
+    },
+    {
+     "sym": "IBIT",
+     "price": "27.30",
+     "chg": "+0.7008%",
+     "dir": "多",
+     "levels": "BTC 現貨 ETF",
+     "note": "<b style='color:#f0b72f'>收盤在 BTC 盤後上漲之前 ⇒ 不反映 +5.6%；淨流量本期未取得</b>"
+    },
+    {
+     "sym": "ETHA",
+     "price": "35.21",
+     "chg": "+1.6161%",
+     "dir": "多",
+     "levels": "ETH 現貨 ETF",
+     "note": "<b style='color:#ff6b6b'>超額 +0.92pp vs IBIT，但同樣在漲幅之前 ⇒ 時間軸不支持當作 ETH 超額的原因</b>"
+    }
+   ]
+  }
+ },
+ "targets_38": {
+  "XAU": {
+   "patterns": "patterns.py 日線三組：末根（進行中，C 3,538.76）<b>無明顯型態</b>｜前一根（完整，C 3,527.05）<b>無明顯型態</b>｜再前一根（C 3,547.66）<b style='color:#ff6b6b'>收盤光頭光腳（bear）＋長線（bear）</b> ⇒ 方向 bias：<b style='color:#ff6b6b'>偏空（但訊號已在兩根前，近兩根無新訊號）</b>",
+   "supertrend": "1d 中性（c 3,538.9 / U 3,779.9 / L 3,277.9 / ATR 83.67）｜4h 中性（c 3,538.9 / U 3,617.0 / L 3,440.9 / ATR 29.35）｜1h 中性（c 3,538.9 / U 3,564.2 / L 3,513.8 / ATR 8.40）⇒ 三框全中性、無共振",
+   "sr": "VPVR（幣安 XAUUSDT，兩層週期並報）<br>・波段層 180 日：POC 4,139.70｜VA 3,723.53–4,483.50（70%）｜<b>壓力區（上）：3,633.06(HVN)、3,723.53(VAL)、4,139.70(POC)、4,356.84(HVN)</b>｜<b style='color:#ff6b6b'>支撐區（下）：—（現價已在 VA 之下，下方無合格節點）</b>｜LVN 真空帶：3,488.30、3,850.19、3,958.76、4,248.27、4,573.97<br>・<b style='color:#ff6b6b'>現價 3,538.79 位於 VA 之下（偏空／支撐在 VAL 3,723.53 之上，等於沒有上方支撐可言）</b><br>・<b style='color:#f0b72f'>bins 口徑（規則㉖）：本期 XAU 走 vpvr.py 預設 bins=24；對照帶寬 ATR14 59.8194 ⇒ 等效 bin 寬約 (4,483.50-3,723.53)/24 ⇒ 已在工具輸出中印出，未讓工具自選。</b><br><b style='color:#f0b72f'>★S/R 鐵則：POC/HVN ＝ 成交量密集 ＝ 均值回歸磁吸，只在平衡/區間盤穩健，強趨勢盤會直接棄守 ⇒ 必配 SuperTrend/regime 當閘門，不得把『價格必走向密集區』寫成結論。LVN 真空帶只用於風控（別掛單在裡面），不當進場方向。</b>",
+   "bias": "條件式：<b style='color:#2ecc71'>站上 3,576.80（寬帶上緣）且 4h ST 轉 LONG（需 c>3,617.0）才偏多</b>→ 目標 3,633.06(HVN) → 3,723.53(VAL)；<b style='color:#ff6b6b'>跌破 3,499.04（寬帶下緣）才偏空</b>→ 目標 3,488.30(LVN，快穿) → 3,450。<b style='color:#aaa'>兩線之間（3,499.04–3,576.80）＝ 不報方向、不進場。</b><b style='color:#2ecc71'>★本期新增的可歸因機制（前十一期都沒有）：Reuters 12/30 20:03:46Z「Fed's hawkish tilt, dollar strength」＋ DXY 12/30 收 106.98（+0.159%，新高收盤）＋ GC=F 3,533.60 為 5.7 週新低（上一次更低收盤 2026-11-20 的 3,515.40，已獨立核對）⇒ 偏空側有了一手來源。</b>"
+  },
+  "XAG": {
+   "patterns": "patterns.py 日線三組：末根（進行中，C 40.63）<b style='color:#2ecc71'>母子（bull）</b>｜前一根（完整，C 40.50）<b>無明顯型態</b>｜再前一根（C 41.20）<b style='color:#ff6b6b'>收盤光頭光腳（bear）</b>｜radar 另報：<b style='color:#2ecc71'>錘子線（bull）＋母子（bull），且判定在籌碼區低檔 ⇒ 反轉意義較強</b> ⇒ 方向 bias：<b style='color:#f0b72f'>低檔承接型訊號（bull），但需價格確認</b>",
+   "supertrend": "1d 中性（c 40.6 / U 48.1 / L 32.8 / ATR 2.54）｜4h 中性（c 40.6 / U 42.4 / L 38.5 / ATR 0.66）｜1h 中性（c 40.6 / U 41.2 / L 40.0 / ATR 0.20）⇒ 三框全中性",
+   "sr": "VPVR（幣安 XAGUSDT，兩層週期並報）<br>・波段層：POC 42.4162｜VA 40.1294–61.1681（70%）｜<b>壓力區（上）：42.4162(POC)、57.9665(HVN)、61.1681(VAH)、65.2843(HVN)</b>｜<b style='color:#2ecc71'>支撐區（下）：40.1294(VAL)</b>｜LVN 真空帶：39.6721、47.9046、50.6487、52.4782、55.2224、62.5401<br>・<b style='color:#f0b72f'>現價 40.5900 位於 VA 之內（區間，POC 42.4162 為多空分界）；距 VAL 僅 +1.15% ⇒ 貼著下緣</b><br>・radar 口徑的 VA 為 41.51–46.46（不同視窗）⇒ <b style='color:#f0b72f'>radar 判「跌破 VA 下緣」、vpvr 判「VA 內貼下緣」，兩者並陳不強行統一（視窗長度不同）。</b><br>・bins 口徑（規則㉖）：vpvr.py 預設 bins=24，已於工具輸出印出。<br><b style='color:#f0b72f'>★S/R 鐵則：POC/HVN ＝ 成交量密集 ＝ 均值回歸磁吸，只在平衡/區間盤穩健，強趨勢盤會直接棄守 ⇒ 必配 SuperTrend/regime 當閘門，不得把『價格必走向密集區』寫成結論。LVN 真空帶只用於風控（別掛單在裡面），不當進場方向。</b>",
+   "bias": "條件式：<b style='color:#2ecc71'>站上 41.5213（寬帶上緣）且 XAU 同步站上 3,576.80 才偏多</b>→ 目標 42.4162(POC)；<b style='color:#ff6b6b'>跌破 39.7587（寬帶下緣）才偏空</b>→ 目標 39.6721(LVN，快穿) → 38.50(4h ST 下軌)。<b style='color:#aaa'>兩線之間 ＝ 不報方向（連續第四期無法定性）。</b><b style='color:#2ecc71'>★本期新增的結構：屬性疑似「盤別相依」——12/30 現貨盤兩條腿都否證（HG=F +1.0134% 而 SI=F -2.0884%、輸 GC=F 1.2299pp），但盤後對齊窗內白銀 +0.395% 與金 +0.376% 同量級 ⇒ 下期須分盤別結算，不再把兩者混成一個「白銀」。</b>"
+  },
+  "SOXX": {
+   "patterns": "patterns.py（Yahoo 日線；<b style='color:#f0b72f'>★依規則㉒以 v7 補上 v8 缺失的 12/30 列：O 140.90 / H 141.27 / L 136.73 / C 137.82 / V 16,737,339</b>）三組：末根（C 137.82）<b style='color:#2ecc71'>Hikkake 陷阱（bull）</b>｜前一根（C 139.97）<b>無明顯型態</b>｜再前一根（C 142.61）<b style='color:#f0b72f'>吞沒（bull）＋鑷頂（bear）</b>（方向矛盾，不採） ⇒ 方向 bias：<b style='color:#ff6b6b'>Hikkake(bull) ＝ 假突破後反向，技術上偏多；但與基本面（1/1 晶片管制法生效）方向相反 ⇒ 不據此報多</b>",
+   "supertrend": "★本期已自算三框（上期 4h/1h 誠實標為未取得，本期補上）：<b>1d 中性（c 139.97 / U 155.56 / L 126.11 / ATR 4.91，751 根 3y 日線）</b>｜<b>4h 中性（c 137.69 / U 150.63 / L 124.84 / ATR 4.30，1,271 根，由 1h 重採樣）</b>｜<b>1h 中性（c 137.82 / U 144.57 / L 131.07 / ATR 2.25，5,086 根）</b> ⇒ 三框全中性<b style='color:#f0b72f'>（caveat：4h 由 1h 重採樣而非交易所原生 4h 棒，端點對齊可能與券商平台有數分鐘差）</b>",
+   "sr": "VPVR（Yahoo 日線 OHLCV 餵 vpvr.vpvr → sr_zones，兩層週期並報）<b style='color:#2ecc71'><br>・★bins 口徑（規則㉖，本期改為固定 bin 寬並印出，不讓工具自選）：固定 bin 寬 $2.00。</b><br>・波段層 180 日（區間 118.18–218.65 ＝ 100.47 ⇒ bins=50，實際 bin_width 2.0094）：POC 171.43｜VA 144.30–202.57｜<b>壓力區（上）：139.28(HVN)、144.30(VAL)、149.33(HVN)、171.43(POC)</b>｜<b style='color:#2ecc71'>支撐區（下）：133.25(HVN)</b>｜LVN：121.19、147.32、151.34、155.35、161.38、197.55、211.62、213.63｜<b style='color:#ff6b6b'>現價 137.82 位於 VA 之下</b><br>・週期層 90 日（區間 118.18–198.81 ＝ 80.63 ⇒ bins=40，實際 bin_width 2.0158）：POC 139.35｜VA 126.24–168.58｜<b>壓力區（上）：139.35(POC)、149.43(HVN)、153.46(HVN)、168.58(VAH)</b>｜<b style='color:#2ecc71'>支撐區（下）：133.30(HVN)、126.24(VAL)</b>｜LVN：123.22、151.44、155.47、161.52、179.66｜<b style='color:#f0b72f'>現價 137.82 位於 VA 之內（貼 POC 139.35 下方 1.10%）</b><b style='color:#f0b72f'><br>・★bins 敏感度（上期的爭議已用固定 bin 寬解決，但仍揭露）：180 日 VAL 在 bins 24/33/50/100 分別為 139.11／142.54／144.30／144.30 ⇒ 50 與 100 收斂同值，故 $2.00 bin 寬（=50 bins）為穩定區；90 日 VAL 為 128.26／127.95／127.86／121.41 ⇒ 90 日窗在 bins=100 不穩定，故採 40 bins。</b><br><b style='color:#f0b72f'>★S/R 鐵則：POC/HVN ＝ 成交量密集 ＝ 均值回歸磁吸，只在平衡/區間盤穩健，強趨勢盤會直接棄守 ⇒ 必配 SuperTrend/regime 當閘門，不得把『價格必走向密集區』寫成結論。LVN 真空帶只用於風控（別掛單在裡面），不當進場方向。</b>",
+   "bias": "條件式：<b style='color:#2ecc71'>站上 144.30（180 日 VAL）才偏多</b>→ 目標 149.33(HVN) → 171.43(POC)；<b style='color:#ff6b6b'>跌破 133.25/133.30（兩視窗 HVN 重合帶）才偏空</b>→ 目標 126.24(90 日 VAL) → 123.22(LVN，快穿)。<b style='color:#aaa'>現價 137.82 在 133.3–144.3 之間 ＝ 不報方向。</b><b style='color:#ff6b6b'>★關鍵事件閘門：1/1（五）晶片出口管制法生效（CBS 12/30 21:40:00Z），而 1/1–1/3 美股不開市 ⇒ 1/4（一）開盤是真正的定價日。</b><b style='color:#f0b72f'>技術面 Hikkake(bull) 與事件面（管制法生效＋中國 measured retaliation）方向相反 ⇒ 兩者並陳，不強行統一；在 1/4 開盤前不以技術訊號報方向。</b><br><b style='color:#ff6b6b'>★MA 口徑更正：MA50 144.8260 ＜ MA200 163.8234，缺口 -18.9974。我原本寫的 -18.28 是 12/29 的值被標成 12/30（規則㉒第二次踩到），已用 v7 的 12/30 收盤補齊後重算。</b>"
+  },
+  "BTC": {
+   "patterns": "patterns.py 日線三組：末根（進行中，C 50,795.50）<b style='color:#2ecc71'>三外部（bull）</b>｜前一根（完整，C 49,979.70）<b style='color:#2ecc71'>收盤光頭光腳（bull）＋長線（bull）＋吞沒（bull）</b>｜再前一根（C 48,052.40）<b>無明顯型態</b> ⇒ 方向 bias：<b style='color:#2ecc71'>連兩根多方反轉型態（吞沒 → 三外部 ＝ 反轉確認序列）</b><b style='color:#f0b72f'>｜radar 的位置修飾：「非低檔，弱化」——因現價 50,747.80 在 URPD 最大成本簇 POC 65,408.82 之下但不在極低檔 ⇒ 反轉型態的意義被打折。</b>",
+   "supertrend": "1d 中性（c 50,910.5 / U 58,022.1 / L 43,642.5 / ATR 2,396.59）｜4h 中性（c 50,918.5 / U 54,422.7 / L 47,241.9 / ATR 1,196.80）｜1h 中性（c 50,911.6 / U 52,073.2 / L 49,523.4 / ATR 424.96）⇒ <b style='color:#aaa'>三框全中性——即使 +5.6%，距 1d 上軌仍有 13.97%、距下軌 14.27% ⇒ 本次上漲完全沒有改變趨勢框架</b>",
+   "sr": "VPVR（幣安 BTCUSDT，兩層週期並報）<br>・波段層：POC 63,508.75｜VA 40,797.10–76,902.80（70%）｜<b>壓力區（上）：60,014.65(HVN)、63,508.75(POC)、76,902.80(VAH)、80,979.25(HVN)</b>｜<b style='color:#2ecc71'>支撐區（下）：47,202.95(HVN)、40,797.10(VAL)</b>｜LVN 真空帶：53,026.45、55,355.85、56,520.55、68,167.55、71,661.65<br>・<b style='color:#f0b72f'>現價 50,754.00 位於 VA 之內（區間，POC 63,508.75 為多空分界，現價在其下 20.1%）</b><br>・<b style='color:#f0b72f'>★上方最近的 LVN 是 53,026.45 ＝ 距現價僅 +4.47%：若站穩寬帶上緣 52,644.54，53,026–55,355 這一段是真空帶（快穿區），價格可能很快走完 ⇒ 這是「風控資訊」不是「方向預測」。</b><br>・bins 口徑（規則㉖）：vpvr.py 預設 bins=24，已於工具輸出印出。<br>・radar 內建 VA 為 43,761.92–52,859.21、POC 47,741.98（不同視窗）⇒ 僅為輔，不取代 vpvr。<br><b style='color:#f0b72f'>★S/R 鐵則：POC/HVN ＝ 成交量密集 ＝ 均值回歸磁吸，只在平衡/區間盤穩健，強趨勢盤會直接棄守 ⇒ 必配 SuperTrend/regime 當閘門，不得把『價格必走向密集區』寫成結論。LVN 真空帶只用於風控（別掛單在裡面），不當進場方向。</b>",
+   "bias": "條件式：<b style='color:#2ecc71'>站穩 51,573.94（窄帶上緣）＋ Waystone 共識無破裂印次 ⇒ 偏多</b>→ 目標 52,644.54(寬帶上緣) → 53,026.45(LVN，快穿) → 55,355.85(LVN)；<b style='color:#ff6b6b'>跌破 49,075.86（寬帶下緣）＝ 事件條件式的作廢線 ⇒ 偏空</b>→ 目標 47,202.95(HVN) → 46,211.73(URPD LVN)。<b style='color:#ff6b6b'>★但本期必須附一條風險修正：即使偏多成立，上方已經擁擠——40 根同窗名目 OI +$377.7M（+6.543%）、funding 為正（多頭付錢給空頭、分位 65.0）⇒ 這是「新多頭加槓桿」而非「空單回補」，殺多風險比我上一版寫的高得多。</b><b style='color:#f0b72f'>追高的風報比也不及格：(52,644.54-51,573.94)/(51,573.94-50,146.46) ＝ 0.75:1。較佳的進場是回測 50,146.46 不破（2.33:1）。</b>",
+   "urpd_html": "<div class=\"urpd-box\">🪙 BTC 成本分布代理（URPD proxy）<br>⚠ 交易所成交量(USD)成本代理（視窗 2023-03-06→2026-12-28）；非鏈上真 URPD，真鏈上請用 Glassnode/CoinGlass<br>最大成本簇 POC 65,408.82 ｜ 價值區 VA 55,810.27–117,667.59（70%）<br>壓力區（上）：55,810.27(VAL)、65,408.82(POC)、80,339.90(HVN)、86,738.93(HVN)<br>支撐區（下）：29,147.64(HVN)<br>真空帶 LVN（快穿）：24,881.62、33,413.66、46,211.73、54,743.77、76,073.88、88,871.94<br>現價在最大成本簇之下（成本簇為壓力，偏空結構）<br>現價 50,938.50：本視窗約 25% 成交量在下方、75% 在上方　⚠此為『視窗內成交量-時間加權』非真實持幣成本；近 ATH 時下方%會機械趨近 100%，不可當『供給在獲利%』、不可與鏈上 URPD 類比</div>"
+  },
+  "MSTR": {
+   "patterns": "patterns.py 日線三組（幣安 MSTRUSDT）：末根（進行中，C 66.24）<b style='color:#ff6b6b'>Hikkake 陷阱（bear）</b>｜前一根（完整，C 64.87）<b style='color:#ff6b6b'>跳空三法（bear）＋鑷頂（bear）</b>｜再前一根（C 62.79）<b>無明顯型態</b> ⇒ 方向 bias：<b style='color:#ff6b6b'>連兩根空方型態，且 radar 判「在籌碼區高檔，反轉意義強」——與價格 +5.0% 完全相反</b><b style='color:#f0b72f'>｜★並與美股正規時段的形狀一致：12/30 開 64.28（跳空 +2.6673%）→ 收 62.42（盤中 -2.8936%）、H 65.46 / L 61.7399 ＝ 高開低走整日流失，與資安腿（開高守住）正好是鏡像。</b>",
+   "supertrend": "1d 中性（幣安 MSTRUSDT；radar 口徑 1d/4h/1h 全中性，ATR14 日線 ＝ 4.9558）｜窄帶 65.0415–67.6185（±1.2885 ＝ ±1.943%）／寬帶 63.1087–69.5513（±3.2213 ＝ ±4.856%）",
+   "sr": "VPVR（幣安 MSTRUSDT，兩層週期並報）<br>・波段層：POC 60.6621｜VA 51.7400–130.25（70%）｜<b>壓力區（上）：82.0750(HVN)、96.3503(HVN)、130.25(VAH)、139.18(HVN)</b>｜<b style='color:#2ecc71'>支撐區（下）：60.6621(POC)、51.7400(VAL)</b>｜LVN 真空帶：74.9374、89.2126、110.63、149.88、157.02<br>・<b style='color:#f0b72f'>現價 66.2000 位於 VA 之內（POC 60.6621 在其下 8.4% ＝ 下方磁吸）</b><br>・<b style='color:#ff6b6b'>★跨期注意：上期我指出「兩視窗 VPVR POC 60.66/61.00 與 12/31 Max Pain 61.00 重合」並據此訂了 60.66–61.00 的事前宣稱帶。本期 12/30 收 62.42（高於帶上緣 2.33%）、盤後鏡像已到 66.30 ⇒ 該宣稱大概率向上 OUT，12/31 收盤結算。</b><br>・bins 口徑（規則㉖）：vpvr.py 預設 bins=24，已於工具輸出印出。<br>・radar 內建 POC 64.93、VA 56.18–74.39（不同視窗）⇒ 僅為輔。<br><b style='color:#f0b72f'>★S/R 鐵則：POC/HVN ＝ 成交量密集 ＝ 均值回歸磁吸，只在平衡/區間盤穩健，強趨勢盤會直接棄守 ⇒ 必配 SuperTrend/regime 當閘門，不得把『價格必走向密集區』寫成結論。LVN 真空帶只用於風控（別掛單在裡面），不當進場方向。</b>",
+   "bias": "條件式（對 MSTR 本身的客觀 S/R，不假設任何人的持倉）：<b style='color:#2ecc71'>站上 69.5513（寬帶上緣）才偏多</b>→ 目標 74.9374(LVN，快穿) → 82.0750(HVN)；<b style='color:#ff6b6b'>跌破 63.1087（寬帶下緣）才偏空</b>→ 目標 60.6621(POC，且與 12/31 Max Pain 61.00 重合 ⇒ 雙重磁吸) → 51.7400(VAL)。<b style='color:#aaa'>兩線之間 ＝ 不報方向。</b><b style='color:#ff6b6b'>★型態（連兩根 bear ＋ Hikkake 在籌碼區高檔）與價格（+5.0%）方向相反，且正規時段是高開低走 ⇒ 技術面不支持追高。</b><b style='color:#f0b72f'>★MSTR 的方向在機制上由 BTC 決定（盤後鏡像與 BTC 同步），所以 BTC 的事件條件式（Waystone 共識破裂 ⇒ 作廢）同樣適用於它。</b>",
+   "options_html": "<div class=\"opt-box\">🎯 選擇權籌碼（Max Pain / OI 牆 / PCR / Gamma）<br>現價 62.42（Yahoo v7 延遲備援·gamma/delta 為 BS 自算近似；OI 為 T+1 結算，結構底稿非進場訊號）<br>最近到期 2026-12-31 Max Pain(磁吸價) 61.00<br>跨 3 個到期合算（2026-12-31, 2027-01-08, 2027-01-15）：<br>  Max Pain(合算參考，非單一到期) 63.00<br>  Call 牆(壓力) 71.00(OI 36,203)、65.00(OI 33,418)、110.00(OI 29,454)<br>  Put 牆(支撐) 40.00(OI 66,194)、45.00(OI 43,542)、50.00(OI 42,057)<br>  PCR  OI 0.73 ｜ Vol 0.51<br>  Gamma 近似 正γ(壓波動/黏著)；γ 牆 call 65.00 / put 60.00（假設做市商 long call/short put；量級參考、方向無法驗證）<br>  現價 vs 最近到期 Max Pain：高於 2.3%（若收斂有向下磁吸傾向，僅經驗傾向）</div>"
+  }
+ },
+ "s7_banks": {
+  "rows": [
+   {
+    "src": "Reuters（12/30 20:50:41Z）",
+    "view": "FOMC 12 月紀要顯示「strong lean to more rate hikes, heightened inflation concern」",
+    "impact": "<b style='color:#f0b72f'>已被市場定價在利率上（US5Y +4.6bp 為曲線最大），但未定價在股票上（SPY 紀要前 -1.0279% → 收盤 -0.9046%）</b>"
+   },
+   {
+    "src": "Bloomberg（12/30 19:53:10Z）",
+    "view": "「Fed Minutes Show All Officials Supported December Rate Hike」＝ 全票支持 12 月升息",
+    "impact": "一致性比預期高 ⇒ 支持腰部殖利率領漲的形狀"
+   },
+   {
+    "src": "FXStreet（12/30 19:15:58Z）",
+    "view": "「FOMC minutes show progress on lowering inflation stalled」＝ 通膨改善停滯",
+    "impact": "<b style='color:#ff6b6b'>這是對貴金屬最直接的逆風敘事（實質利率路徑上修），與 Reuters 20:03:46Z 的黃金機制一致</b>"
+   },
+   {
+    "src": "Reuters（12/30 20:03:46Z）",
+    "view": "「Gold wallows at five-week low on Fed's hawkish tilt, dollar strength」",
+    "impact": "<b style='color:#2ecc71'>★本期唯一兩端都查證得到的貴金屬機制：GC=F 3,533.60 確為 5.7 週新低（上次更低收盤 2026-11-20 的 3,515.40）＋ DXY 12/30 收 106.98（+0.159%，新高收盤）⇒ 我原本錯誤的 DXY -0.0093% 會假否證它</b>"
+   },
+   {
+    "src": "Bloomberg（12/30 23:38:35Z）",
+    "view": "「China Set to Start With Measured Retaliation Over US Chip Curbs」",
+    "impact": "<b style='color:#ff6b6b'>「measured」是關鍵字 ⇒ 不是全面報復；印次在 16:00 EST 收盤之後 ⇒ 完全未被 12/30 定價，是 1/4 的變數</b>"
+   },
+   {
+    "src": "CBS News（12/30 21:40:00Z）",
+    "view": "「A new law will bar advanced AI chip sales to China starting Jan. 1」",
+    "impact": "<b style='color:#ff6b6b'>1/1 硬生效，而 1/1–1/3 美股不開市 ⇒ 定價壓縮到 1/4 開盤</b>"
+   },
+   {
+    "src": "CoinDesk（12/30 21:43:03Z）＋ Bloomberg（12/31 00:57Z）",
+    "view": "「'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal」／「Bitcoin Reclaims $50,000 on Signs of Consensus on New Security」",
+    "impact": "<b style='color:#ff6b6b'>★時序必須誠實：BTC 的首腿在 21:10Z 就啟動（5m 量能 1,463 ＝ 前幾根的約 4.4 倍），到 21:40Z 已完成 +1.55% ⇒ 早於 CoinDesk 印次 33 分鐘 ⇒ 首腿驅動待查（新聞是下游）；22:10Z 那根（量能 11,469 ＝ 約 9 倍）晚於印次 27 分鐘 ⇒ 與新聞相容。</b><b style='color:#f0b72f'>並注意原文措辭：「in sight（在望）」＋「proposal（提案）」＋「initial（初版更新）」⇒ 定價的是治理不確定性下降，不是升級完成。</b>"
+   },
+   {
+    "src": "S3 Partners via TradingView（12/30 23:22:50Z）",
+    "view": "「Gemini Code Theft Triggers Cybersecurity Stock Rally: CRWD, OKTA, FTNT, PANW Longs Up Nearly $1B」",
+    "impact": "<b style='color:#f0b72f'>資安腿的量化配對量（空頭回補/多頭增持約 $1B）；但印次在收盤後 ⇒ 是對當日的事後量化，非當日催化</b>"
+   },
+   {
+    "src": "Anas Alhajji Substack（12/30 23:42:18Z）",
+    "view": "「A 5-Million-Barrel Head Fake: Why Today's EIA Report Is More Bullish Than It Looks」",
+    "impact": "<b style='color:#f0b72f'>具名異見（刻意納入以免單挑一家當共識）：組成支持它——Cushing -0.039M（前期 +1.218M，Newsquawk 15:50Z）、煉廠開工 -225,000 b/d（Oil & Gas Journal 19:32:34Z）</b>"
+   },
+   {
+    "src": "24/7 Wall St（12/30 12:03:00Z，盤前）",
+    "view": "「The S&P 500 and the Dow Just Flashed Death Crosses on the Same Day」",
+    "impact": "<b style='color:#2ecc71'>死亡交叉敘事在 12/30 開盤前就已公開 ⇒ 它不是我事後的解讀，而是當日盤前就在市場裡的資訊</b>"
+   }
+  ],
+  "options_structure": "<b style='color:#2ecc71'>★VIX 期限結構（正價差未反轉 ＝ 非恐慌）：</b>VIX9D 14.80（<b>+13.1499%</b>，prev 13.08）＜ VIX 16.82（+8.1672%）＜ VIX3M 19.12（+3.6314%）<b style='color:#2ecc71'> ⇒ 9 日 ＜ 30 日 ＜ 3 月 ＝ contango 完整，沒有逆價差 ⇒ 市場沒有在定價「立即的系統性事件」。</b><b style='color:#f0b72f'>但近端漲最兇（9D +13.15% ＞ 30D +8.17% ＞ 3M +3.63%）⇒ 不確定性集中在「未來 9 天」，而 1/4 正好落在這個窗裡。</b><br><b style='color:#ff6b6b'>★VIX 與紀要的時序（本期的核心更正）：</b>VIX 在紀要前（18:55Z）已 +9.7749%、收盤 +8.1672% ⇒ <b style='color:#ff6b6b'>波動率在紀要之後是「下降」的 -1.4646pp ⇒ 不可寫「紀要推升 VIX」。</b><br><b style='color:#ff6b6b'>★債券波動 vs 股票波動的分裂：</b>MOVE 88.6419（-0.557%，印次 12-30 16:17:15 EST ＝ 收盤後 17 分鐘的新鮮列，本期可裁決）<b style='color:#ff6b6b'>｜跨期更正：上期我記的 12/29 MOVE ＝ 89.6695 是 14:47Z 的盤中停滯列，真實收盤為 89.14。</b><br><b style='color:#2ecc71'>★加密隱含波動（連續十一期盲區已清除）：</b>Deribit DVOL BTC 60.05@21Z → 61.11@23Z → 58.11@01Z → <b>57.68@02Z</b>｜ETH 66.85@21Z → 67.94@23Z → <b>65.38@02Z</b><b style='color:#ff6b6b'>　★並撤回上一版的「五日分位 0.0」寫法：五日視窗的最高點 65.65@12-28 10Z 正是上期 banked 的壓力，分位只是在說「比上次恐慌低」，幾乎沒資訊 ⇒ 改報水位與路徑。路徑本身才是資訊：首腿 DVOL 升（+1.06 點）、之後崩（-3.43 點）⇒ 不是單純的 vol-crush，而是「先有不確定性、再被消化」。</b><br><b style='color:#f0b72f'>★MSTR 選擇權結構（口徑範圍必須講清楚，這是 reviewer 的指正）：</b>最近到期 2026-12-31 單一到期：Max Pain <b>61.00</b>；跨 3 個到期（12/31、2027-01-08、2027-01-15）合算：Max Pain 63.00、Call 牆 71.00(OI 36,203)／65.00(33,418)／110.00(29,454)、Put 牆 40.00(66,194)／45.00(43,542)／50.00(42,057)、<b style='color:#ff6b6b'>PCR OI 0.73 ／ PCR Vol 0.51（★此二者為「跨 3 到期合算」口徑；reviewer 以「僅 12/31 到期」重算得 PCR OI 0.8322／Vol 0.3791，且 110.00 不在 12/31 鏈中 ⇒ 兩套數字不矛盾，是口徑不同。本期起一律標明範圍。）</b>｜Gamma 近似：正 γ（壓波動/黏著），γ 牆 call 65.00 / put 60.00<b style='color:#f0b72f'>（假設做市商 long call/short put ⇒ 符號繫於持倉假設、方向無法驗證，只當量級參考）</b>｜現價（12/30 收 62.42）vs 12/31 Max Pain 61.00 ＝ 高於 2.33%<b style='color:#f0b72f'>（Max Pain 是機械磁吸傾向非預測；CBOE 主源 403 連續第二十一期 → Yahoo v7 備援，OI 為 T+1 結算 ＝ 結構底稿非即時訊號）</b><br><b style='color:#ff6b6b'>★SPX GEX／VIX 完整期限曲線：本期未取得</b>（已試 CBOE 公開端點 403、未取得免費 GEX 源；規則㉕揭露）"
+ },
+ "s8_calendar": {
+  "events": [
+   {
+    "date": "12/31（四）",
+    "event": "<b style='color:#ff6b6b'>★今日：2026 最後一個美股交易日。</b>美東 09:30 開盤 ＝ 台北 22:30；收盤 16:00 ＝ 台北 1/1 05:00（冬令）"
+   },
+   {
+    "date": "12/31（四）21:30",
+    "event": "美國初領失業金申請（美東 08:30 ＝ 台北 21:30，冬令 +1h）"
+   },
+   {
+    "date": "12/31（四）23:30",
+    "event": "EIA 天然氣庫存（美東 10:30）｜<b style='color:#aaa'>原油庫存已於 12/30 15:30:36Z 公布 ＝ +5M 桶（週結 12/25）</b>"
+   },
+   {
+    "date": "12/31（四）",
+    "event": "<b style='color:#f0b72f'>MSTR 選擇權到期 ＝ 上期事前宣稱⑥（收盤落在 60.66–61.00）的結算日；Max Pain 61.00，12/30 收 62.42 已高於帶上緣 2.33%</b>"
+   },
+   {
+    "date": "12/31（四）",
+    "event": "<b style='color:#f0b72f'>上期事前宣稱⑦（^DJI MA50−MA200 缺口 ≤-100 點）的結算日；12/30 進度 -79.3855，距門檻剩 20.61 點</b>"
+   },
+   {
+    "date": "1/1（五）",
+    "event": "<b style='color:#ff6b6b'>★兩件政策硬生效：①晶片出口管制法（禁先進 AI 晶片銷中，CBS 12/30 21:40:00Z）②五角大廈中國磁鐵禁令。美股休市（元旦）</b>"
+   },
+   {
+    "date": "1/1（五）09:45",
+    "event": "中國 12 月財新製造業 PMI（北京 09:45 ＝ 台北 09:45）"
+   },
+   {
+    "date": "1/2（六）～1/3（日）",
+    "event": "<b style='color:#ff6b6b'>美股連續休市（1/1 元旦 ＋ 週末）⇒ 跨三個日曆日的無交易窗，所有消息壓縮到 1/4 一次反映</b><b style='color:#f0b72f'>｜★Tesla 2026 Q4 交車數據的日期本期仍未經一手確認（`date` 核出 1/2 是週六）⇒ 不列為確定事件</b>"
+   },
+   {
+    "date": "1/4（一）",
+    "event": "<b style='color:#ff6b6b'>★真正的定價日：政策生效後第一個交易日。觀察 SOXX 開盤跳空、VIX 是否 ≥20、MOVE 是否補跳過 90</b>"
+   },
+   {
+    "date": "1/5（二）",
+    "event": "美國 12 月 ISM 製造業 PMI（美東 10:00 ＝ 台北 23:00）"
+   },
+   {
+    "date": "1/6（三）",
+    "event": "美國 11 月 JOLTS 職缺（美東 10:00 ＝ 台北 23:00）"
+   },
+   {
+    "date": "1/7（四）",
+    "event": "美國 ADP 就業（美東 08:15 ＝ 台北 21:15）＋ 初領失業金（21:30）"
+   },
+   {
+    "date": "1/8（五）",
+    "event": "<b style='color:#f0b72f'>美國 12 月非農就業（美東 08:30 ＝ 台北 21:30）＝ 本週後第一個總經大事件；在「2027 再升息」的路徑下，強非農 ＝ 鷹派確認</b>"
+   }
+  ],
+  "ranking": "<b style='color:#ff6b6b'>關鍵排名：</b>①<b>1/4（一）政策生效後第一個交易日</b>——1/1 兩件硬生效 ＋ 1/1–1/3 無交易 ⇒ 所有消息（含中國 measured retaliation）壓縮到這天；②<b>12/31（四）今夜</b>——2026 最後一個交易日，同時是我兩條事前宣稱（MSTR 收盤帶、^DJI 缺口）的結算日；③<b>1/8（五）非農</b>——在「2027 再升息」路徑下的第一個硬數據；④1/1 中國財新 PMI；⑤1/5 ISM。<b style='color:#2ecc71'>★星期已用 `date` 逐日核對（12/31 四、1/1 五、1/2 六、1/3 日、1/4 一、1/5 二、1/6 三、1/7 四、1/8 五，9 個日期全部相符）。</b><b style='color:#2ecc71'>★美東→台北換算一律 +13h（冬令）：08:30→21:30、10:00→23:00、16:00→隔日 05:00。</b>"
+ },
+ "s9_scenarios": {
+  "prediction_market": [
+   {
+    "item": "Kalshi KXFEDDECISION-27JAN-H25（2027 年 1 月升息）",
+    "prob": "12/30 完整日眾數 $0.87（n=188）；12/31 進行中 $0.88（n=9）",
+    "note": "<b style='color:#2ecc71'>★規則㉗已通過：cursor 分頁 8 頁 / 7,696 筆，最舊一日 2026-11-17 首筆成交 00:03:45.136Z ≥ 00:00Z ⇒ 邊界完整。跨期重現：12/27 n=366（上期自我更正的值）、12/28 n=196、12/29 n=516 全部逐位相符。</b><b style='color:#ff6b6b'>★但須揭露一個讀法陷阱：12/30 的日眾數 $0.87 主要由紀要前的成交構成（盤前最後一筆 $0.87 @18:59:17Z），它「遮住」了紀要後的鷹派重定價——12/31 已回到 $0.88。我原本把 $0.89→$0.87 讀成「機率微降」，那是把盤前眾數當成全日結論。</b>"
+   },
+   {
+    "item": "Polymarket",
+    "prob": "<b style='color:#ff6b6b'>不可達（http=000，連續第十四期）</b>",
+    "note": "已確認為來源端問題（非我端網路）；規則㉕揭露"
+   },
+   {
+    "item": "CME FedWatch",
+    "prob": "<b style='color:#ff6b6b'>不可達（連續第 N 期）</b>",
+    "note": "<b style='color:#ff6b6b'>⇒ 機率市場只剩 Kalshi 一源、無法交叉驗證，而 12/29 法院裁定直接點名 Kalshi ⇒ 來源連續性本身是風險</b>"
+   },
+   {
+    "item": "本期事前宣稱的結算進度（12/31 收盤結算）",
+    "prob": "MSTR 60.66–61.00｜^DJI 缺口 ≤-100",
+    "note": "12/30 進度：MSTR 收 62.42（高於帶上緣 2.33%，盤後鏡像 66.30）｜^DJI 缺口 -79.3855（距門檻 20.61 點）"
+   },
+   {
+    "item": "加密隱含波動（Deribit DVOL）",
+    "prob": "BTC 57.68／ETH 65.38（印次 12-31 02Z）",
+    "note": "<b style='color:#2ecc71'>連續十一期盲區已清除；分位統計已撤回（五日視窗最高點就是上期的壓力 ⇒ 分位無資訊），改報水位與路徑</b>"
+   }
+  ],
+  "base": {
+   "prob": "40%",
+   "desc": "<b style='color:#f0b72f'>「無交易窗的靜默期」：</b>12/31 今夜在 SPY 726–735 收年；1/1–1/3 無交易；1/4 開盤小幅波動後消化。BTC 留在 49,075.86–52,644.54（寬帶）、XAU 留在 3,499.04–3,576.80、SOXX 留在 133.3–144.3。<b style='color:#2ecc71'>可檢驗觸發：1/4 開盤 SOXX 跳空 |x| <1.5% 且 VIX 開在 15–19、MOVE 仍 <90。</b>"
+  },
+  "bull": {
+   "prob": "20%",
+   "desc": "<b style='color:#2ecc71'>「measured 就真的只是 measured」：</b>中國的報復被證實為象徵性，1/4 開盤反而是利空出盡。SOXX 站上 144.30（180 日 VAL）→ 149.33(HVN)；BTC 站穩 52,644.54 → 53,026.45(LVN 快穿) → 55,355.85；XAU 站上 3,576.80 → 3,633.06。<b style='color:#2ecc71'>可檢驗觸發：中國公布的具體措施不含稀土/關鍵礦物擴大禁令，且 SOXX 1/4 開盤跳空 ≥+1.5%。</b><b style='color:#f0b72f'>★注意這個情境需要「新資訊」，不是現況的延伸——目前只有 Bloomberg 12/30 23:38:35Z 的「set to start with measured retaliation」這一則，內容未公布。</b>"
+  },
+  "bear": {
+   "prob": "28%",
+   "desc": "<b style='color:#ff6b6b'>「1/4 一次把三天的消息吃完」：</b>晶片管制法生效 ＋ 中國回應 ＋ AI 去評價延續（12/30 已是全日型流失、跳空全部打平 ⇒ 賣壓是持續性的而非事件性的）。SOXX 跌破 133.25/133.30（兩視窗 HVN 重合）→ 126.24(90 日 VAL) → 123.22(LVN)；NVDA 破 136 → 128；BTC 跌破 49,075.86 → 47,202.95(HVN) → 46,211.73(URPD LVN)；<b style='color:#ff6b6b'>加密的額外風險：名目 OI 已增 +$377.7M（BTC）/+$303.5M（ETH）且 funding 為正 ⇒ 上方是新多頭槓桿、殺多的燃料比上一版我寫的多得多。</b><b style='color:#ff6b6b'>可檢驗觸發：1/4 開盤 SOXX 跳空 ≤-2% 或 VIX ≥20 或 MOVE 補跳過 90。</b>"
+  },
+  "tail": {
+   "prob": "12%",
+   "desc": "<b style='color:#ff6b6b'>「兩個互不相干的尾部同時在累積」：</b>①<b style='color:#ff6b6b'>carry trade 平倉</b>——JP30Y 4.138%（+5.6bp，連二日 G4 長端最大）、JP10Y 2.791%（距 3.00% 的 30 年新高門檻僅 20.9bp）⇒ 破關即日資回流、全球去槓桿踩踏。<b style='color:#f0b72f'>注意方向先後：初期金銀會被一起殺（賣一切），之後才轉避險買盤 ⇒ 不可直接當貴金屬利多。</b>　②<b style='color:#ff6b6b'>Hormuz 實質斷流</b>——NYT 12/31 00:28:42Z「Trump Weighing New Round of Major Strikes Against Iran」、Haaretz 12/30 21:14:00Z「Israel on high alert」、Guardian 12/31 01:36:00Z（Houthi 攻擊沙烏地港口/機場/電廠）、Gulf News 12/30 14:16:04Z（又一艘油輪被擊中）。<b style='color:#ff6b6b'>WTI 已從 76.36 彈到 78.49（+2.7894%）＝ 隔夜開始定價，但相對「可能斷流 ＋ 可能動武」這個組合，風險溢價依然極薄。</b>　③<b style='color:#ff6b6b'>Waystone 共識破裂</b>——原文是「rough consensus in sight」＋「initial proposal 更新」，離部署很遠；任何破裂/延後的一手印次都可讓 BTC 的 +5.6% 完整退回（作廢線 49,075.86）。<b style='color:#2ecc71'>　★三者皆為「可檢驗的門檻事件」而非氛圍描述：JP10Y 3.00%／Hormuz 實際斷流公告／Waystone 共識破裂印次。</b>"
+  }
+ },
+ "dashboard": {
+  "summary": "Risk-Off 54/100（🟡 中性偏謹慎）｜日內大單邊 61%（🚀 大單邊行情（順勢但必掛保本+開盤後確認））｜📉 全面下殺（多頭 ETF 普跌）<b style='color:#ff6b6b'>　★口徑揭露：movers 清單本期不採用（已清空）——它報 SECZ -11.6%／KORU -10.1%／NET +7.3%／FTNT +7.0%，而 Yahoo v7 的 12/30 當盤分別為 -3.9773%／-2.8476%／+4.8976%／+3.2739% ⇒ movers 的視窗不是當盤（疑似含盤後或多日），連續第二期同一問題。本報告一律採 v7 當盤。</b><b style='color:#f0b72f'>　★FRED 兩序列又 read timeout（面板的信用欄因此為工具端空值）；HY 3.51／IG 0.96 為我端直接 curl（20s ＋ 簡單 UA）取得。</b>",
+  "generated": "2026-12-31 10:12:32",
+  "riskoff": {
+   "score": "54",
+   "label": "🟡 中性偏謹慎",
+   "stress": true,
+   "data_bad": false
+  },
+  "intraday": {
+   "single": "61",
+   "chop": "39",
+   "label": "🚀 大單邊行情（順勢但必掛保本+開盤後確認）"
+  },
+  "breadth": {
+   "text": "📉 全面下殺（多頭 ETF 普跌）",
+   "up": 0,
+   "dn": 5,
+   "nn": 5
+  },
+  "risk_rows": [
+   {
+    "lbl": "美元 DXY",
+    "val": "107.01",
+    "chg": "+1.17%"
+   },
+   {
+    "lbl": "10Y 殖利率",
+    "val": "5.06%",
+    "chg": "-0.8bp"
+   },
+   {
+    "lbl": "2Y / 10Y 利差",
+    "val": "4.82%",
+    "chg": "+0.24"
+   },
+   {
+    "lbl": "3M / 30Y",
+    "val": "4.30%",
+    "chg": "5.47%"
+   },
+   {
+    "lbl": "納指恐慌 VXN",
+    "val": "23.1",
+    "chg": "+6.2%"
+   },
+   {
+    "lbl": "標普恐慌 VIX",
+    "val": "16.8",
+    "chg": "+8.2%"
+   },
+   {
+    "lbl": "BTC 隱波 DVOL",
+    "val": "57.8",
+    "chg": "-4.3%"
+   },
+   {
+    "lbl": "加密 F&G",
+    "val": "19",
+    "chg": "Extreme Fear"
+   }
+  ],
+  "trend_rows": [
+   {
+    "lbl": "ES 期貨 vs 昨收（盤前高/低開）",
+    "val": "",
+    "chg": "-0.74%"
+   },
+   {
+    "lbl": "NQ 期貨 vs 昨收（盤前高/低開）",
+    "val": "昨日收盤 <span class=\"na\">N/A</span>",
+    "chg": "-1.13%"
+   },
+   {
+    "lbl": "盤前期貨量能 RVOL",
+    "val": "",
+    "chg": "0.5×"
+   },
+   {
+    "lbl": "DVOL ~24h 變動",
+    "val": "",
+    "chg": "-4.3%"
+   },
+   {
+    "lbl": "當日重大事件",
+    "val": "無/未設",
+    "chg": ""
+   },
+   {
+    "lbl": "原油 WTI / Brent",
+    "val": "77.7",
+    "chg": "85.9"
+   }
+  ],
+  "etf": [
+   {
+    "grp": "QQQ",
+    "long": "TQQQ",
+    "mult": "3x",
+    "long_chg": "-2.24%",
+    "short": "SQQQ",
+    "short_chg": "+2.27%",
+    "rvol": "0.7×"
+   },
+   {
+    "grp": "半導體",
+    "long": "SOXL",
+    "mult": "3x",
+    "long_chg": "-4.78%",
+    "short": "SOXS",
+    "short_chg": "+4.70%",
+    "rvol": "0.6×"
+   },
+   {
+    "grp": "MSTR",
+    "long": "MSTU",
+    "mult": "2x",
+    "long_chg": "-0.79%",
+    "short": "MSTZ",
+    "short_chg": "+0.32%",
+    "rvol": "1.1×"
+   },
+   {
+    "grp": "NVDA",
+    "long": "NVDL",
+    "mult": "2x",
+    "long_chg": "-5.06%",
+    "short": "NVD",
+    "short_chg": "+5.01%",
+    "rvol": "0.6×"
+   },
+   {
+    "grp": "SK Hynix",
+    "long": "SKUU",
+    "mult": "2x",
+    "long_chg": "-2.27%",
+    "short": "SKDD",
+    "short_chg": "+2.06%",
+    "rvol": "1.0×"
+   }
+  ],
+  "lights": [
+   {
+    "name": "TQQQ / SQQQ",
+    "signal": "🟢 單邊動能（順勢·必掛保本·開盤後確認才進）",
+    "tok": "ok",
+    "why": "大單邊 61%"
+   },
+   {
+    "name": "SOXL / SOXS",
+    "signal": "🟢 單邊動能（順勢·必掛保本·開盤後確認才進）",
+    "tok": "ok",
+    "why": "大單邊 61%＋半導體 beta 最大"
+   },
+   {
+    "name": "NVDL / NVD",
+    "signal": "🟢 單邊動能（順勢·必掛保本·開盤後確認才進）",
+    "tok": "ok",
+    "why": "大單邊 61%"
+   },
+   {
+    "name": "SKUU / SKDD",
+    "signal": "🟢 單邊動能（順勢·必掛保本·開盤後確認才進）",
+    "tok": "ok",
+    "why": "大單邊 61%"
+   },
+   {
+    "name": "MSTU / MSTZ",
+    "signal": "🟡 中性：MSTR 另有 MSCI/mNAV 特異事件，需另查",
+    "tok": "warn",
+    "why": "BTC DVOL 58"
+   }
+  ],
+  "binance": [
+   {
+    "name": "BTC",
+    "price": "50871.00",
+    "chg": "+5.59%"
+   },
+   {
+    "name": "ETH",
+    "price": "1644.76",
+    "chg": "+6.78%"
+   },
+   {
+    "name": "MSTR",
+    "price": "66.35",
+    "chg": "+5.25%"
+   },
+   {
+    "name": "NVDA",
+    "price": "136.71",
+    "chg": "-2.57%"
+   },
+   {
+    "name": "黃金 XAU",
+    "price": "3537.31",
+    "chg": "-0.48%"
+   },
+   {
+    "name": "白銀 XAG",
+    "price": "40.61",
+    "chg": "-1.43%"
+   },
+   {
+    "name": "鉑 XPT",
+    "price": "1395.45",
+    "chg": "+0.67%"
+   },
+   {
+    "name": "鈀 XPD",
+    "price": "910.81",
+    "chg": "-0.63%"
+   },
+   {
+    "name": "TBT 2x空長債",
+    "price": "40.47",
+    "chg": "+1.84%"
+   },
+   {
+    "name": "GDX 金礦股",
+    "price": "74.45",
+    "chg": "-1.52%"
+   },
+   {
+    "name": "BITO 1xBTC期貨",
+    "price": "13.42",
+    "chg": "+5.25%"
+   }
+  ],
+  "movers_up": [],
+  "movers_dn": [],
+  "movers24_up": [
+   {
+    "sym": "CYPH",
+    "pct": "+28.4%",
+    "px": "20.935"
+   },
+   {
+    "sym": "ZCSH",
+    "pct": "+13.3%",
+    "px": "26.2"
+   },
+   {
+    "sym": "BBX",
+    "pct": "+11.6%",
+    "px": "14.554"
+   },
+   {
+    "sym": "MSTU",
+    "pct": "+10.2%",
+    "px": "5.641"
+   },
+   {
+    "sym": "USDEX",
+    "pct": "+8.3%",
+    "px": "4.966"
+   },
+   {
+    "sym": "NET",
+    "pct": "+6.0%",
+    "px": "423.6"
+   },
+   {
+    "sym": "SOXS",
+    "pct": "+5.9%",
+    "px": "40.13"
+   },
+   {
+    "sym": "IONQ",
+    "pct": "+5.7%",
+    "px": "34.03"
+   },
+   {
+    "sym": "IBIT",
+    "pct": "+5.6%",
+    "px": "28.8"
+   },
+   {
+    "sym": "TZA",
+    "pct": "+5.4%",
+    "px": "54.17"
+   }
+  ],
+  "movers24_dn": [
+   {
+    "sym": "CRML",
+    "pct": "-12.7%",
+    "px": "3.77"
+   },
+   {
+    "sym": "DJT",
+    "pct": "-10.0%",
+    "px": "1.651"
+   },
+   {
+    "sym": "GPRO",
+    "pct": "-8.5%",
+    "px": "0.715"
+   },
+   {
+    "sym": "USAR",
+    "pct": "-8.0%",
+    "px": "6.647"
+   },
+   {
+    "sym": "IREN",
+    "pct": "-7.4%",
+    "px": "13.17"
+   },
+   {
+    "sym": "SHAZ",
+    "pct": "-6.8%",
+    "px": "28.39"
+   },
+   {
+    "sym": "AGPU",
+    "pct": "-6.6%",
+    "px": "5.707"
+   },
+   {
+    "sym": "HUT",
+    "pct": "-6.6%",
+    "px": "53.81"
+   },
+   {
+    "sym": "APLD",
+    "pct": "-6.4%",
+    "px": "11"
+   },
+   {
+    "sym": "SOXL",
+    "pct": "-5.6%",
+    "px": "35.35"
+   }
+  ],
+  "fed": {
+   "ok": true,
+   "items": [
+    {
+     "time": "12/31 10:00",
+     "who": "",
+     "tone": "",
+     "title": "Almost all Fed officials see need for further rate rises, minutes show - 联合早报",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 09:59",
+     "who": "",
+     "tone": "hawk",
+     "title": "Gold heads for biggest annual drop since 2013 on hawkish Fed outlook - The Economic Times",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 09:49",
+     "who": "",
+     "tone": "hawk",
+     "title": "US Federal Reserve December meeting minutes takeaways: Why policymakers believe more rate hikes may be needed in 2027? - Livemint",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 09:45",
+     "who": "",
+     "tone": "hawk",
+     "title": "Why is the Japanese Yen rising despite hawkish Fed Minutes? - FXStreet",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 08:42",
+     "who": "",
+     "tone": "hawk",
+     "title": "Euro steadies near 1.0600 as Fed Minutes boost rate hike expectations - FXStreet",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 08:30",
+     "who": "",
+     "tone": "hawk",
+     "title": "Federal Reserve signals more interest rate hikes in 2027 as inflation concerns intensify - Proactive financial news",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 08:22",
+     "who": "",
+     "tone": "hawk",
+     "title": "Gold Set for Worst Year Since 2013 as War and Rate Hikes Bite - Bloomberg.com",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 08:07",
+     "who": "",
+     "tone": "hawk",
+     "title": "Markets Split on Timing of Fed Rate Hikes - Briefs Finance",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 08:05",
+     "who": "",
+     "tone": "hawk",
+     "title": "Gold Drops as Fed Minutes Boost Rate Hike Expectations - WSJ",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 07:26",
+     "who": "",
+     "tone": "",
+     "title": "Inside the Fed's December debate: hawks, job market pain, and AI risks - InvestmentNews",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 07:15",
+     "who": "",
+     "tone": "hawk",
+     "title": "Gold falls to more than one-month low below $3,550 on hawkish Fed Minutes - FXStreet",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 06:53",
+     "who": "",
+     "tone": "hawk",
+     "title": "Federal Reserve meeting minutes point to more rate hikes - The Hill",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 06:35",
+     "who": "",
+     "tone": "hawk",
+     "title": "Fed Rate-Hike Expectations Weigh on Markets: Dow Falls Below 50,000 for Third Straight Loss; TSMC ADR Extends Decline - BigGo Finance",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 06:30",
+     "who": "",
+     "tone": "hawk",
+     "title": "Fed minutes show almost all officials backed December rate hike, inflation risks remain high - China Labour Bulletin",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 06:26",
+     "who": "",
+     "tone": "hawk",
+     "title": "Fed signals more rate hikes - Semafor",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 06:22",
+     "who": "",
+     "tone": "hawk",
+     "title": "Fed Minutes Show Nearly All Officials See Further Rate Hikes In 2027: 23 outlets compared - NewsCord",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 06:04",
+     "who": "",
+     "tone": "hawk",
+     "title": "World shares stay down after hawkish Fed minutes, oil drops - Reuters",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 06:01",
+     "who": "",
+     "tone": "hawk",
+     "title": "Could the Fed raise rates by half a point in January? What the minutes say about bigger hikes - Nacionale",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 05:59",
+     "who": "",
+     "tone": "hawk",
+     "title": "US stocks fall sharply as Fed signals further rate hikes - Anadolu Ajansı",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 05:54",
+     "who": "",
+     "tone": "hawk",
+     "title": "Fed Signals More Hikes In 2027 Amid Sticky Inflation Pressure, Fed Minutes Show - Yahoo Finance",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 05:49",
+     "who": "",
+     "tone": "hawk",
+     "title": "Forex Today: King Dollar reigns as Fed signals more rate hikes - FXStreet",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 05:46",
+     "who": "",
+     "tone": "hawk",
+     "title": "Fed officials float larger rate hikes as inflation progress stalls - TradingView",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 05:45",
+     "who": "",
+     "tone": "",
+     "title": "Fed minutes: More rate increases likely ahead in 2027 to tackle stubborn inflation - KOKI FOX 23",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 05:43",
+     "who": "",
+     "tone": "hawk",
+     "title": "Global markets fall as hawkish Fed minutes raise rate-hike concerns - Crypto Briefing",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 05:42",
+     "who": "",
+     "tone": "",
+     "title": "The Fed’s Unfinished Inflation Fight Could Define 2027 - Mott Capital Management",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 05:41",
+     "who": "",
+     "tone": "hawk",
+     "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern By Reuters - Investing.com",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 05:35",
+     "who": "",
+     "tone": "hawk",
+     "title": "Stocks slide for third straight day as Fed minutes confirm 2027 rate-hike path - CEO Economy",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 05:32",
+     "who": "",
+     "tone": "hawk",
+     "title": "US Fed minutes show strong lean to more rate hikes, heightened inflation concern - The Straits Times",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 05:28",
+     "who": "",
+     "tone": "hawk",
+     "title": "Fed minutes signal more rate hikes in 2027 - New Orleans CityBusiness",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 05:26",
+     "who": "",
+     "tone": "hawk",
+     "title": "Fed Minutes Show All Officials Supported December Rate Hike - marketscreener.com",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 05:23",
+     "who": "",
+     "tone": "",
+     "title": "Fed minutes: More rate increases likely ahead in 2027 to tackle stubborn inflation - KATV",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 05:20",
+     "who": "",
+     "tone": "",
+     "title": "Fed minutes: More rate increases likely ahead in 2027 to tackle stubborn inflation - WKEF",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 05:20",
+     "who": "",
+     "tone": "hawk",
+     "title": "Fed officials see further rate hikes amid US inflation concern, minutes show - The Guardian",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 05:19",
+     "who": "",
+     "tone": "",
+     "title": "Fed minutes: More rate increases likely ahead in 2027 to tackle stubborn inflation - WSBT",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 05:18",
+     "who": "",
+     "tone": "hawk",
+     "title": "Fed minutes signal further interest rate hikes in 2027 as inflation progress stalls - Beinsure",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 05:18",
+     "who": "",
+     "tone": "hawk",
+     "title": "Fed Minutes Point to More, Possibly Faster Rate Hikes - Newser",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 04:58",
+     "who": "",
+     "tone": "",
+     "title": "'Almost all' US Fed officials see more interest rate increases needed, minutes show - www.thenationalnews.com",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 04:58",
+     "who": "",
+     "tone": "hawk",
+     "title": "US Federal Reserve interest rate prediction after fed minutes today: Traders project multiple hikes in 202 - The Economic Times",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 04:56",
+     "who": "",
+     "tone": "",
+     "title": "Federal Reserve minutes offer insight into inflation concerns - Fox Business",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 04:46",
+     "who": "",
+     "tone": "hawk",
+     "title": "Fed Minutes Show All Officials Supported December Rate Hike - Yahoo Finance",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 04:45",
+     "who": "",
+     "tone": "hawk",
+     "title": "Fed Sees Potential for More Interest Rate Hikes in 2027, With Some Supporting Larger Increases - U.S. News &amp; World Report",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 04:28",
+     "who": "",
+     "tone": "hawk",
+     "title": "Gold price tests $3,500 as Fed minutes fuel more rate hike bets - FXStreet",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 04:27",
+     "who": "",
+     "tone": "hawk",
+     "title": "What did the Fed minutes say today? Almost all officials expect more rate hikes - Nacionale",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 04:25",
+     "who": "",
+     "tone": "",
+     "title": "Most Fed policymakers see progress on U.S. inflation as 'stalled' - Japan Today",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 04:23",
+     "who": "",
+     "tone": "hawk",
+     "title": "Fed minutes show nearly all officials back more rate hikes, some weighed bigger moves - CEO Economy",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 04:20",
+     "who": "",
+     "tone": "hawk",
+     "title": "Fed Minutes Signal Potential for Larger Rate Hikes in 2027 - Barron's",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 04:19",
+     "who": "",
+     "tone": "hawk",
+     "title": "Hawkish Fed minutes reinforce case for more rate hikes (US10Y) - Seeking Alpha",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 04:15",
+     "who": "",
+     "tone": "",
+     "title": "How the Fed's Interest Rate Decisions Shaped Gold in 2026, and What Retirement Investors Should Know for 2027 - Fortune",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 04:11",
+     "who": "",
+     "tone": "hawk",
+     "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern - The Lufkin Daily News",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 04:10",
+     "who": "",
+     "tone": "hawk",
+     "title": "Wall Street extends losses as Fed minutes reinforce rate hike expectations - Economies.com",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 04:08",
+     "who": "",
+     "tone": "hawk",
+     "title": "Fed Officials See More Rate Hikes Ahead - Finimize",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 04:07",
+     "who": "",
+     "tone": "hawk",
+     "title": "Gold Slips As Rate Hike Expectations Grow - Finimize",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 04:07",
+     "who": "",
+     "tone": "",
+     "title": "Fed minutes signal further interest rate increases in 2027 amid persistent inflation - Economies.com",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 04:07",
+     "who": "",
+     "tone": "hawk",
+     "title": "Fed Minutes: Officials Warn Inflation Is Stubborn and More Rate Hikes Are Likely - Briefs Finance",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 04:03",
+     "who": "",
+     "tone": "hawk",
+     "title": "Gold wallows at five-week low on Fed's hawkish tilt, dollar strength - Reuters",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 04:02",
+     "who": "",
+     "tone": "",
+     "title": "Dollar holds gains after Fed meeting minutes - Reuters",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 04:00",
+     "who": "",
+     "tone": "hawk",
+     "title": "FOMC minutes show Fed sees more hikes needed in 2027, two voters favored 50-bps hike in December - Kitco",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 04:00",
+     "who": "",
+     "tone": "",
+     "title": "Fed signals more US interest rate rises to keep inflation in check - The Times",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 03:56",
+     "who": "",
+     "tone": "",
+     "title": "Fed signals potential rate increases as inflation worries persist - Latest news from Azerbaijan",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 03:56",
+     "who": "",
+     "tone": "hawk",
+     "title": "Fed officials see 'gradual' rate hikes, but jumbo hikes are on the table for 2027 - Yahoo Finance",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 03:55",
+     "who": "",
+     "tone": "hawk",
+     "title": "Fed Minutes Turn Hawkish: Most Officials Favor Further Rate Hikes, Some Back a Single Move of More Than 25 Basis Points - BigGo Finance",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 03:55",
+     "who": "",
+     "tone": "hawk",
+     "title": "Feds See More Rate Hikes as Possible Increases Linger; Minutes Show - News Radio 1200 WOAI",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 03:54",
+     "who": "",
+     "tone": "",
+     "title": "Fed Officials Worried This Month That Inflation Progress Has Stalled - WSJ",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 03:53",
+     "who": "",
+     "tone": "hawk",
+     "title": "Fed Minutes Show All Officials Supported December Rate Hike - Bloomberg.com",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 03:52",
+     "who": "",
+     "tone": "",
+     "title": "Fed worries businesses are getting comfortable raising prices - Axios",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 03:50",
+     "who": "",
+     "tone": "hawk",
+     "title": "Gold Holds Decline as Treasury Yields Climb on Inflation Risk - Bloomberg.com",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 03:50",
+     "who": "",
+     "tone": "hawk",
+     "title": "Fed minutes signal more rate hikes ahead in 2027 - Proactive financial news",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 03:49",
+     "who": "",
+     "tone": "",
+     "title": "Fed Officials Said Progress on Taming Inflation Had ‘Stalled’ - The New York Times",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 03:47",
+     "who": "",
+     "tone": "",
+     "title": "Prediction market traders are split on rate outlook for 2027 - CNBC",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 03:43",
+     "who": "",
+     "tone": "hawk",
+     "title": "TradFi News | Fed Minutes Show \"Almost All\" Officials Back More Rate Hikes; Nasdaq Falls 1.4% - TradingView",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 03:42",
+     "who": "",
+     "tone": "hawk",
+     "title": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’ - MarketWatch",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 03:36",
+     "who": "",
+     "tone": "",
+     "title": "Some Policymakers Favored More Aggressive Action to Tame Sticky Inflation, Fed Minutes Show - International Business Times",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 03:32",
+     "who": "",
+     "tone": "hawk",
+     "title": "Watch All Fed Officials Supported Rate Hike, FOMC Minutes Show - Bloomberg",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 03:31",
+     "who": "",
+     "tone": "hawk",
+     "title": "Fed minutes point to more rate hikes as inflation refuses to cool - The Economic Times",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 03:28",
+     "who": "",
+     "tone": "hawk",
+     "title": "The Fed has indicated that it may accelerate the pace of rate hikes due to persistent inflation - Oninvest",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 03:26",
+     "who": "",
+     "tone": "hawk",
+     "title": "FOMC minutes show 'almost all' —but not all — officials see inflation risks tilted to upside - TradingView",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 03:24",
+     "who": "",
+     "tone": "hawk",
+     "title": "Fed minutes show nearly all officials see more hikes, with a couple open to bigger moves - Quartz",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 03:19",
+     "who": "",
+     "tone": "hawk",
+     "title": "Wall Street Expects Gold, Silver To Recover After Crashing To Multi-Year Lows — Why Fed Rate Hike Breather Could Be The Key - Yahoo Finance",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 03:15",
+     "who": "",
+     "tone": "",
+     "title": "Breaking: FOMC minutes show progress on lowering inflation stalled - FXStreet",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 03:13",
+     "who": "",
+     "tone": "hawk",
+     "title": "Euro tests 1.0600 as Fed minutes signal more rate hikes ahead - FXStreet",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 03:13",
+     "who": "",
+     "tone": "hawk",
+     "title": "Fed Minutes Reveal \"Almost All\" Participants Favor Further Rate Hikes - Nasdaq",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 03:12",
+     "who": "",
+     "tone": "hawk",
+     "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show - CNBC",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 03:04",
+     "who": "",
+     "tone": "hawk",
+     "title": "Fed Officials See More Rate Hikes As Inflation Progress Stalls - Forbes Middle East",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 03:04",
+     "who": "",
+     "tone": "hawk",
+     "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern - Sacramento Bee",
+     "src": "新聞"
+    },
+    {
+     "time": "12/31 03:00",
+     "who": "",
+     "tone": "",
+     "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+     "src": "官方新聞稿"
+    },
+    {
+     "time": "12/31 02:35",
+     "who": "",
+     "tone": "hawk",
+     "title": "US Dollar Nudges Higher Against Canada's Loonie on Rate Hike Expectations - Moomoo",
+     "src": "新聞"
+    },
+    {
+     "time": "12/30 23:05",
+     "who": "",
+     "tone": "hawk",
+     "title": "Will the Fed Hike Rates Again in January? What Investors Should Watch in the Jan. 13 Data - The Motley Fool",
+     "src": "新聞"
+    },
+    {
+     "time": "12/30 22:24",
+     "who": "",
+     "tone": "",
+     "title": "Morgan Stanley Forecasts Three Federal Reserve Rate Increases in 2027 as Inflation Remains Above Target - Yahoo Finance",
+     "src": "新聞"
+    },
+    {
+     "time": "12/30 22:23",
+     "who": "",
+     "tone": "",
+     "title": "Morgan Stanley Raises 2027 Fed Rate Forecast, Expects Three Quarter-Point Increases by April - Yahoo Finance UK",
+     "src": "新聞"
+    },
+    {
+     "time": "12/30 21:30",
+     "who": "",
+     "tone": "",
+     "title": "Fed minutes expected to show debate on inflation, rate path for 2027 - China Labour Bulletin",
+     "src": "新聞"
+    },
+    {
+     "time": "12/30 20:08",
+     "who": "",
+     "tone": "hawk",
+     "title": "ETF Areas in Focus Due to Hawkish Fed Minutes Anticipation - Yahoo! Finance Canada",
+     "src": "新聞"
+    },
+    {
+     "time": "12/30 19:46",
+     "who": "",
+     "tone": "",
+     "title": "Federal Reserve minutes to detail debate over inflation, longer-term economic changes - The Business Times",
+     "src": "新聞"
+    },
+    {
+     "time": "12/30 19:43",
+     "who": "",
+     "tone": "hawk",
+     "title": "Wall Street looks for clues on next rate hike - CNBC",
+     "src": "新聞"
+    },
+    {
+     "time": "12/30 19:02",
+     "who": "",
+     "tone": "hawk",
+     "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern - Merced Sun-Star",
+     "src": "新聞"
+    },
+    {
+     "time": "12/30 19:02",
+     "who": "",
+     "tone": "hawk",
+     "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern - Belleville News-Democrat",
+     "src": "新聞"
+    },
+    {
+     "time": "12/30 19:02",
+     "who": "",
+     "tone": "hawk",
+     "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern - Bellingham Herald",
+     "src": "新聞"
+    },
+    {
+     "time": "12/30 19:02",
+     "who": "",
+     "tone": "hawk",
+     "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern - The State",
+     "src": "新聞"
+    },
+    {
+     "time": "12/30 19:02",
+     "who": "",
+     "tone": "hawk",
+     "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern - Macon Telegraph",
+     "src": "新聞"
+    },
+    {
+     "time": "12/30 17:26",
+     "who": "",
+     "tone": "hawk",
+     "title": "Buckle Up! Here's How Many Fed Rate Hikes the FOMC, Investors, and Polymarket Are Forecasting in 2027. - Yahoo Finance",
+     "src": "新聞"
+    },
+    {
+     "time": "12/30 17:26",
+     "who": "",
+     "tone": "hawk",
+     "title": "Buckle Up! Here's How Many Fed Rate Hikes the FOMC, Investors, and Polymarket Are Forecasting in 2027. - Nasdaq",
+     "src": "新聞"
+    },
+    {
+     "time": "12/30 15:49",
+     "who": "",
+     "tone": "",
+     "title": "Short-term Treasury yields inch lower as investors assess Fed minutes - CNBC",
+     "src": "新聞"
+    }
+   ]
+  },
+  "credit": {
+   "ok": true,
+   "hy": [],
+   "ig": [],
+   "hyg": {
+    "price": 76.08,
+    "chg": -0.26219032839203127
+   },
+   "jnk": {
+    "price": 91.07,
+    "chg": -0.28468392186792313
+   },
+   "hy_dir": null,
+   "hy_newhigh": null,
+   "ig_dir": null,
+   "ig_newhigh": null,
+   "hy_widen": null,
+   "ig_widen": null,
+   "lamp": {
+    "tok": "mut",
+    "label": "N/A",
+    "why": "FRED/Yahoo 來源本次抓取失敗或資料不足"
+   }
+  },
+  "signal_strip": {
+   "vix": {
+    "tok": "ok",
+    "label": "🟢 VIX 平靜",
+    "detail": "VIX 16.8，低波動"
+   },
+   "credit": {
+    "tok": "mut",
+    "label": "信用 N/A",
+    "detail": "FRED/Yahoo 來源本次抓取失敗或資料不足"
+   },
+   "flush": {
+    "tok": "mut",
+    "label": "⚪ 賣壓竭：需人工確認",
+    "detail": "等開盤後『深 V 急拉收紅＋爆量』或『開盤砸不下去、尾盤收高』——intraday 反轉日線測不出，人工判讀"
+   },
+   "overall": {
+    "tok": "warn",
+    "text": "分歧／觀察：尚未同時滿足 VIX 退潮與信用止穩，續盯"
+   }
+  }
+ },
+ "adversarial": {
+  "gate_a": true,
+  "gate_b": true,
+  "gate_c": false,
+  "subagent_opened": true,
+  "verdicts": [
+   {
+    "claim": "閘門判定（機械、逐條查證後回答）",
+    "verdict": "CONFIRMED",
+    "note": "<b style='color:#ff6b6b'>(a) 追蹤資產庫任一 |24h%| ≥5.0 ⇒ 【是】</b>：BTC +5.591%、ETH +6.582%、MSTR-perp +5.005%。<b style='color:#ff6b6b'>　(b) Calendar 當日或 RSS 查到 FOMC/CPI/非農/Fed 談話/關稅地緣突發 ⇒ 【是】</b>：FOMC 12 月紀要 12/30 19:00Z（Reuters 20:50:41Z 等多源）＋ 伊朗/Hormuz 地緣（NYT 12/31 00:28:42Z 等）＋ 1/1 晶片管制法（CBS 21:40:00Z）。<b style='color:#aaa'>　(c) 本 session 出現持倉動作詞 ⇒ 【否】</b>（使用者僅輸入 /dailyecreport，無任何進出場字眼）。<b style='color:#2ecc71'>　⇒ (a)(b) 任一為是 ⇒ 已開獨立 general-purpose subagent 跑對抗式驗證，送審 12 條因果宣稱（C1–C12），非主線程三問。</b>"
+   },
+   {
+    "claim": "C1：12/30 的股票下跌與 VIX 跳升是 FOMC 紀要（19:00Z）造成的",
+    "verdict": "REFUTED",
+    "note": "<b style='color:#2ecc71'>跌勢在紀要前就已完成。我自行用 Yahoo 5m 複核（79 根，以 19:00Z 為切點）：</b>SPY 紀要前 728.7020 ＝ -1.0279% → 收盤 729.61 ＝ -0.9046%（<b style='color:#ff6b6b'>紀要後回升 +0.1246pp</b>）；QQQ -1.0027% → -0.7544%（回升 +0.2508pp）；^VIX +9.7749% → +8.1672%（<b style='color:#ff6b6b'>波動率下降 -1.4646pp</b>）；SOXX -1.5932% → -1.5360%。當日低點全在 19:35Z，只比紀要前再低 0.21–0.63pp 且被完全收復。<b style='color:#2ecc71'>已改寫為：12/30 是全日型的 AI/半導體去評價（逐檔跳空全部打平或翻正、跌幅全在盤中流失：NVDA +0.1998/-2.6498、MU +0.5517/-2.5214、CRWV +0.3011/-4.9620），而紀要重定價的是利率——US5Y 4.916%（+4.6bp）為整條曲線最大（2Y +2.9／10Y +2.0／30Y +1.7bp）＝ 腰部領漲 ＝「2027 再升息」的指紋。</b>"
+   },
+   {
+    "claim": "C2：BTC +5.6% 的催化是 Waystone 抗量子升級取得 rough consensus",
+    "verdict": "PLAUSIBLE",
+    "note": "<b style='color:#f0b72f'>「發生在美股收盤後」已 CONFIRMED（我的逐時資料被 reviewer 獨立重現到小數三位）；但時序有 33 分鐘的缺口必須揭露：</b><b style='color:#ff6b6b'>5m 資料顯示首腿在 21:10Z 啟動（量能 1,463 ＝ 前幾根約 330 的 4.4 倍），到 21:40Z 已完成 +1.55%，而 CoinDesk 印次是 21:43:03Z ⇒ 新聞在下游。</b><b style='color:#2ecc71'>最大的單根是 22:10Z（量能 11,469 ＝ 約 9 倍），晚於印次 27 分鐘 ⇒ 那一段與新聞相容。</b><b style='color:#f0b72f'>⇒ caveat 已寫入：首腿驅動待查（未能證實一手 bitcoin-dev 貼文時戳）；22:10Z 的加速與新聞相容。</b>"
+   },
+   {
+    "claim": "C3：催化是 Bitcoin-specific 的，ETH 卻跑贏 BTC ⇒ ETH 自身催化待查",
+    "verdict": "REFUTED",
+    "note": "<b>（裁決：REFUTED — 矛盾不存在）</b><b style='color:#2ecc71'>我只看了兩個標的就宣告矛盾。攤開橫斷面：BTC +5.591% 領先 ADA +5.460／LTC +3.952／DOGE +3.527／BNB +3.283／SOL +3.059／XRP +2.355，只有 ETH（+6.582%）超車。</b><b style='color:#2ecc71'>若是「市場全面買盤」，SOL/XRP/BNB 不會只拿到 BTC 的 1/3–1/2 ⇒ 這是以 BTC 為震央、向外遞減的擴散，ETH 以最高 beta 略微超車 ⇒ 不需要第二個催化。「待查」已撤回。</b>並排除我原本想用的替代解釋：ETHA +1.6161% vs IBIT +0.7008% 的超額是 16:00 EST 收盤價、在 21Z 漲幅之前 ⇒ 時間軸不支持當作原因。"
+   },
+   {
+    "claim": "C4：主動買盤很真但沒建立新淨槓桿 ⇒ 空單回補／部位換手",
+    "verdict": "REFUTED",
+    "note": "<b style='color:#ff6b6b'>三條證據同時指向相反方向，我複核後接受：</b>①<b>空單回補會讓 OI 下降，而 OI 在兩個口徑都上升</b>——40 根同窗 BTC 口數 +1.1946%、<b style='color:#ff6b6b'>名目 sumOpenInterestValue $5,772.2M → $6,149.9M ＝ +6.543%（+$377.7M）</b>；ETH 名目 +6.940%（+$303.5M）。<b style='color:#ff6b6b'>用「口數」衡量 OI 會在價格漲 5.5% 時系統性低估槓桿增幅——這是我這條機制判讀翻轉的關鍵。</b>②<b>funding 為正、多頭在付錢給空頭</b>（BTC +0.00006369 ＠65.0 分位、ETH +0.00008122 ＠80.8 分位）——空單回補不會留下多頭付錢的結構。③<b>比值小是因為分母大</b>：我自算 461 個滾動 40 根窗，taker 淨佔雙邊總量的中位數 +0.410%、<b style='color:#2ecc71'>最大值 +3.294% 就是本期這一窗（99.8 分位）</b>；|ΔOI|/|taker| 中位數 0.601、p10 0.098 ⇒ 本期 0.106 落在 11.7 分位。<b style='color:#ff6b6b'>⇒ 更正後的機制：主動買盤建立了新的淨多頭槓桿曝險。風控意涵完全相反——我原本的版本會讓讀者把「上方擁擠、殺多風險升高」讀成「賣壓耗盡、利多」。</b><b style='color:#aaa'>（軋空成分未能證實：Binance allForceOrders 回錯誤頁、CoinGlass v4 回 401。）</b>"
+   },
+   {
+    "claim": "C5：資安腿超額第二日成立，通過我上期重訂的 ≥+2.00pp 門檻",
+    "verdict": "CONFIRMED",
+    "note": "<b style='color:#2ecc71'>全部算術經 reviewer 獨立複核：CIBR +3.0338%（O 123.00、prev 120.64）、超額 +3.9384pp vs SPY -0.9046%；HACK +4.6038pp；SECZ -3.9773%；跳空 +1.9562%／盤中 +1.0569%。</b><b style='color:#2ecc71'>★並被指出我「低估了自己」：ETF 層的 65% 跳空遮住個股層的分裂——CRWD 99% 在跳空（+3.371/+0.037）、AKAM 跳空為正盤中為負（+3.139/-0.405），但 S（+2.980/+4.619）、RPD（+1.933/+3.017）、OKTA、NET 以盤中為主 ⇒ 盤中買盤確實存在，集中在中小型標的。</b><b style='color:#2ecc71'>★我對 reviewer 的一條反駁（保留我的版本）：它提議跳空催化是「Wyoming 網攻緊急狀態」（引 Beinsure 12/30 13:43:55Z）。我自查最早一手印次是 12/28–12/29（BleepingComputer 12/29 16:32:43Z、ABC News 12/29 19:04:43Z）⇒ 那是前一日的事件、Beinsure 是隔日跟進，不能解釋 12/30 的盤前跳空 ⇒ 跳空仍記「隔夜重定價、成因待查」。</b>"
+   },
+   {
+    "claim": "C6：油價跌 1.51%，EIA 建庫壓過地緣升級",
+    "verdict": "REFUTED",
+    "note": "<b style='color:#ff6b6b'>量級與盤別都錯。我獨立複核 Yahoo CL=F 日線：12/29 C 78.93 → 12/30 C 76.36 ＝ -3.2560%，不是 -1.508%。</b><b style='color:#ff6b6b'>我那個 77.74 是 12/31 的 Globex 盤中價（regularMarketTime 12-31 01:04Z），被我拿去比 12/29 的收盤 ＝ 跨盤別比較；而我自己引的 Reuters 19:49:48Z 標題就寫「Oil down 3%」——我引了一個與我數字矛盾的來源卻沒發現。</b><b style='color:#2ecc71'>結論也要改：地緣沒有「輸」，它贏了隔夜——76.36 → 78.49 ＝ +2.7894%，時間上吻合 NYT 12/31 00:28:42Z 與 Guardian 12/31 01:36:00Z。正確敘事 ＝「EIA 主導 12/30 盤中、地緣主導隔夜」。</b><b style='color:#ff6b6b'>★Brent 百分比本週整個作廢：v8 日線 12/29 C 89.37 → 12/30 C 87.03（-2.619%），但 v7 的 previousClose 回 87.18 ⇒ 前月合約轉倉污染 ⇒ 未能證實。</b>"
+   },
+   {
+    "claim": "C7：黃金沒漲 ⇒ 加密的地緣避險解釋被否證",
+    "verdict": "REFUTED",
+    "note": "<b>（裁決：REFUTED — 推理錯誤，但結論以另一個理由存活）</b><b style='color:#ff6b6b'>我用現貨盤資料去檢驗一個盤後假說。在與 BTC 漲幅對齊的窗（12-30 20Z → 12-31 02Z）內黃金其實是漲的：XAU-perp +0.376%、XAG +0.395%、銅 +0.802% ⇒ 「符號」完全沒有否證避險說。</b><b style='color:#2ecc71'>真正能否證它的是量級：同窗 BTC +5.53% vs 黃金 +0.376% ＝ 14.7 倍不對稱 ⇒ 黃金不可能是這個定價管道。</b><b style='color:#f0b72f'>⇒ 已改寫為量級否證。這條最該記：我差點用一個錯的理由（錯盤別）得到一個對的結論，而那正是我自己鐵則裡的「量級對得上嗎」。</b>附帶收穫：現貨盤的黃金有自己的具名機制 ＝ Reuters 12/30 20:03:46Z「Gold wallows at five-week low on Fed's hawkish tilt, dollar strength」，GC=F 3,533.60 確為 5.7 週新低（上次更低收盤 2026-11-20 的 3,515.40）。"
+   },
+   {
+    "claim": "C8：信用沒有背書股票壓力（HY 連續收斂、IG 不動）",
+    "verdict": "PLAUSIBLE",
+    "note": "<b style='color:#f0b72f'>數值全部複核無誤（HY 12/18–12/29：3.65/3.57/3.58/3.55/3.53/3.52/3.51；IG：0.97/0.96/0.97/0.96/0.96/0.96/0.96），但天數錯了：</b><b style='color:#ff6b6b'>五個觀測值 ＝ 四個變動 ⇒ 是「連續第四個交易日收斂」不是第五日；而且 12/21 3.57 → 12/22 3.58 其實是走闊。上期也犯過同一個 off-by-one（「連四日」實為三降）⇒ 這是第二次。</b><b style='color:#2ecc71'>HYG/JNK 的用法已釐清：不可「替代」FRED（它們是價格不是利差、且含存續期，同日 TLT -0.3524%），但可「補強」——HYG -0.2622%／JNK -0.2847% 相對 SPY -0.9046%、IWM -1.5492% ⇒ 同日信用只吸收了股票跌幅的約 1/4 到 1/5。T+1 caveat 保留。</b>"
+   },
+   {
+    "claim": "C9：廣度交叉缺口擴大，但 -79.39 落在我自訂的門檻帶之外 ⇒ 無資訊，且我的判準漏了中間格",
+    "verdict": "CONFIRMED",
+    "note": "<b style='color:#2ecc71'>算術全部獨立重現：.SPX MA50 7,386.6828 / MA200 7,402.0292、缺口 -15.3464（T-1 -5.0003 ⇒ 3.069 倍）；^DJI 50,852.1738 / 50,931.5594、缺口 -79.3855（T-1 -24.2346 ⇒ 3.276 倍）。自我揭露「判準漏中間格」被認定正確。</b><b style='color:#2ecc71'>★三項補強已納入：①^IXIC 是第三條腿——MA50 24,766.858 ＜ MA200 25,359.610、缺口由 -546.95 擴大到 -592.75，且收盤 24,729.82 已跌破 MA50；</b><b style='color:#ff6b6b'>②我的 SOXX「缺口 -18.28」是 12/29 的值被標成 12/30（規則㉒第二次踩到），用 v7 的 12/30 收盤補齊後為 MA50 144.8260 / MA200 163.8234、缺口 -18.9974；</b><b style='color:#2ecc71'>③死亡交叉敘事在 12/30 盤前就已公開（24/7 Wall St 12/30 12:03:00Z）⇒ 不是我事後的解讀。</b>"
+   },
+   {
+    "claim": "C10：保險判準部分成立；加密隱含波動在五日低位 ＝ 有序重定價非軋空式擴張",
+    "verdict": "PLAUSIBLE",
+    "note": "<b style='color:#f0b72f'>VIX 16.82 ✅≥16.06／MOVE 88.6419 ✗<90.00／VXN 23.05 反向上漲 ⇒ 三個分支全不成立，PARTIAL 的判定被認定正確（判準漏了「股票波動升、債券波動降」這一格）。</b><b style='color:#2ecc71'>「有序重定價」攻不破：Deribit 逐時顯示 DVOL 在漲勢中被壓（61.11@23Z → 58.11@01Z → 57.68@02Z）＝ 上漲配 vol-crush，與正 funding/OI 上升的圖像一致，是軋空的相反指紋。</b><b style='color:#ff6b6b'>★但必須撤回「五日分位 0.0」這個寫法：五日視窗的最高點 65.65@12-28 10Z 正是上期 banked 的那次壓力 ⇒ 分位只是在說「比上次恐慌低」，幾乎沒有資訊。已改報水位與路徑，並補上首腿其實是升的（+1.06 點）這個反向細節。</b>"
+   },
+   {
+    "claim": "C11：^MOVE 的印次是收盤後新鮮列（非停滯列）⇒ 本項可裁決",
+    "verdict": "CONFIRMED",
+    "note": "<b style='color:#2ecc71'>epoch 1798665435 ＝ 2026-12-30 21:17:15Z ＝ 16:17:15 EST ＝ 收盤後 17 分鐘，確為新鮮列。</b><b style='color:#ff6b6b'>★並因此揭露一條跨期錯誤：Yahoo ^MOVE 日線的 12/29 收盤是 89.14，而上期我印的 89.6695 是 14:47Z 的盤中停滯列（12/30 當日最高 89.7307）⇒ 12/29 真實收盤為 89.14。不影響 ≥90.00 的裁決。</b>"
+   },
+   {
+    "claim": "C12：白銀連續第四期無法定性（銅有買盤而白銀零回應）",
+    "verdict": "CONFIRMED",
+    "note": "<b>（裁決：CONFIRMED — 但口徑與 scope 都要改）</b><b style='color:#2ecc71'>結論成立，而且換到正確場館後更強——依我自己的 commodity_venue 鐵則，商品該看 COMEX 不看幣安永續：</b><b style='color:#2ecc71'>HG=F 5.378 → 5.4325 ＝ +1.0134%（我原寫的 +1.340% 是幣安永續 24h、被隔夜污染）、GC=F -0.8585%、SI=F 41.133 → 40.274 ＝ -2.0884% ⇒ 白銀輸黃金 1.2299pp（期貨口徑）／1.1601pp（ETF 口徑）。</b><b style='color:#f0b72f'>★必須加的 scope：在盤後對齊窗內白銀其實有回應（XAG +0.395%，與金 +0.376% 同量級）⇒ 正確說法是「白銀在 12/30 現貨盤沒回應銅的買盤」，不是「白銀根本沒回應銅」。</b><b style='color:#2ecc71'>這個區分讓「無法定性」第一次有了可檢驗的下一步：屬性疑似盤別相依，下期須分盤別結算。</b>"
+   },
+   {
+    "claim": "★方法錯誤（reviewer 抓到、我獨立複核確認）：openInterestHist「只回 30 根」是我沒帶 limit",
+    "verdict": "REFUTED",
+    "note": "<b style='color:#ff6b6b'>實測 `openInterestHist?period=1h&limit=500` 回 500 根（12-10 07Z..12-31 02Z）。我只是吃了預設值 30，卻把它寫成一個關於外部系統的事實宣稱。</b><b style='color:#ff6b6b'>後果是實質的：改用宣稱原本寫的 40 根後，BTC 窗起分位 81.4 → 63.4、ETH 15.2 → 57.7，兩者都落回我自訂的 30–70 合格帶 ⇒ 我上期親手寫下的「起點效應作廢」規則，本期差點被我自己選錯的視窗長度誤觸發。</b><b style='color:#2ecc71'>已寫死規則㉘。本期所有 OI×taker 數字一律改用 40 根對齊窗重算。</b>"
+   },
+   {
+    "claim": "★reviewer 自述攻了但攻不破的項目（我要求它誠實列出）",
+    "verdict": "CONFIRMED",
+    "note": "<b style='color:#2ecc71'>BTC 逐時序列（七個值獨立重現到小數三位、無挑選）｜Kalshi 全套（8 頁／7,696 筆、最舊首筆 2026-11-17T00:03:45.136Z、每一日的眾數與 n 全部相符、每日首筆皆 ≥00:00Z）｜MSTR 12/31 Max Pain 61.00｜.SPX 與 ^DJI 的 MA 全部算術（T 與 T-1、兩個倍數）｜所有個股的開高低收與量、兩個超額計算、CIBR 的跳空/盤中拆解｜funding 兩者（分位與我相差 1 點內），並確認「結算率 vs premiumIndex 預測率是兩個不同的量」我的分開揭露是對的｜DVOL 水位｜另：它試圖為 C3 找出 ETH 專屬催化而失敗，並認定我的高 beta 跟隨是最有支撐的讀法。</b><b style='color:#aaa'>　它也誠實回報兩項取不到的資料：清算資料（兩個場館皆失敗）、ETH 專屬催化（只找到把整個複合體歸給 BTC 的一般性報導）。</b>"
+   }
+  ]
+ },
+ "footer": "<b style='color:#ff6b6b'>■ 本期一句話：我把一場「盤前就跌完」的 AI 去評價整個歸因給了下午兩點的紀要，獨立 reviewer 只用「紀要前一分鐘的指數水位」一招就把它打掉；而更正後的版本反而更強。</b>　紀要確實被定價了，只是定在利率上——US5Y 4.916%（<b>+4.6bp ＝ 整條曲線最大</b>）＞ 2Y +2.9 ＞ 10Y +2.0 ＞ 30Y +1.7bp ＝ 腰部領漲 ＝「2027 再升息」的指紋。<b style='color:#ff6b6b'>而 SPY 與 QQQ 都收在紀要前的水位之上、VIX 在紀要後下降 1.4646pp。</b><br><br><b style='color:#f0b72f'>■ 對抗式驗證（STEP 3.5）：閘門 (a)【是】（BTC +5.591%／ETH +6.582%／MSTR-perp +5.005% 皆 ≥5.0）、(b)【是】（FOMC 紀要 12/30 19:00Z ＋ 伊朗/Hormuz 地緣 ＋ 1/1 晶片管制法）、(c)【否】（本 session 無任何持倉動作詞）⇒ 已開獨立 general-purpose subagent。</b>送審 12 條：<b style='color:#ff6b6b'>CONFIRMED×5（C5／C9／C11／C12 ＋ 閘門判定）｜PLAUSIBLE×3（C2／C8／C10，均已加 caveat）｜REFUTED×5（C1／C3／C4／C6／C7 ＋ 方法錯誤「endpoint 只回 30 根」）</b>——逐條裁決與我的複核見上方裁決段。<b style='color:#2ecc71'>★並非照單全收：我對其中 4 條重大更正做了獨立複核才落地（WTI 收盤、DXY 收盤、openInterestHist 的 limit、紀要前的指數水位），並駁回了 1 條（Wyoming 緊急狀態的時序）。</b><br><br><b style='color:#ff6b6b'>■ 本期更正清單（9 條，全部已落地）：</b>①<b style='color:#ff6b6b'>WTI -1.508% → -3.2560%</b>（我拿 12/31 Globex 價 77.74 比 12/29 收盤；真值 78.93 → 76.36），且結論改為「EIA 主導盤中、地緣主導隔夜（76.36 → 78.49 ＝ +2.7894%）」｜②<b style='color:#ff6b6b'>Brent 本週百分比全部作廢</b>（前月合約轉倉：日線 12/29 C 89.37 vs v7 prevClose 87.18）｜③<b style='color:#ff6b6b'>DXY -0.0093% → +0.159%</b>（12/30 收 106.98 vs 12/29 106.81；v8 日線 12/30 的 close 為 None ＝ 規則㉒陷阱。這條若不改會假否證 Reuters 的黃金機制）｜④<b style='color:#ff6b6b'>HY OAS「連五日收斂」→「連四個交易日」</b>（五個觀測＝四個變動；12/21→12/22 其實走闊。上期同一個 off-by-one，這是第二次）｜⑤<b style='color:#ff6b6b'>SOXX MA 缺口 -18.28 是 12/29 的值被標成 12/30</b>（規則㉒第二次踩到）→ 補齊後 -18.9974｜⑥<b style='color:#ff6b6b'>「openInterestHist 只回 30 根」是錯的</b>（實測 limit=500 回 500 根；我吃了預設值）⇒ 全部改用 40 根對齊窗，而這直接翻轉了我自訂作廢規則的觸發｜⑦<b style='color:#ff6b6b'>銅 +1.340%（幣安永續 24h）→ +1.0134%（COMEX HG=F 當盤）</b>，白銀/黃金同步改用 SI=F/GC=F｜⑧<b style='color:#ff6b6b'>MSTR 的 PCR 0.73/0.51 是「跨 3 到期合算」口徑</b>（僅 12/31 到期重算為 0.8322/0.3791，且 110.00 不在 12/31 鏈中）⇒ 本期起一律標明範圍｜⑨<b style='color:#ff6b6b'>跨期：12/29 的 ^MOVE 收盤是 89.14，上期印的 89.6695 是 14:47Z 停滯列。</b><br><br><b style='color:#58c3ff'>■ 上期七條事前宣稱結算：</b>①資安腿超額 <b style='color:#2ecc71'>+3.9384pp ≥ +2.00pp ⇒ CONFIRMED（持續性重定價）</b>｜②保險 <b style='color:#ff6b6b'>三個分支全不成立 ⇒ 判準漏格（股票波動升、債券波動降）</b>｜③BTC 籌碼 <b style='color:#ff6b6b'>規格有效、量測成立，但機制判讀被打掉（是新多頭加槓桿，非空單回補）</b>｜④ETH <b style='color:#ff6b6b'>原判「起點效應作廢」已撤回——那是我選錯視窗長度造成的；40 根窗的窗起分位 57.7 落在合格帶內</b>｜⑤Kalshi <b style='color:#f0b72f'>$0.87 ⇒ 無資訊（連第十個交易日釘在 $0.86–0.90），但規則㉗通過且跨期重現成功</b>｜⑥MSTR 60.66–61.00 <b style='color:#aaa'>不可裁決（12/31 收盤結算）</b>｜⑦^DJI 缺口 ≤-100 <b style='color:#aaa'>不可裁決（12/31 收盤結算）；進度 -79.3855，距門檻 20.61 點</b>。<b style='color:#ff6b6b'>　帶寬結算：窄帶 0 IN / 4 OUT、寬帶 2 IN / 2 OUT ⇒ 連續五期 4 IN 的寬帶紀錄中止，中止它的是一個盤後消息事件。</b><br><br><b style='color:#f0b72f'>■ 工具狀態（STEP 3.6／3.7／3.8，每個二擇一、不得留白）：</b><b style='color:#2ecc71'>lenses.py ✅ 已跑 rc=0</b>（BTC／GC=F 兩個標的。<b style='color:#ff6b6b'>★口徑揭露：它的 L3 技術面板對 BTC 回傳 close 21.16（BTC 現價約 50,800）⇒ 讀到的顯然不是 BTC 序列 ⇒ 本期 L3 不採用。L4 總經面板有效且有用：DXY 未走弱、10Y 未降 ⇒ 「弱美元/降息推漲加密」兩個敘事都被機械紅旗擋下，這與我最終的裁決一致。</b>）｜<b style='color:#2ecc71'>silver_daily.py ✅ 已跑 rc=0</b>（6-B 含 tilt 偏多(低信心)+3／COT 空單 22,055 口／三尺度 96.0%・98.0%・42.9%／26 週全距 13,423／空單佔 OI 19.0%／淨多 11,237 分位 0.0／20 日低 $40.27／背景燈 OIL_WEAK_GREEN＋GSR_CHEAP_GREEN）｜<b style='color:#2ecc71'>radar.py ✅ BTC＋ETH 兩個 --html 已跑 rc=0</b>（另加跑 XAU／XAG／MSTR 共五個；五個主劇本全為「偏空」，其中 BTC/XAU/XAG 高信心、ETH/MSTR 低信心 ⇒ 與我 BTC/ETH 的「偏多(低信心)」直接衝突，已在 6-C/6-D 並陳並說明尺度差異）｜<b style='color:#2ecc71'>vpvr.py ✅ 五標的已跑</b>（BTC／ETH／XAU／XAG／MSTR 走幣安、SOXX 走 Yahoo 日線餵 vpvr.vpvr→sr_zones；各報兩層週期。<b style='color:#2ecc71'>★規則㉖：SOXX 本期改為固定 bin 寬 $2.00 並印出（180 日 bins=50／bin_width 2.0094、90 日 bins=40／bin_width 2.0158），不再讓工具自選；並附 bins 24/33/50/100 的 VAL 敏感度</b>）｜<b style='color:#2ecc71'>patterns.py ✅ 五標的已跑</b>（detect_last 三組並印：進行中末根＋前一根完整＋再前一根）｜<b style='color:#2ecc71'>urpd.py ✅ 已跑</b>｜<b style='color:#2ecc71'>options_maxpain.py ✅ 已跑</b>（CBOE 403 連續第二十一期 → Yahoo v7 備援成功）｜<b style='color:#2ecc71'>strategic_dashboard.py ✅ 已跑 rc=0</b><b style='color:#ff6b6b'>（三件口徑問題已揭露：①DXY 自報變動與直算不符 ＝ 連續第十一期同一 bug ②movers 清單報 SECZ -11.6%／KORU -10.1%／NET +7.3%／FTNT +7.0%，而 v7 當盤為 -3.9773%／-2.8476%／+4.8976%／+3.2739% ⇒ 視窗不是當盤，連續第二期，已清空不採用 ③FRED 兩序列又 read timeout，HY 3.51／IG 0.96 為我端直接 curl 取得）</b>。<b style='color:#f0b72f'>　★額外手動取得：</b>Yahoo 5m 當日 79 根 × 4 標的（用於紀要前後切點）｜Yahoo 1h DXY｜Binance 5m 135 根 × 4（帶寬結算）＋ 5m 21 根（首腿時序）｜openInterestHist limit=500 × 2 ＋ 461 個滾動 40 根窗的自算分位｜Deribit DVOL 145 根 × 2｜Kalshi 8 頁 7,696 筆｜FRED 四序列｜CNBC 八個代號（US2Y/US5Y/US10Y/US30Y/JP10Y/JP30Y/DE10Y/GB10Y）｜Yahoo v7 crumb 鏈 70+ 檔｜除息掃描 44 檔｜幣圈橫斷面 8 個標的。<br><br><b style='color:#2ecc71'>■ STEP 3.8 五標的四件（XAU／XAG／SOXX／BTC／MSTR）全數齊備</b>，另含 BTC URPD ⑥ 與 MSTR 選擇權籌碼 ⑤。<b style='color:#2ecc71'>★本期補回一個上期的誠實降級：SOXX 的 4h／1h SuperTrend 上期標為「未取得」，本期已自算（4h 由 1h 重採樣 1,271 根、1h 5,086 根，皆中性；caveat：4h 非交易所原生棒，端點對齊可能與券商差數分鐘）。</b><br><br><b style='color:#f0b72f'>■ 資料品質自查：</b>schema VALID ＋ Gate E 四個工件皆新鮮（tpe_date 2026-12-31：radar／options／urpd／silver）＋ 零簡體 ＋ <b style='color:#f0b72f'>除息掃描 44 檔：落在 12/28 之後的只有 AVGO 2026-12-31（$2.67）、MU 2027-01-13、MSFT 2027-03-11、TSM 2027-04-08、BMNR 2026-12-29（rate 0.0 ＝ 非實配）</b><b style='color:#ff6b6b'>——並附一條口徑更正：Yahoo 的 dividendDate 是「發放日」不是「除息日」，上期把它當 ex-date 用了；本期 12/30 沒有任何一檔的除息可以解釋跌幅。</b> ＋ <b style='color:#2ecc71'>Calendar 星期已用 `date` 逐日核對（12/31 四、1/1 五、1/2 六、1/3 日、1/4 一、1/5 二、1/6 三、1/7 四、1/8 五 ＝ 9 個日期全部相符）</b>。<br><br><b style='color:#ff6b6b'>■ 盲區（誠實列出，依規則㉕附上試過的 endpoint 與代號）：</b><b style='color:#2ecc71'>★本期清掉一個十一期的盲區：Deribit ETH DVOL 已取得</b>（get_volatility_index_data，145 根 hourly；BTC 57.68／ETH 65.38 ＠12-31 02Z）。仍為盲區者：Polymarket 連續第十四期 http=000（已試 gamma-api.polymarket.com/markets）｜CME FedWatch 不可達 ⇒ 機率市場只剩 Kalshi 一源、而 12/29 法院裁定直接點名它｜CoinGlass 不可用（已試 api.coinglass.com/api/pro/v1/etf/bitcoin/flow-history → http=000；v4 → 401 API key missing）⇒ 清算熱力圖／鏈上真 URPD／CME Gap 皆未取得｜Binance allForceOrders 回錯誤頁 ⇒ 軋空成分未能證實｜Farside ETF 主表 403（已試 farside.co.uk/bitcoin-etf-flow-all-data/ 與 /?p=997）⇒ <b style='color:#ff6b6b'>BTC/ETH 12/30 現貨 ETF 淨流量未取得（且 12/30 流量本來就尚未公布；坊間的 -$12.7M 是 12/29 的數字 ⇒ 不沿用、不以 IBIT +0.7008%／ETHA +1.6161% 的價格冒充流量）</b>｜LBMA／EFP／租賃利率無免費即時源（已試 LBMA 官網、FRED、Yahoo）⇒ 貴金屬實體證據空白｜SPX GEX 與 VIX 完整期限曲線（已試 CBOE 公開端點 403）｜ETH 選擇權完整鏈（Deribit instruments 掃描本期未執行，只取 DVOL）｜央行購金與黃金 ETF 淨流量（已試 FRED、World Gold Council，無免費即時序列）｜2027/1/2 Tesla 交車日期未經一手確認（`date` 核出那天是週六）。<br><br><b style='color:#2ecc71'>■ 本期寫死的新規則：</b><b>㉘</b>任何「某 endpoint 只回 N 筆」的宣稱，必須先顯式帶 limit 測過上限才能寫；<b style='color:#ff6b6b'>且視窗長度必須事前宣告並附理由，不得由 API 預設值決定——理由是本期的實證：視窗長度（30 vs 40 根）會直接翻轉我自己的「起點效應作廢」規則。</b>　<b>㉙</b>任何「X 事件造成 Y 下跌」的宣稱，必須先印出<b style='color:#ff6b6b'>事件時戳前一根的指數水位</b>，證明跌幅不是在事件前就已完成；若事件後指數回升，一律不得寫「X 造成下跌」。　<b>㉚</b>任何商品的百分比一律以該商品的<b style='color:#ff6b6b'>本場結算價</b>計（COMEX/NYMEX），且必須確認比較的兩端是同一盤別；期貨若近轉倉日，須檢查 v8 日線與 v7 previousClose 是否一致，不一致即標為口徑污染、不報百分比。　<b>㉛</b>「分位」類統計若其視窗最大/最小值本身就是前期已 banked 的事件，該分位<b style='color:#ff6b6b'>不得作為資訊呈現</b>，必須改報水位與路徑。<br><br><b style='color:#58c3ff'>■ 下期必須結算的事前宣稱（全部通過規則⑧自測／⑫距離檢查／⑯方向維度／⑲同窗檢查／㉓觸及定義／㉔端點對齊／㉕無源揭露／㉘視窗宣告／㉙事件前水位／㉚盤別一致／㉛分位禁令）：</b><br><b>①【承接】</b>資安腿：CIBR 對 SPY 的 12/31 <b>收盤</b>超額 ≥+2.00pp ＝ 持續第三日／≤-0.50pp ＝ 溢價消退／之間 ＝ 無資訊。<b style='color:#f0b72f'>須同印 HACK、GOOGL 當配對量，並同印 ETF 層與個股層各自的跳空/盤中拆解（本期的教訓：ETF 層的 65% 跳空遮住了個股層的分裂）。</b><br><b>②【重訂】</b>保險判準改為 2×2 四格（補本期漏掉的那一格）：以 12/31 <b>收盤</b>計，（股票波動 VIX 升/降）×（債券波動 MOVE 升/降）⇒ 四格各自代表什麼事前寫死：<b style='color:#2ecc71'>升×升 ＝ 系統性；升×降 ＝ 僅股票事件（本期這一格）；降×升 ＝ 僅利率事件；降×降 ＝ 風險消退。</b><br><b>③【口徑已更正】</b>BTC：|ΔOI|÷|taker 淨| 倍數 × 同窗價格方向，<b style='color:#2ecc71'>視窗事前宣告為 40 根 1h（理由：40 根 ≈ 1.7 日，涵蓋一個完整的美股盤＋亞洲盤循環；且本期實證 30 根會誤觸發作廢規則）</b>，OI 必須<b style='color:#ff6b6b'>同時報口數與名目（sumOpenInterestValue）</b>——本期的教訓是口數在價格大漲時會低估槓桿增幅。須同印：40 根全距、窗起/窗末分位、該移動佔全距比例、淨流佔雙邊總量比例、<b style='color:#f0b72f'>以及 461 個滾動窗的分位（本期中位數 0.601／p10 0.098／p90 4.218；taker 佔比中位數 +0.410%／最大 +3.294%）</b>。<br><b>④</b>ETH：與③完全相同口徑（含名目 OI）；<b style='color:#ff6b6b'>窗起分位須落在 30–70 才承認有資訊——但本期起視窗長度固定為 40 根且事前宣告，不得事後選窗。</b><br><b>⑤</b>Kalshi：完整日眾數 ≥$0.92／≤$0.80，須 cursor 分頁並斷言最舊一日首筆 ≥00:00Z；<b style='color:#2ecc71'>★新增：必須同時報「當日最後一筆成交價」與「眾數」——本期的教訓是 12/30 的眾數 $0.87 主要由紀要前成交構成，遮住了紀要後的重定價。</b><br><b>⑥【承接，12/31 收盤結算】</b>MSTR 12/31 Yahoo 正規時段收盤落在 60.66–61.00（12/30 收 62.42 已高於帶上緣 2.33%、盤後鏡像 66.30 ⇒ 我預期向上 OUT）。<br><b>⑦【承接，12/31 收盤結算】</b>^DJI 的 MA50−MA200 缺口 ≤-100 點 ＝ 廣度確立／≥0 ＝ 假訊號／<b style='color:#2ecc71'>-100 與 0 之間 ＝ 無資訊（★本期補上的中間格）</b>；須同印 ^IXIC（本期 -592.75、收盤已破 MA50）與 IWM 當配對量。<br><b>⑧【新增】</b>加密機制：BTC 與 ETH 的 funding 最後結算<b style='color:#ff6b6b'>符號</b> × 名目 OI 變動<b style='color:#ff6b6b'>符號</b> ⇒ 四格事前寫死：<b style='color:#2ecc71'>正×增 ＝ 新多頭加槓桿（本期這一格，殺多風險）；正×減 ＝ 多頭獲利了結；負×增 ＝ 新空頭加槓桿；負×減 ＝ 空單回補。</b><b style='color:#ff6b6b'>這條是為了永久關掉本期被打掉的那個錯誤推論（把「OI 口數持平」讀成「空單回補」）。</b><br><b>⑨【新增】</b>白銀屬性的盤別相依：分別結算「現貨/期貨盤」（SI=F vs GC=F vs HG=F 當盤）與「盤後對齊窗」（XAG/XAU/銅 perp，20Z→02Z）兩個窗，<b style='color:#2ecc71'>若兩窗的定性不同 ⇒ 正式宣告「白銀屬性為盤別相依」；若相同 ⇒ 回到單一定性。</b><br><br><b style='color:#ff6b6b'>■ 關鍵＝1/4（一）政策生效後第一個交易日</b>（1/1 兩件硬生效 ＋ 1/1–1/3 跨三個日曆日無交易 ⇒ 所有消息壓縮到這天一次反映，含中國的 measured retaliation） → <b style='color:#f0b72f'>12/31（四）今夜 ＝ 2026 最後一個交易日</b>（同時是事前宣稱⑥⑦的結算日：MSTR 收盤帶、^DJI 缺口） → 12/31 21:30 初領失業金 → 1/1 09:45 中國財新 PMI → 1/5 ISM → <b style='color:#f0b72f'>1/8（五）非農</b>（在「2027 再升息」路徑下，強非農 ＝ 鷹派確認） → 續盯：資安腿溢價是否進入第三日 ／ AI 去評價是否延續（本期是全日型流失、跳空全部打平 ⇒ 賣壓是持續性的） ／ <b style='color:#ff6b6b'>日本長債（JP30Y 4.138%、連二日 G4 長端最大；門檻 JP10Y 破 3.00% 距今 20.9bp）</b> ／ Hormuz 是否實質斷流（WTI 已從 76.36 彈到 78.49，但風險溢價仍極薄） ／ Waystone 共識是否破裂（作廢線 BTC 49,075.86）。<br><br><b style='color:#aaa'>■ 免責：本報告為個人研究紀錄，非投資建議。</b><b style='color:#aaa'>所有「驅動待查」即為字面意思——未查證到一手來源者一律不給理由。</b><b style='color:#aaa'>所有盤中讀數皆非收盤值，依規則⑨不作為裁決依據。所有 S/R 為該標的本身的客觀價位，不綁定任何人的部位。</b>"
+}
